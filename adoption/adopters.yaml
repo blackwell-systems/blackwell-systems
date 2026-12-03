@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-11-19'
+verified: '2026-12-02'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -753,6 +753,18 @@ adopters:
   how: Secret Manager emulator in the test compose stack, alongside fake-gcs-server and Google's Firestore emulator
   evidence: compose.yml
   individual: false
+- project: GCP emulators
+  repo: MakeForge/Clapi
+  category: testing / dev
+  how: Secret Manager emulator in the QA test compose stack for Google Secret Manager integration tests
+  evidence: qa-tests/docker/secret-managers-compose.yml
+  individual: false
+- project: GCP emulators
+  repo: octelium/octelium-ee
+  category: testing / dev
+  how: KMS emulator in the end-to-end test harness for Google Cloud KMS support, run in Kubernetes
+  evidence: cluster/e2e/harness/gcpkms_cluster.go
+  individual: false
 - project: claudewatch
   repo: Pepsi1978/proggs
   category: dev environment
@@ -806,6 +818,12 @@ adopters:
   category: packaging
   how: Nix package for agent-lsp
   evidence: packages/agent-lsp/agent-lsp.nix
+  individual: true
+- project: agent-lsp
+  repo: icalder/dotpi
+  category: dev environment
+  how: agent-lsp MCP server (gopls, rust-analyzer) in a personal agent configuration
+  evidence: agent/mcp.json
   individual: true
 without_public_repo:
 - project: GCF
