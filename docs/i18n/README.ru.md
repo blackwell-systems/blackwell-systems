@@ -16,9 +16,11 @@
 
 <a href="https://golang-agents.com"><img src="https://golang-agents.com/og-v3.jpg" width="75%" alt="Building AI Agents in Go"></a>
 
+*Издательство Packt.*
+
 Как работают ИИ-агенты, на примере агента, который вы пишете на Go с помощью стандартной библиотеки, от первого запроса до продакшена. 17 глав, 776 страниц: цикл агента, вызов инструментов, контекст, стриминг, MCP, оценка на разных моделях, песочница и защита от prompt injection, устойчивые к сбоям запуски, которые никогда не повторяют действие. Все примеры работают офлайн без API-ключа.
 
-[Купить ($29)](https://blackwellsystems.gumroad.com/l/go-agents) · [Книга](https://golang-agents.com) · [Бесплатный фрагмент (27 страниц)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf) · [Код](https://github.com/blackwell-systems/go-agents-book-code)
+[Купить ($29)](https://blackwellsystems.gumroad.com/l/go-agents) · [Книга](https://golang-agents.com) · [Бесплатный фрагмент (27 страниц)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf) · [Код](https://github.com/blackwell-systems/go-agents-book-code) · [Издание Packt](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 
 ### GCF (Graph Compact Format)
 
