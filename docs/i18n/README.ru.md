@@ -8,6 +8,8 @@
 
 **Используется в 130+ репозиториях 70+ организаций, более 1,5 млн загрузок**, включая Chrome DevTools MCP от Google, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda и Flipt.
 
+**Открыта к руководящим и консультационным ролям в области ИИ.** До перехода к независимой работе я почти пять лет проработала в Best Western Hotels & Resorts, большую часть времени на основной платформе программы лояльности, где руководила внедрением ИИ-инструментов разработки по всей компании для 50-100 инженеров. Сейчас консультирую генерального директора биотехнологической компании по стратегии ИИ, оценке моделей и подготовке к проверке инвесторами. Контакт: dayna@blackwell-systems.com
+
 ---
 
 ### Новая книга: Building AI Agents in Go
@@ -149,7 +151,7 @@ AI-нативный формат передачи структурированн
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
 **Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
-Формализует, когда крупнозернистые аллокаторы могут освобождать память. Доказывает резкую дихотомию O(1) против Ω(t) для ограниченного удержания. Подтверждено эмпирически (238-кратная разница в частоте переработки).
+Сколько памяти стоят долгоживущие объекты в slab- и arena-аллокаторах, как эта стоимость растёт с размером страницы и когда маршрутизация выделений по времени жизни её возвращает. Проверено на jemalloc и mimalloc: из 296 предсказаний, записанных до запусков, подтвердились 277; также воспроизведены трассы выделений Redis, SQLite, GCC, nginx и CPython. Включает проверку по одной трассе, показывающую, окупится ли маршрутизация по времени жизни.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
 **Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)

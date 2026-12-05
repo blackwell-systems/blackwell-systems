@@ -8,6 +8,8 @@ Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack r
 
 **My work is used by 130+ repositories across 70+ organizations, with 1.5M+ downloads**, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt.
 
+**Open to AI leadership and advisory roles.** Before going independent, I spent nearly five years at Best Western Hotels & Resorts, most of them on the core loyalty platform, where I led the company-wide rollout of AI-assisted engineering for 50-100 engineers. I currently advise a biotech CEO on AI strategy, evaluation, and investor diligence. Contact: dayna@blackwell-systems.com
+
 ---
 
 ### New book: Building AI Agents in Go
@@ -149,7 +151,7 @@ Content-addressing as a computation primitive for software relationship intellig
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
 **Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
-Formalizes when coarse-grained allocators can reclaim memory. Proves a sharp O(1) vs Ω(t) dichotomy for bounded retention. Validated empirically (238x recycle-rate differential).
+How much memory long-lived objects cost in slab and arena allocators, how that grows with page size, and when routing allocations by lifetime recovers it. Tested on jemalloc and mimalloc with 277 of 296 predictions written down before the runs holding, plus replayed traces of Redis, SQLite, GCC, nginx and CPython; includes a one-trace check for whether lifetime routing will pay.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
 **Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)

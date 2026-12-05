@@ -8,6 +8,8 @@
 
 **70+ संगठनों के 130+ रिपॉज़िटरी में उपयोग किया जाता है, 15 लाख से अधिक डाउनलोड**, जिनमें Google का Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda और Flipt शामिल हैं।
 
+**AI नेतृत्व और सलाहकार भूमिकाओं के लिए उपलब्ध।** स्वतंत्र रूप से काम शुरू करने से पहले, मैंने Best Western Hotels & Resorts में लगभग पाँच वर्ष काम किया, जिनमें से अधिकांश समय मुख्य लॉयल्टी प्लेटफ़ॉर्म पर रहा, जहाँ मैंने 50-100 इंजीनियरों के लिए कंपनी-व्यापी AI-सहायता प्राप्त इंजीनियरिंग की शुरुआत का नेतृत्व किया। वर्तमान में मैं एक बायोटेक कंपनी के CEO को AI रणनीति, मूल्यांकन और निवेशक ड्यू डिलिजेंस पर सलाह देती हूँ। संपर्क: dayna@blackwell-systems.com
+
 ---
 
 ### नई किताब: Building AI Agents in Go
@@ -149,7 +151,7 @@ BPE मर्ज निर्णय किस तरह ट्रांसफ़
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
 **Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
-औपचारिक रूप से परिभाषित करता है कि मोटे-दाने वाले आवंटक कब मेमोरी पुनर्ग्रहित कर सकते हैं। परिबद्ध अवधारण के लिए O(1) बनाम Ω(t) की एक तीव्र द्विभाजिका सिद्ध करता है। अनुभवजन्य रूप से सत्यापित (238 गुना रीसायकल-दर अंतर)।
+स्लैब और एरीना आवंटकों में दीर्घजीवी ऑब्जेक्ट कितनी मेमोरी की लागत लाते हैं, यह लागत पेज आकार के साथ कैसे बढ़ती है, और जीवनकाल के आधार पर आवंटन रूट करने से वह मेमोरी कब वापस मिलती है। jemalloc और mimalloc पर परीक्षण किया गया: रन से पहले लिखी गई 296 भविष्यवाणियों में से 277 सही निकलीं; साथ ही Redis, SQLite, GCC, nginx और CPython के आवंटन ट्रेस दोबारा चलाए गए। इसमें एक ट्रेस से की जाने वाली जाँच भी शामिल है कि जीवनकाल-आधारित रूटिंग फ़ायदेमंद होगी या नहीं।
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
 **Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)

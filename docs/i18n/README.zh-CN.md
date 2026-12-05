@@ -8,6 +8,8 @@
 
 **已被 70+ 个组织的 130+ 个代码仓库使用，下载量超过 150 万**，包括 Google 的 Chrome DevTools MCP、NVIDIA Labs、Opera、Consensys、Speakeasy、Apereo CAS、Camunda 和 Flipt。
 
+**开放 AI 领导与顾问职位机会。** 在独立工作之前，我在 Best Western Hotels & Resorts 工作了近五年，其中大部分时间负责核心会员忠诚度平台，并领导了面向 50-100 名工程师的全公司 AI 辅助工程推广。目前我为一家生物技术公司的 CEO 提供 AI 战略、评估和投资尽职调查方面的咨询。联系方式：dayna@blackwell-systems.com
+
 ---
 
 ### 新书：《Building AI Agents in Go》
@@ -149,7 +151,7 @@ BPE 合并决策如何永久性地塑造 transformer 的内部组织。43 个 to
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
 **Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
-形式化了粗粒度分配器何时可回收内存。证明了有界保留下 O(1) 与 Ω(t) 之间的一道清晰分界。已经实证验证（238 倍的回收率差异）。
+研究长生命周期对象在 slab 与 arena 分配器中造成多少内存开销、该开销如何随页大小增长，以及按生命周期路由分配何时能够收回这部分内存。在 jemalloc 与 mimalloc 上进行了测试，296 项事先写定的预测中有 277 项成立，并重放了 Redis、SQLite、GCC、nginx 和 CPython 的分配轨迹；还提供一种基于单条轨迹的检查，用于判断按生命周期路由是否值得。
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
 **Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)

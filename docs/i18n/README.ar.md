@@ -6,7 +6,9 @@
 
 المؤسِّسة: Dayna Blackwell. أبني البنية التحتية المفتوحة التي تعمل عليها منظومة الذكاء الاصطناعي الوكيلي، وأقدّم الأدلة التي تدعمها: وكلاء دائمون، وصيغ نقل بيانات، وذكاء بَرمجي للشفرة، وأدوات MCP، واختبارات المطابقة، مع البحث في الأساس. مستقلة، والدليل أولاً.
 
-**تستخدمها أكثر من 120 مستودعًا لدى أكثر من 60 منظمة، مع أكثر من 1.5 مليون تنزيل**، من بينها Chrome DevTools MCP من Google وNVIDIA Labs وOpera وConsensys وSpeakeasy وApereo CAS وCamunda وFlipt.
+**تستخدمها أكثر من 130 مستودعًا لدى أكثر من 70 منظمة، مع أكثر من 1.5 مليون تنزيل**، من بينها Chrome DevTools MCP من Google وNVIDIA Labs وOpera وConsensys وSpeakeasy وApereo CAS وCamunda وFlipt.
+
+**متاحة لأدوار القيادة والاستشارات في مجال الذكاء الاصطناعي.** قبل العمل المستقل، عملت قرابة خمس سنوات في Best Western Hotels & Resorts، معظمها على منصة برنامج الولاء الأساسية، حيث قدت تعميم الهندسة بمساعدة الذكاء الاصطناعي على مستوى الشركة لـ 50-100 مهندس. أقدّم حاليًا الاستشارات للرئيس التنفيذي لشركة تقنية حيوية في استراتيجية الذكاء الاصطناعي والتقييم والعناية الواجبة للمستثمرين. للتواصل: dayna@blackwell-systems.com
 
 ---
 
@@ -149,7 +151,7 @@
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
 **Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
-يُصوغ رسميًا متى يمكن للمُخصِّصات الخشنة التحبّب أن تسترجع الذاكرة. يُثبت انقسامًا حادًا بين O(1) وΩ(t) للاحتفاظ المحدود. جرى التحقق منه تجريبيًا (فارق في معدل إعادة التدوير يبلغ 238 ضعفًا).
+كم تكلّف الكائنات طويلة العمر من الذاكرة في مُخصِّصات slab وarena، وكيف تزداد هذه الكلفة مع حجم الصفحة، ومتى يستعيدها توجيه التخصيصات حسب العمر. اختُبر على jemalloc وmimalloc: صحّت 277 من أصل 296 تنبؤًا كُتبت قبل التشغيل، مع إعادة تشغيل آثار التخصيص لبرامج Redis وSQLite وGCC وnginx وCPython؛ ويتضمن فحصًا من أثر واحد لمعرفة ما إذا كان التوجيه حسب العمر مجديًا.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
 **Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)
