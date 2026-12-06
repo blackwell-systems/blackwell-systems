@@ -14,7 +14,7 @@
 
 ### Новая книга: Building AI Agents in Go
 
-<a href="https://golang-agents.com"><img src="https://golang-agents.com/og-v3.jpg" width="75%" alt="Building AI Agents in Go"></a>
+<a href="https://golang-agents.com"><img src="https://golang-agents.com/img/promo/building-ai-agents-in-go-packt.jpg" width="75%" alt="Building AI Agents in Go: From the Agent Loop to Production, by Dayna Blackwell, a new release from Packt"></a>
 
 *Издательство Packt.*
 
