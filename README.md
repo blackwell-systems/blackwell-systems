@@ -26,12 +26,12 @@ Learn how AI agents work by building one in Go, from the first request to produc
 
 <a href="https://github.com/blackwell-systems/gcf"><img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/gcf-hero-wire-delta.png" width="75%" alt="GCF"></a>
 
-The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside Blackwell Systems, with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute (80K+ stars), where GCF's encoder is vendored in, so the 11,000+ OmniRoute forks made since carry it too, plus 50+ standalone projects built from OmniRoute's code. Zero training required.
-
 [![Spec](https://img.shields.io/badge/spec-gcformat.com-6fa2c9?style=for-the-badge)](https://gcformat.com)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2%2C500%2B%20evals-22c55e?style=for-the-badge)](https://gcformat.com/guide/benchmarks.html)
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+
+The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside Blackwell Systems, with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute (80K+ stars), where GCF's encoder is vendored in, so the 11,000+ OmniRoute forks made since carry it too, plus 50+ standalone projects built from OmniRoute's code. Zero training required.
 
 [![Spec](https://img.shields.io/badge/Spec-6fa2c9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/gcf)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/blackwell-systems/gcf-go)

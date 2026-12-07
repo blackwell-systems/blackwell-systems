@@ -26,12 +26,12 @@
 
 <a href="https://github.com/blackwell-systems/gcf"><img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/gcf-hero-wire-delta.png" width="75%" alt="GCF"></a>
 
-AI-нативный формат передачи структурированных данных. 100% понимания на каждой передовой модели. На 50-92% меньше токенов, чем в JSON. 2500+ оценок LLM на 11 моделях от 4 провайдеров. 43 млрд+ проходов без потерь через 5 форматов. Используется в 28 проектах вне Blackwell Systems, 580 тыс.+ загрузок, включая Chrome DevTools MCP, Opera и OmniRoute (более 80 тыс. звёзд); кодировщик GCF встроен в OmniRoute, поэтому более 11 000 форков OmniRoute, созданных с тех пор, тоже содержат его, а также более 50 самостоятельных проектов, построенных на коде OmniRoute. Обучение не требуется.
-
 [![Spec](https://img.shields.io/badge/spec-gcformat.com-6fa2c9?style=for-the-badge)](https://gcformat.com)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2%2C500%2B%20evals-22c55e?style=for-the-badge)](https://gcformat.com/guide/benchmarks.html)
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+
+AI-нативный формат передачи структурированных данных. 100% понимания на каждой передовой модели. На 50-92% меньше токенов, чем в JSON. 2500+ оценок LLM на 11 моделях от 4 провайдеров. 43 млрд+ проходов без потерь через 5 форматов. Используется в 28 проектах вне Blackwell Systems, 580 тыс.+ загрузок, включая Chrome DevTools MCP, Opera и OmniRoute (более 80 тыс. звёзд); кодировщик GCF встроен в OmniRoute, поэтому более 11 000 форков OmniRoute, созданных с тех пор, тоже содержат его, а также более 50 самостоятельных проектов, построенных на коде OmniRoute. Обучение не требуется.
 
 [![Spec](https://img.shields.io/badge/Spec-6fa2c9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/gcf)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/blackwell-systems/gcf-go)

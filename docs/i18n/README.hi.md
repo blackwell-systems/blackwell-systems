@@ -26,12 +26,12 @@ Go की स्टैंडर्ड लाइब्रेरी से एक 
 
 <a href="https://github.com/blackwell-systems/gcf"><img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/gcf-hero-wire-delta.png" width="75%" alt="GCF"></a>
 
-संरचित डेटा के लिए AI-नेटिव वायर फ़ॉर्मैट। हर फ्रंटियर मॉडल पर 100% समझ। JSON की तुलना में 50-92% कम टोकन। 4 प्रदाताओं के 11 मॉडलों पर 2,500+ LLM मूल्यांकन। 5 फ़ॉर्मैटों में 43B+ हानि-रहित राउंड-ट्रिप। Chrome DevTools MCP, Opera और OmniRoute (80K+ स्टार) सहित Blackwell Systems के बाहर 28 प्रोजेक्टों द्वारा उपयोग किया जाता है, 700K+ डाउनलोड; GCF का एन्कोडर OmniRoute में सीधे शामिल है, इसलिए उसके बाद बने 11,000+ OmniRoute फ़ोर्क्स में भी यह मौजूद है, साथ ही OmniRoute के कोड से बने 50+ स्वतंत्र प्रोजेक्टों में भी। किसी प्रशिक्षण की आवश्यकता नहीं।
-
 [![Spec](https://img.shields.io/badge/spec-gcformat.com-6fa2c9?style=for-the-badge)](https://gcformat.com)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2%2C500%2B%20evals-22c55e?style=for-the-badge)](https://gcformat.com/guide/benchmarks.html)
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+
+संरचित डेटा के लिए AI-नेटिव वायर फ़ॉर्मैट। हर फ्रंटियर मॉडल पर 100% समझ। JSON की तुलना में 50-92% कम टोकन। 4 प्रदाताओं के 11 मॉडलों पर 2,500+ LLM मूल्यांकन। 5 फ़ॉर्मैटों में 43B+ हानि-रहित राउंड-ट्रिप। Chrome DevTools MCP, Opera और OmniRoute (80K+ स्टार) सहित Blackwell Systems के बाहर 28 प्रोजेक्टों द्वारा उपयोग किया जाता है, 700K+ डाउनलोड; GCF का एन्कोडर OmniRoute में सीधे शामिल है, इसलिए उसके बाद बने 11,000+ OmniRoute फ़ोर्क्स में भी यह मौजूद है, साथ ही OmniRoute के कोड से बने 50+ स्वतंत्र प्रोजेक्टों में भी। किसी प्रशिक्षण की आवश्यकता नहीं।
 
 [![Spec](https://img.shields.io/badge/Spec-6fa2c9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/gcf)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/blackwell-systems/gcf-go)

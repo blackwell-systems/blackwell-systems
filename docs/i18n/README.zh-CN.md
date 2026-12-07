@@ -26,12 +26,12 @@
 
 <a href="https://github.com/blackwell-systems/gcf"><img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/gcf-hero-wire-delta.png" width="75%" alt="GCF"></a>
 
-面向 AI 原生的结构化数据线路格式。在每一款前沿模型上实现 100% 的理解率。相较 JSON 减少 50-92% 的 token。跨 11 个模型、4 家提供商的 2,500+ 次 LLM 评测。跨 5 种格式的 43B+ 次无损往返。已被 Blackwell Systems 以外的 28 个项目使用，下载量 700K+，包括 Chrome DevTools MCP、Opera 和 OmniRoute（80K+ 星标）；GCF 编码器被直接内置于 OmniRoute，此后创建的 11,000+ 个 OmniRoute 分叉也都携带它，另有 50+ 个基于 OmniRoute 代码构建的独立项目。无需任何训练。
-
 [![Spec](https://img.shields.io/badge/spec-gcformat.com-6fa2c9?style=for-the-badge)](https://gcformat.com)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2%2C500%2B%20evals-22c55e?style=for-the-badge)](https://gcformat.com/guide/benchmarks.html)
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+
+面向 AI 原生的结构化数据线路格式。在每一款前沿模型上实现 100% 的理解率。相较 JSON 减少 50-92% 的 token。跨 11 个模型、4 家提供商的 2,500+ 次 LLM 评测。跨 5 种格式的 43B+ 次无损往返。已被 Blackwell Systems 以外的 28 个项目使用，下载量 700K+，包括 Chrome DevTools MCP、Opera 和 OmniRoute（80K+ 星标）；GCF 编码器被直接内置于 OmniRoute，此后创建的 11,000+ 个 OmniRoute 分叉也都携带它，另有 50+ 个基于 OmniRoute 代码构建的独立项目。无需任何训练。
 
 [![Spec](https://img.shields.io/badge/Spec-6fa2c9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/gcf)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/blackwell-systems/gcf-go)
