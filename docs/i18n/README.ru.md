@@ -152,7 +152,7 @@ AI-нативный формат передачи структурированн
 Адресация по содержимому как вычислительный примитив для интеллектуального анализа связей в ПО. В 2.75 раза точнее GitNexus (p=0.0003), индексация корпоративных репозиториев в 193 раза быстрее.
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653786-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
 Сколько памяти стоят долгоживущие объекты в slab- и arena-аллокаторах, как эта стоимость растёт с размером страницы и когда маршрутизация выделений по времени жизни её возвращает. Проверено на jemalloc и mimalloc: из 296 предсказаний, записанных до запусков, подтвердились 277; также воспроизведены трассы выделений Redis, SQLite, GCC, nginx и CPython. Включает проверку по одной трассе, показывающую, окупится ли маршрутизация по времени жизни.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 

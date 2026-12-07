@@ -152,7 +152,7 @@ BPE मर्ज निर्णय किस तरह ट्रांसफ़
 सॉफ़्टवेयर संबंध इंटेलिजेंस के लिए एक कम्प्यूटेशन आदिम के रूप में कंटेंट-एड्रेसिंग। GitNexus से 2.75 गुना अधिक सटीक (p=0.0003), एंटरप्राइज़ रिपॉज़िटरी पर 193 गुना तेज़ इंडेक्सिंग।
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653786-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
 स्लैब और एरीना आवंटकों में दीर्घजीवी ऑब्जेक्ट कितनी मेमोरी की लागत लाते हैं, यह लागत पेज आकार के साथ कैसे बढ़ती है, और जीवनकाल के आधार पर आवंटन रूट करने से वह मेमोरी कब वापस मिलती है। jemalloc और mimalloc पर परीक्षण किया गया: रन से पहले लिखी गई 296 भविष्यवाणियों में से 277 सही निकलीं; साथ ही Redis, SQLite, GCC, nginx और CPython के आवंटन ट्रेस दोबारा चलाए गए। इसमें एक ट्रेस से की जाने वाली जाँच भी शामिल है कि जीवनकाल-आधारित रूटिंग फ़ायदेमंद होगी या नहीं।
 [Explore the project](https://github.com/blackwell-systems/drainability)
 

@@ -152,7 +152,7 @@ BPE 合并决策如何永久性地塑造 transformer 的内部组织。43 个 to
 以内容寻址作为软件关系智能的计算原语。比 GitNexus 精确 2.75 倍（p=0.0003），在企业级仓库上的索引速度快 193 倍。
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653786-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
 研究长生命周期对象在 slab 与 arena 分配器中造成多少内存开销、该开销如何随页大小增长，以及按生命周期路由分配何时能够收回这部分内存。在 jemalloc 与 mimalloc 上进行了测试，296 项事先写定的预测中有 277 项成立，并重放了 Redis、SQLite、GCC、nginx 和 CPython 的分配轨迹；还提供一种基于单条轨迹的检查，用于判断按生命周期路由是否值得。
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
