@@ -4,7 +4,7 @@
 
 ## Blackwell Systems: строим стек агентного ИИ, публикуем доказательства
 
-<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png" align="right" width="160" alt="Dayna Blackwell">
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png" align="right" width="220" alt="Dayna Blackwell">
 
 Основатель: Dayna Blackwell. Я создаю открытую инфраструктуру, на которой работает стек агентного ИИ, и предоставляю доказательства, подкрепляющие её: устойчивые агенты, форматы передачи данных, интеллектуальный анализ кода, инструментарий MCP и тестирование на соответствие, с исследованиями в основе. Независимо, доказательства прежде всего.
 

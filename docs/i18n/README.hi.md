@@ -4,7 +4,7 @@
 
 ## Blackwell Systems: एजेंटिक स्टैक का निर्माण, प्रमाण का प्रकाशन
 
-<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png" align="right" width="160" alt="Dayna Blackwell">
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png" align="right" width="220" alt="Dayna Blackwell">
 
 संस्थापक: Dayna Blackwell। मैं वह ओपन इन्फ्रास्ट्रक्चर बनाती हूँ जिस पर एजेंटिक AI स्टैक चलता है, और उसका समर्थन करने वाले प्रमाण भी प्रस्तुत करती हूँ: टिकाऊ एजेंट, वायर फ़ॉर्मैट, कोड इंटेलिजेंस, MCP टूलिंग, और कॉन्फ़ॉर्मेंस परीक्षण, जिनकी नींव में शोध है। स्वतंत्र, प्रमाण-प्रथम।
 
