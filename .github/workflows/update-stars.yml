@@ -25,10 +25,24 @@ jobs:
           TOTAL=$((BW + BIDE))
           echo "blackwell-systems: $BW, bide-ai: $BIDE, total: $TOTAL"
           printf '{"schemaVersion":1,"label":"total stars","message":"%s","color":"1e3a5f","style":"for-the-badge"}' "$TOTAL" > stars-badge.json
+          # The README shows a static SVG drawn here, so a visit never depends on shields.io.
+          python3 - "$TOTAL" > stars-badge.svg <<'PY'
+          import sys
+          def fmt(x): return ('%.2f' % x).rstrip('0').rstrip('.')
+          msg = sys.argv[1]
+          lw = 106.75
+          mw = 8.25 * len(msg) + 24
+          print('<svg xmlns="http://www.w3.org/2000/svg" width="%s" height="28" role="img" aria-label="TOTAL STARS: %s"><title>TOTAL STARS: %s</title>'
+                '<g shape-rendering="crispEdges"><rect width="106.75" height="28" fill="#555"/><rect x="106.75" width="%s" height="28" fill="#1e3a5f"/></g>'
+                '<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">'
+                '<text transform="scale(.1)" x="533.75" y="175" textLength="827.5">TOTAL STARS</text>'
+                '<text transform="scale(.1)" x="%s" y="175" textLength="%s" font-weight="bold">%s</text></g></svg>'
+                % (fmt(lw + mw), msg, msg, fmt(mw), fmt((lw + mw / 2) * 10), fmt(82.5 * len(msg)), msg), end='')
+          PY
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add stars-badge.json
+          git add stars-badge.json stars-badge.svg
           git diff --cached --quiet || (git commit -m "chore: update total stars badge" && git push origin badges)
