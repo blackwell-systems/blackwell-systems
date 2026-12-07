@@ -4,6 +4,8 @@
 
 ## Blackwell Systems: строим стек агентного ИИ, публикуем доказательства
 
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png" align="right" width="160" alt="Dayna Blackwell">
+
 Основатель: Dayna Blackwell. Я создаю открытую инфраструктуру, на которой работает стек агентного ИИ, и предоставляю доказательства, подкрепляющие её: устойчивые агенты, форматы передачи данных, интеллектуальный анализ кода, инструментарий MCP и тестирование на соответствие, с исследованиями в основе. Независимо, доказательства прежде всего.
 
 **Используется в 130+ репозиториях 70+ организаций, более 1,5 млн загрузок**, включая Chrome DevTools MCP от Google, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda и Flipt.
