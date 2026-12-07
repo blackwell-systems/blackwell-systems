@@ -4,7 +4,7 @@
 
 ## Blackwell Systems：构建智能体技术栈，发布可验证的证据
 
-<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=2" align="right" width="220" alt="Dayna Blackwell">
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=3" align="right" width="220" alt="Dayna Blackwell">
 
 创始人：Dayna Blackwell。我构建智能体 AI 技术栈赖以运行的开放基础设施，并交付支撑它的证据：持久化智能体、线路格式、代码智能、MCP 工具链以及一致性测试，其背后皆有研究支撑。独立，证据优先。
 
