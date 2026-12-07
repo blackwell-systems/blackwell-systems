@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-05'
+verified: '2026-12-06'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -826,7 +826,7 @@ adopters:
   evidence: agent/mcp.json
   individual: true
 - project: agent-lsp
-  repo: emerconn/wyoming-whistle
+  repo: emerconn/quickwah
   category: dev environment
   how: agent-lsp MCP server (rust-analyzer) configured for Rust code intelligence, documented in AGENTS.md
   evidence: .agents/plugins/rust-lsp/mcp_config.json

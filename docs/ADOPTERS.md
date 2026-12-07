@@ -1,6 +1,6 @@
 # Adopters
 
-Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-05.
+Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-06.
 
 **136 repositories across 73 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
 
@@ -18,8 +18,8 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 92,434 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60,991 | Optional GCF output for MCP tool results | `package.json` |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 92,497 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 61,152 | Optional GCF output for MCP tool results | `package.json` |
 | [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,471 | Optional GCF output (gcf-python) | `pyproject.toml` |
 | [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 739 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
 | [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 643 | GCF context encoding | `package.json` |
@@ -33,7 +33,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [gensecaihq/pfsense-mcp-server](https://github.com/gensecaihq/pfsense-mcp-server) | 126 | Opt-in GCF responses | `src/server.py` |
 | [sieteunoseis/mcp-cisco-support](https://github.com/sieteunoseis/mcp-cisco-support) | 35 | GCF response format | `package.json` |
 | [NETGVai/NeuroNest](https://github.com/NETGVai/NeuroNest) | 20 | GCF serializer | `package.json` |
-| [operasoftware/opera-devtools-mcp](https://github.com/operasoftware/opera-devtools-mcp) | 16 | Optional GCF output for MCP tool results | `package.json` |
+| [operasoftware/opera-devtools-mcp](https://github.com/operasoftware/opera-devtools-mcp) | 17 | Optional GCF output for MCP tool results | `package.json` |
 | [hewimetall/vmcp](https://github.com/hewimetall/vmcp) | 13 | GCF output from its MCP gateway | `crates/vmcp-server/src/gcf_out.rs` |
 | [thawkins/ragent](https://github.com/thawkins/ragent) | 11 | GCF crate behind a config flag | `crates/ragent-config/src/gcf.rs` |
 | [dmmdea/offload-harness](https://github.com/dmmdea/offload-harness) | 4 | GCF encoding in its harness | `internal/gcf/gcf.go` |
@@ -50,11 +50,11 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 221 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
+| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 222 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
 | [nix-community/nur-combined](https://github.com/nix-community/nur-combined) | 207 | Packaged in the Nix User Repository | `NUR package` |
 | [liuyanghejerry/Clausura](https://github.com/liuyanghejerry/Clausura) | 205 | agent-lsp as a command backend for CI code review | `examples/mcp-lsp-review.yaml` |
 | [sudosubin/agents.nix](https://github.com/sudosubin/agents.nix) | 22 | agent-lsp skills packaged for Nix | `skills` |
-| [swordtraveller/codey](https://github.com/swordtraveller/codey) | 18 | Desktop agent app with built-in agent-lsp integration and guidance | `src/main/mcp/tool-provider.ts` |
+| [swordtraveller/codey](https://github.com/swordtraveller/codey) | 20 | Desktop agent app with built-in agent-lsp integration and guidance | `src/main/mcp/tool-provider.ts` |
 | [artemnoor/CodeSlicer](https://github.com/artemnoor/CodeSlicer) | 14 | CI tests against agent-lsp | `pyproject.toml` |
 | [hewimetall/vmcp](https://github.com/hewimetall/vmcp) | 13 | agent-lsp as the LSP layer behind its gateway | `scripts/run-agent-lsp.sh` |
 | [krabka-io/krabka-broker](https://github.com/krabka-io/krabka-broker) | 11 | agent-lsp in project MCP config | `.mcp.json` |
@@ -100,7 +100,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [WYRE-AI/connectwise-manage-mcp](https://github.com/WYRE-AI/connectwise-manage-mcp) | 32 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/ninjaone-mcp](https://github.com/WYRE-AI/ninjaone-mcp) | 32 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/itglue-mcp](https://github.com/WYRE-AI/itglue-mcp) | 17 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
-| [WYRE-AI/cipp-mcp](https://github.com/WYRE-AI/cipp-mcp) | 13 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
+| [WYRE-AI/cipp-mcp](https://github.com/WYRE-AI/cipp-mcp) | 14 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/proofpoint-mcp](https://github.com/WYRE-AI/proofpoint-mcp) | 6 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/action1-mcp](https://github.com/WYRE-AI/action1-mcp) | 5 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/datto-rmm-mcp](https://github.com/WYRE-AI/datto-rmm-mcp) | 5 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
