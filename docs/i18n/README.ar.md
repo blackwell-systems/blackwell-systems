@@ -4,7 +4,7 @@
 
 ## Blackwell Systems: بناء منظومة الوكلاء ونشر الأدلة
 
-<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png" align="right" width="220" alt="Dayna Blackwell">
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=2" align="right" width="220" alt="Dayna Blackwell">
 
 المؤسِّسة: Dayna Blackwell. أبني البنية التحتية المفتوحة التي تعمل عليها منظومة الذكاء الاصطناعي الوكيلي، وأقدّم الأدلة التي تدعمها: وكلاء دائمون، وصيغ نقل بيانات، وذكاء بَرمجي للشفرة، وأدوات MCP، واختبارات المطابقة، مع البحث في الأساس. مستقلة، والدليل أولاً.
 
