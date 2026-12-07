@@ -66,7 +66,7 @@
 
 <a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
 
-بنية تحتية للذكاء البَرمجي للشفرة مخصّصة لوكلاء الذكاء الاصطناعي. 65 أداة، و30 لغة مُتحقَّقًا منها عبر CI، و24 سير عمل للوكلاء. ملف Go تنفيذي واحد. يستخدم GCF بوصفه صيغة الإخراج الافتراضية. يستخدمه 41 مستودعًا لدى 25 منظمة.
+بنية تحتية للذكاء البَرمجي للشفرة مخصّصة لوكلاء الذكاء الاصطناعي. 66 أداة، و33 لغة مُتحقَّقًا منها عبر CI، و24 سير عمل للوكلاء. ملف Go تنفيذي واحد. يستخدم GCF بوصفه صيغة الإخراج الافتراضية. يستخدمه 49 مستودعًا لدى 30 منظمة.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)

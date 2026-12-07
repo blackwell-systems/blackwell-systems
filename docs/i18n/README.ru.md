@@ -66,7 +66,7 @@ AI-нативный формат передачи структурированн
 
 <a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
 
-Инфраструктура интеллектуального анализа кода для ИИ-агентов. 65 инструментов, 30 языков с проверкой в CI, 24 агентных рабочих процесса. Единый бинарник на Go. По умолчанию использует GCF как формат вывода. Используется в 41 репозитории 25 организаций.
+Инфраструктура интеллектуального анализа кода для ИИ-агентов. 66 инструментов, 33 языка с проверкой в CI, 24 агентных рабочих процесса. Единый бинарник на Go. По умолчанию использует GCF как формат вывода. Используется в 49 репозиториях 30 организаций.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
