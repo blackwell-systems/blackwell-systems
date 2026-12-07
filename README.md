@@ -10,7 +10,7 @@ Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack r
 
 **My work is used by 130+ repositories across 70+ organizations, with 1.5M+ downloads**, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt.
 
-**Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** During nearly five years at Best Western Hotels & Resorts, most of them on the core loyalty platform serving 10+ million members, I led the company-wide rollout of AI-assisted engineering for 50-100 engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below. Contact: dayna@blackwell-systems.com
+**Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** I spent more than four years at Best Western Hotels & Resorts, most of them on the core loyalty platform serving 10+ million members, and led the rollout of AI-assisted engineering for 50-100 of its engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below. Contact: dayna@blackwell-systems.com
 
 ---
 
