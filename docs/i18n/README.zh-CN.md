@@ -18,7 +18,7 @@
 
 *Packt 出版。*
 
-用 Go 标准库从零构建一个 AI 智能体，从第一个请求一直到生产环境，借此理解智能体的工作原理。17 章，776 页：智能体循环、工具调用、上下文、流式输出、MCP、跨模型评测、沙箱与提示注入防御，以及永不重复执行动作的抗崩溃运行。所有示例均可离线运行，无需 API 密钥。
+用 Go 标准库从零构建一个 AI 智能体，从第一个请求一直到生产环境，借此理解智能体的工作原理。17 章，786 页：智能体循环、工具调用、上下文、流式输出、MCP、跨模型评测、沙箱与提示注入防御，以及永不重复执行动作的抗崩溃运行。所有示例均可离线运行，无需 API 密钥。
 
 [购买（$29）](https://blackwellsystems.gumroad.com/l/go-agents) · [图书](https://golang-agents.com) · [免费样章（27 页）](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf) · [代码](https://github.com/blackwell-systems/go-agents-book-code) · [Packt 版](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 
@@ -152,7 +152,7 @@ BPE 合并决策如何永久性地塑造 transformer 的内部组织。43 个 to
 以内容寻址作为软件关系智能的计算原语。比 GitNexus 精确 2.75 倍（p=0.0003），在企业级仓库上的索引速度快 193 倍。
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653786-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
 研究长生命周期对象在 slab 与 arena 分配器中造成多少内存开销、该开销如何随页大小增长，以及按生命周期路由分配何时能够收回这部分内存。在 jemalloc 与 mimalloc 上进行了测试，296 项事先写定的预测中有 277 项成立，并重放了 Redis、SQLite、GCC、nginx 和 CPython 的分配轨迹；还提供一种基于单条轨迹的检查，用于判断按生命周期路由是否值得。
 [Explore the project](https://github.com/blackwell-systems/drainability)
 

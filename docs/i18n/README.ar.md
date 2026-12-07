@@ -18,7 +18,7 @@
 
 *من إصدار Packt.*
 
-تعلّم كيف تعمل وكلاء الذكاء الاصطناعي عبر بناء وكيل بلغة Go باستخدام المكتبة القياسية، من أول طلب حتى بيئة الإنتاج. 17 فصلًا و776 صفحة: حلقة الوكيل، واستدعاء الأدوات، والسياق، والبث، وMCP، والتقييم عبر النماذج، والعزل والدفاع ضد حقن التعليمات، وتشغيلات تتحمّل الأعطال ولا تكرّر أي إجراء. كل مثال يعمل دون اتصال ودون مفتاح API.
+تعلّم كيف تعمل وكلاء الذكاء الاصطناعي عبر بناء وكيل بلغة Go باستخدام المكتبة القياسية، من أول طلب حتى بيئة الإنتاج. 17 فصلًا و786 صفحة: حلقة الوكيل، واستدعاء الأدوات، والسياق، والبث، وMCP، والتقييم عبر النماذج، والعزل والدفاع ضد حقن التعليمات، وتشغيلات تتحمّل الأعطال ولا تكرّر أي إجراء. كل مثال يعمل دون اتصال ودون مفتاح API.
 
 [شراء (29$)](https://blackwellsystems.gumroad.com/l/go-agents) · [الكتاب](https://golang-agents.com) · [عيّنة مجانية (27 صفحة)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf) · [الشيفرة](https://github.com/blackwell-systems/go-agents-book-code) · [نسخة Packt](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 
@@ -152,7 +152,7 @@
 العنونة بالمحتوى بوصفها بدائية حوسبية لذكاء العلاقات البرمجية. أدقّ بمقدار 2.75 ضعفًا من GitNexus (p=0.0003)، وأسرع في الفهرسة بمقدار 193 ضعفًا على المستودعات المؤسسية.
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653786-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
 كم تكلّف الكائنات طويلة العمر من الذاكرة في مُخصِّصات slab وarena، وكيف تزداد هذه الكلفة مع حجم الصفحة، ومتى يستعيدها توجيه التخصيصات حسب العمر. اختُبر على jemalloc وmimalloc: صحّت 277 من أصل 296 تنبؤًا كُتبت قبل التشغيل، مع إعادة تشغيل آثار التخصيص لبرامج Redis وSQLite وGCC وnginx وCPython؛ ويتضمن فحصًا من أثر واحد لمعرفة ما إذا كان التوجيه حسب العمر مجديًا.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
