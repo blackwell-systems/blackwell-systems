@@ -22,20 +22,6 @@ Learn how AI agents work by building one in Go, from the first request to produc
 
 [Packt](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) · [Gumroad](https://blackwellsystems.gumroad.com/l/go-agents) · [Leanpub](https://leanpub.com/building-ai-agents-in-go) · [Book site](https://golang-agents.com) · [Free sample (27 pages)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf) · [Code](https://github.com/blackwell-systems/go-agents-book-code)
 
-### Bibliomatics
-
-<a href="https://github.com/blackwell-systems/bibliomatics"><img src="https://raw.githubusercontent.com/blackwell-systems/bibliomatics/main/assets/branding/bibliomatics.png" width="50%" alt="Bibliomatics"></a>
-
-Build technical books the way you build software: with tests, dependency checks and evidence you can trust. A book that renders cleanly is not necessarily correct: its code examples may no longer run, a cross-reference may point at a section that moved, or a concept may be used before it is explained. Bibliomatics checks these things the way CI checks code, runs the code examples and compares their output with what the book prints, verifies rendered PDFs (pages, fonts, links, printed index page numbers), and seals the results in a receipt tied to the exact inputs. One Go binary with no third-party dependencies, a command line, a local browser workbench (Studio) and a read-only MCP adapter. Used on a Go standard library reference of roughly 1,500 to 2,000 pages.
-
-<a href="https://github.com/blackwell-systems/bibliomatics"><img src="https://raw.githubusercontent.com/blackwell-systems/bibliomatics/main/assets/screenshots/studio-overview.png" width="50%" alt="Bibliomatics Studio overview: sections, parser nodes, includes, and a receipt showing the evidence is current"></a>
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/blackwell-systems/bibliomatics)
-[![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/bibliomatics)
-
-[Repository](https://github.com/blackwell-systems/bibliomatics) ·
-[How it was built](https://blog.blackwell-systems.com/posts/bibliomatics-publication-engineering/)
-
 ### GCF (Graph Compact Format)
 
 <a href="https://github.com/blackwell-systems/gcf"><img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/gcf-hero-wire-delta.png" width="75%" alt="GCF"></a>
@@ -84,6 +70,18 @@ Code intelligence infrastructure for AI agents. 65 tools, 30 CI-verified languag
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
+
+### Bibliomatics
+
+<a href="https://github.com/blackwell-systems/bibliomatics"><img src="https://raw.githubusercontent.com/blackwell-systems/bibliomatics/main/assets/branding/bibliomatics2.png" width="50%" alt="Bibliomatics"></a>
+
+Agent-native publication engineering. Build technical books the way you build software: check includes, cross-references and concept order, run the code examples and compare their output with what the book prints, verify rendered PDFs, and seal the results in a receipt tied to the exact inputs. One Go binary with no third-party dependencies, a command line, a local browser workbench, and a read-only MCP adapter.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/blackwell-systems/bibliomatics)
+[![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/bibliomatics)
+
+[Repository](https://github.com/blackwell-systems/bibliomatics) ·
+[How it was built](https://blog.blackwell-systems.com/posts/bibliomatics-publication-engineering/)
 
 ### mcp-assert
 
