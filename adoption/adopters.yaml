@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-07'
+verified: '2026-12-09'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -837,6 +837,12 @@ adopters:
   how: Agent catalog entry with npm install, update and detection commands
   evidence: catalog.json
   individual: false
+- project: agent-lsp
+  repo: GoldenEoin1983/Scooped
+  category: packaging
+  how: Scoop manifest that installs and auto-updates agent-lsp from its Windows releases
+  evidence: bucket/agent-lsp.json
+  individual: true
 without_public_repo:
 - project: GCF
   name: Open Data Products SDK

@@ -61,7 +61,7 @@
 
 <a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
 
-面向 AI 智能体的代码智能基础设施。66 个工具，33 种经 CI 验证的语言，24 个智能体工作流。单个 Go 二进制文件。默认使用 GCF 作为输出格式。已被 31 个组织的 50 个代码仓库使用。
+面向 AI 智能体的代码智能基础设施。66 个工具，33 种经 CI 验证的语言，24 个智能体工作流。单个 Go 二进制文件。默认使用 GCF 作为输出格式。已被 32 个组织的 51 个代码仓库使用。
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
