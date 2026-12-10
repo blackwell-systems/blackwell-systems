@@ -45,6 +45,23 @@
 
 ---
 
+### GCP Emulator Suite
+
+تطبيقات محلية لواجهات Google Cloud البرمجية لأغراض التطوير والتكامل المستمر. لا حاجة إلى أي بيانات اعتماد لـ GCP. تستخدمها 13 مشروعًا، من بينها Consensys وApereo CAS وFlipt وCamunda.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
+
+[Secret Manager](https://github.com/blackwell-systems/gcp-secret-manager-emulator) (أكثر من 490 ألف تنزيل) ·
+[KMS](https://github.com/blackwell-systems/gcp-kms-emulator) ·
+[IAM](https://github.com/blackwell-systems/gcp-iam-emulator) ·
+[Eventarc](https://github.com/blackwell-systems/gcp-eventarc-emulator) ·
+[Auth](https://github.com/blackwell-systems/gcp-emulator-auth) ·
+[IAM Control Plane](https://github.com/blackwell-systems/gcp-iam-control-plane) ·
+[Core](https://github.com/blackwell-systems/gcp-emulator)
+
+---
+
 ### agent-lsp
 
 <a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
@@ -121,23 +138,6 @@
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/goldenthread)
-
----
-
-### GCP Emulator Suite
-
-تطبيقات محلية لواجهات Google Cloud البرمجية لأغراض التطوير والتكامل المستمر. لا حاجة إلى أي بيانات اعتماد لـ GCP. تستخدمها 13 مشروعًا، من بينها Consensys وApereo CAS وFlipt وCamunda.
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
-
-[Secret Manager](https://github.com/blackwell-systems/gcp-secret-manager-emulator) (أكثر من 490 ألف تنزيل) ·
-[KMS](https://github.com/blackwell-systems/gcp-kms-emulator) ·
-[IAM](https://github.com/blackwell-systems/gcp-iam-emulator) ·
-[Eventarc](https://github.com/blackwell-systems/gcp-eventarc-emulator) ·
-[Auth](https://github.com/blackwell-systems/gcp-emulator-auth) ·
-[IAM Control Plane](https://github.com/blackwell-systems/gcp-iam-control-plane) ·
-[Core](https://github.com/blackwell-systems/gcp-emulator)
 
 ---
 
