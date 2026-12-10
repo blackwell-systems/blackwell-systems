@@ -145,42 +145,42 @@
 
 11 ورقة منشورة ذاتيًا (معرّفات Zenodo DOI)، عدد منها حظي باستجابة من الصناعة. برنامج بحثي حول اقتران المُرمِّز والانتباه يُثبت أن قرارات دمج BPE تُقيّد سعة انتباه المُحوِّل بصورة دائمة، إضافةً إلى أعمال أنظمة حول التقارب الموزَّع واسترجاع الذاكرة.
 
-**Tokenizer-Attention Coupling** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20925910-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20925910)
+**Tokenizer-Attention Coupling** [doi:10.5281/zenodo.20925910](https://doi.org/10.5281/zenodo.20925910)
 كيف تُشكّل قرارات دمج BPE التنظيم الداخلي للمُحوِّل بصورة دائمة. 43 مُرمِّزًا، و20 مزوّدًا. تجربة مضبوطة: نماذج متطابقة، ومُرمِّز مختلف. تُنتج حواجز الدمج فهمًا للبيانات المُهيكلة أفضل بمقدار 3-738 ضعفًا، دون أي كلفة على اللغة الطبيعية. استئصال سببي من 18 مرحلة عبر بنيتين ومقياسين و3 مجالات.
 
-**Stranded Attention** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21158886-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21158886)
+**Stranded Attention** [doi:10.5281/zenodo.21158886](https://doi.org/10.5281/zenodo.21158886)
 نمط إخفاق لم يُوصَف من قبل: كل رأس انتباه في نموذج BPE قياسي يمتلك سعة بنيوية يمنعها المُرمِّز بصورة دائمة. تُظهر كل الرؤوس البالغ عددها 384 عند 410M و768 عند 1.3B انتباهًا للفواصل أكثر بأربعة أضعاف في ظل حدود نظيفة. تظهر فجوة الإحباط البالغة 40 نقطة مئوية بحلول الخطوة 5,000 ولا تُغلق أبدًا.
 
-**Developmental Atlas of Attention Head Specialization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21205389-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21205389)
+**Developmental Atlas of Attention Head Specialization** [doi:10.5281/zenodo.21205389](https://doi.org/10.5281/zenodo.21205389)
 أول أطلس لتخصّص الرؤوس على نطاق واسع: 384 رأسًا، و7 سلوكيات، و131 نقطة تفتيش، و7 عمليات تشغيل، وبنيتان. ضريبة سعة BPE مستقلة عن البنية (+64.3% لـ NeoX، +67.0% لـ Llama). ما بين 48-56% من سعة الانتباه في BPE القياسي غير مُنتِج.
 
-**Structural Ambiguity in JSON Tokenization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20789619-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20789619)
+**Structural Ambiguity in JSON Tokenization** [doi:10.5281/zenodo.20789619](https://doi.org/10.5281/zenodo.20789619)
 تحليل عابر للمُرمِّزات عبر 8 مُرمِّزات و6 مزوّدين. تندمج أسماء حقول JSON مع علامة الاقتباس الافتتاحية على 50-63% من المُرمِّزات. معدل دمج حدود JSON 8.93% مقابل 1.00% للخط العمودي (pipe)؛ وعلامة الجدولة في TOON 59.82%. تبلغ نفقات JSON الإضافية 81% عند 500 صف.
 
-**Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+**Graph Compact Format (GCF)** [doi:10.5281/zenodo.20579817](https://doi.org/10.5281/zenodo.20579817)
 صيغة نقل بيانات أصيلة للذكاء الاصطناعي مخصّصة للبيانات المُهيكلة. أكثر من 2,500 تقييم عبر 11 نموذجًا و4 مزوّدين. أكثر من 43 مليار دورة ذهاب وإياب بلا فقدان. تستخدمها 28 مشروعًا خارج [Blackwell Systems](https://blackwell-systems.com). أكثر من 580 ألف تنزيل. Spec v3.6.0 Stable.
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
-**The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)
+**The Hierarchical Identity Architecture** [doi:10.5281/zenodo.20342255](https://doi.org/10.5281/zenodo.20342255)
 العنونة بالمحتوى بوصفها بدائية حوسبية لذكاء العلاقات البرمجية. أدقّ بمقدار 2.75 ضعفًا من GitNexus (p=0.0003)، وأسرع في الفهرسة بمقدار 193 ضعفًا على المستودعات المؤسسية.
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [doi:10.5281/zenodo.18653776](https://doi.org/10.5281/zenodo.18653776)
 كم تكلّف الكائنات طويلة العمر من الذاكرة في مُخصِّصات slab وarena، وكيف تزداد هذه الكلفة مع حجم الصفحة، ومتى يستعيدها توجيه التخصيصات حسب العمر. اختُبر على jemalloc وmimalloc: صحّت 277 من أصل 296 تنبؤًا كُتبت قبل التشغيل، مع إعادة تشغيل آثار التخصيص لبرامج Redis وSQLite وGCC وnginx وCPython؛ ويتضمن فحصًا من أثر واحد لمعرفة ما إذا كان التوجيه حسب العمر مجديًا.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
-**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)
+**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [doi:10.5281/zenodo.23311489](https://doi.org/10.5281/zenodo.23311489)
 متى يمكن للإصلاح أن يحل محل التبادلية؟ شروط دقيقة على ثلاثة مستويات مع تسلسل هرمي مُثبت بينها، ينظمها إطار من ثلاث طبقات في أطلس يضم 60 حالة. اختُبر حيث كان يمكن أن يفشل: مع تجميد الإطار استُعيد الاستقرار الذاتي لدايكسترا والتقارب الثابت (invariant confluence)، وتأكد تنبؤان سُجّلا مسبقًا، أحدهما عن النسخ المتماثل في CouchDB/PouchDB (أُبلغ عنه للمطورين). 4,797 نتيجة متحقَّق منها آليًا في Coq، دون أي مسلّمات.
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence) · [Site](https://blackwell-systems.github.io/normalization-confluence/) · [Engineer's guide](https://blackwell-systems.github.io/normalization-confluence/guide/)
 
-**Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18671870-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18671870)
+**Normalization Confluence** [doi:10.5281/zenodo.18671870](https://doi.org/10.5281/zenodo.18671870)
 تقارب بلا تنسيق عبر تعويض مُؤسَّس على نحوٍ سليم. نظام التقارب الثالث إلى جانب CRDTs والتقارب الثابت (invariant confluence): قد تتعارض العمليات وتكسر الثوابت، ومع إصلاحٍ منتهٍ تتقارب النسخ إذا وفقط إذا تحقق شرطان قابلان للتحقق.
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence)
 
-**Federated Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18677400-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18677400)
+**Federated Normalization Confluence** [doi:10.5281/zenodo.18677400](https://doi.org/10.5281/zenodo.18677400)
 تقارب متعدد المؤسسات عبر الحفاظ على صلاحية التشاكل (morphism) فوق شبكات لا دورية.
 
-**The Categorical Structure of Federated Convergence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311468-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311468)
+**The Categorical Structure of Federated Convergence** [doi:10.5281/zenodo.23311468](https://doi.org/10.5281/zenodo.23311468)
 الحالات المتسقة للاتحاد بوصفها نهاية محدودة، واللصق عبر الاتحادات الفرعية، والعائق على الدورات بوصفه هولونومية. الحد الأدنى الدقيق للتنسيق مسألة NP-صعبة وقابلة للحل بمعامل ثابت في حجم النواة المنسَّقة. النتائج البنيوية مُتحقَّق منها آليًا في Coq.
 
 ---

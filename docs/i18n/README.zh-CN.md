@@ -145,42 +145,42 @@
 
 11 篇自主发表的论文（Zenodo DOI），其中数篇已获得业界回应。一项关于 tokenizer 与注意力耦合的研究计划，证明了 BPE 合并决策会永久性地约束 transformer 的注意力容量，另有关于分布式收敛与内存回收的系统性工作。
 
-**Tokenizer-Attention Coupling** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20925910-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20925910)
+**Tokenizer-Attention Coupling** [doi:10.5281/zenodo.20925910](https://doi.org/10.5281/zenodo.20925910)
 BPE 合并决策如何永久性地塑造 transformer 的内部组织。43 个 tokenizer，20 家提供商。受控实验：相同模型，不同 tokenizer。合并屏障带来 3-738 倍更强的结构化数据理解能力，且自然语言方面零代价。跨 2 种架构、2 种规模、3 个领域的 18 阶段因果消融。
 
-**Stranded Attention** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21158886-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21158886)
+**Stranded Attention** [doi:10.5281/zenodo.21158886](https://doi.org/10.5281/zenodo.21158886)
 一种此前未被描述的失效模式：标准 BPE 模型中的每一个注意力头都拥有被 tokenizer 永久阻断的结构性容量。在 410M 规模下的全部 384 个头以及 1.3B 规模下的 768 个头，在边界清晰的情况下均显示出 4 倍的分隔符注意力。40pp 的挫败差距在第 5,000 步时便已出现，且永不闭合。
 
-**Developmental Atlas of Attention Head Specialization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21205389-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21205389)
+**Developmental Atlas of Attention Head Specialization** [doi:10.5281/zenodo.21205389](https://doi.org/10.5281/zenodo.21205389)
 首份大规模的注意力头专门化图谱：384 个头，7 种行为，131 个检查点，7 次运行，2 种架构。BPE 容量税与架构无关（NeoX +64.3%，Llama +67.0%）。标准 BPE 中 48-56% 的注意力容量无实际产出。
 
-**Structural Ambiguity in JSON Tokenization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20789619-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20789619)
+**Structural Ambiguity in JSON Tokenization** [doi:10.5281/zenodo.20789619](https://doi.org/10.5281/zenodo.20789619)
 跨 8 个 tokenizer、6 家提供商的分析。JSON 字段名在 50-63% 的 tokenizer 上会与起始引号融合。JSON 边界合并率为 8.93%，而竖线为 1.00%；TOON 制表符为 59.82%。在 500 行时，JSON 开销高达 81%。
 
-**Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+**Graph Compact Format (GCF)** [doi:10.5281/zenodo.20579817](https://doi.org/10.5281/zenodo.20579817)
 面向 AI 原生的结构化数据线路格式。跨 11 个模型、4 家提供商的 2,500+ 次评测。43B+ 次无损往返。已被 [Blackwell Systems](https://blackwell-systems.com) 以外的 28 个项目使用。下载量 700K+。Spec v3.6.0 Stable。
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
-**The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)
+**The Hierarchical Identity Architecture** [doi:10.5281/zenodo.20342255](https://doi.org/10.5281/zenodo.20342255)
 以内容寻址作为软件关系智能的计算原语。比 GitNexus 精确 2.75 倍（p=0.0003），在企业级仓库上的索引速度快 193 倍。
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [doi:10.5281/zenodo.18653776](https://doi.org/10.5281/zenodo.18653776)
 研究长生命周期对象在 slab 与 arena 分配器中造成多少内存开销、该开销如何随页大小增长，以及按生命周期路由分配何时能够收回这部分内存。在 jemalloc 与 mimalloc 上进行了测试，296 项事先写定的预测中有 277 项成立，并重放了 Redis、SQLite、GCC、nginx 和 CPython 的分配轨迹；还提供一种基于单条轨迹的检查，用于判断按生命周期路由是否值得。
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
-**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)
+**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [doi:10.5281/zenodo.23311489](https://doi.org/10.5281/zenodo.23311489)
 何时修复可以替代交换性？在三个尺度上给出精确条件及经过证明的层级关系，并由三层框架组织成涵盖 60 种情形的图谱。在可能失败之处接受检验：在框架冻结的情况下复现了 Dijkstra 的自稳定性与不变量合流，两项预先登记的预测均获证实，其中一项关于 CouchDB/PouchDB 复制（已向上游报告）。4,797 条结果在 Coq 中机器验证，不依赖任何公理。
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence) · [Site](https://blackwell-systems.github.io/normalization-confluence/) · [Engineer's guide](https://blackwell-systems.github.io/normalization-confluence/guide/)
 
-**Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18671870-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18671870)
+**Normalization Confluence** [doi:10.5281/zenodo.18671870](https://doi.org/10.5281/zenodo.18671870)
 通过良基补偿实现无需协调的收敛。继 CRDT 与不变量合流之后的第三种收敛范式：操作可以相互冲突并破坏不变量；在修复过程必然终止的前提下，副本收敛当且仅当两个可检验的条件成立。
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence)
 
-**Federated Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18677400-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18677400)
+**Federated Normalization Confluence** [doi:10.5281/zenodo.18677400](https://doi.org/10.5281/zenodo.18677400)
 在无环网络上通过态射有效性保持实现多组织收敛。
 
-**The Categorical Structure of Federated Convergence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311468-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311468)
+**The Categorical Structure of Federated Convergence** [doi:10.5281/zenodo.23311468](https://doi.org/10.5281/zenodo.23311468)
 将联邦的一致状态刻画为有限极限，在子联邦上进行粘合，并将环上的障碍刻画为和乐（holonomy）。精确的最小协调问题是 NP 困难的，并且以被协调核心的规模为参数是固定参数可解的。结构性结果在 Coq 中机械化验证。
 
 ---

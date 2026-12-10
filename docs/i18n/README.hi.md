@@ -145,42 +145,42 @@ Go स्ट्रक्ट से TypeScript और Zod तक, सत्य �
 
 11 स्व-प्रकाशित पेपर (Zenodo DOI), जिनमें से कई को उद्योग की प्रतिक्रिया मिली। टोकनाइज़र-अटेंशन युग्मन पर एक शोध कार्यक्रम, जो सिद्ध करता है कि BPE मर्ज निर्णय ट्रांसफ़ॉर्मर की अटेंशन क्षमता को स्थायी रूप से सीमित करते हैं, साथ ही वितरित अभिसरण और मेमोरी पुनर्ग्रहण पर सिस्टम्स कार्य।
 
-**Tokenizer-Attention Coupling** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20925910-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20925910)
+**Tokenizer-Attention Coupling** [doi:10.5281/zenodo.20925910](https://doi.org/10.5281/zenodo.20925910)
 BPE मर्ज निर्णय किस तरह ट्रांसफ़ॉर्मर के आंतरिक संगठन को स्थायी रूप से आकार देते हैं। 43 टोकनाइज़र, 20 प्रदाता। नियंत्रित प्रयोग: समरूप मॉडल, भिन्न टोकनाइज़र। मर्ज अवरोधक संरचित डेटा की समझ में 3-738 गुना बेहतर परिणाम देते हैं, प्राकृतिक भाषा पर शून्य लागत के साथ। 2 आर्किटेक्चर, 2 स्केल, 3 डोमेन में 18-चरणीय कारणात्मक एब्लेशन।
 
-**Stranded Attention** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21158886-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21158886)
+**Stranded Attention** [doi:10.5281/zenodo.21158886](https://doi.org/10.5281/zenodo.21158886)
 एक पूर्व-अवर्णित विफलता मोड: एक मानक BPE मॉडल में प्रत्येक अटेंशन हेड में संरचनात्मक क्षमता होती है जिसे टोकनाइज़र स्थायी रूप से रोक देता है। 410M पर सभी 384 हेड और 1.3B पर 768 हेड स्पष्ट सीमाओं के तहत 4 गुना अधिक डिलिमिटर अटेंशन दिखाते हैं। 40pp फ़्रस्ट्रेशन अंतर चरण 5,000 तक प्रकट होता है और कभी बंद नहीं होता।
 
-**Developmental Atlas of Attention Head Specialization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21205389-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21205389)
+**Developmental Atlas of Attention Head Specialization** [doi:10.5281/zenodo.21205389](https://doi.org/10.5281/zenodo.21205389)
 बड़े पैमाने पर पहला हेड-विशेषज्ञता एटलस: 384 हेड, 7 व्यवहार, 131 चेकपॉइंट, 7 रन, 2 आर्किटेक्चर। BPE क्षमता कर आर्किटेक्चर-निरपेक्ष है (+64.3% NeoX, +67.0% Llama)। मानक BPE में 48-56% अटेंशन क्षमता अनुत्पादक है।
 
-**Structural Ambiguity in JSON Tokenization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20789619-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20789619)
+**Structural Ambiguity in JSON Tokenization** [doi:10.5281/zenodo.20789619](https://doi.org/10.5281/zenodo.20789619)
 8 टोकनाइज़र, 6 प्रदाताओं में क्रॉस-टोकनाइज़र विश्लेषण। JSON फ़ील्ड नाम 50-63% टोकनाइज़रों पर उद्घाटक उद्धरण चिह्न के साथ जुड़ जाते हैं। JSON सीमा मर्ज दर 8.93% बनाम पाइप के लिए 1.00%; TOON टैब 59.82%। JSON ओवरहेड 500 पंक्तियों पर 81% तक पहुँच जाता है।
 
-**Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+**Graph Compact Format (GCF)** [doi:10.5281/zenodo.20579817](https://doi.org/10.5281/zenodo.20579817)
 संरचित डेटा के लिए AI-नेटिव वायर फ़ॉर्मैट। 4 प्रदाताओं के 11 मॉडलों पर 2,500+ मूल्यांकन। 43B+ हानि-रहित राउंड-ट्रिप। [Blackwell Systems](https://blackwell-systems.com) के बाहर 28 प्रोजेक्टों द्वारा उपयोग किया जाता है। 700K+ डाउनलोड। Spec v3.6.0 Stable।
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
-**The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)
+**The Hierarchical Identity Architecture** [doi:10.5281/zenodo.20342255](https://doi.org/10.5281/zenodo.20342255)
 सॉफ़्टवेयर संबंध इंटेलिजेंस के लिए एक कम्प्यूटेशन आदिम के रूप में कंटेंट-एड्रेसिंग। GitNexus से 2.75 गुना अधिक सटीक (p=0.0003), एंटरप्राइज़ रिपॉज़िटरी पर 193 गुना तेज़ इंडेक्सिंग।
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [doi:10.5281/zenodo.18653776](https://doi.org/10.5281/zenodo.18653776)
 स्लैब और एरीना आवंटकों में दीर्घजीवी ऑब्जेक्ट कितनी मेमोरी की लागत लाते हैं, यह लागत पेज आकार के साथ कैसे बढ़ती है, और जीवनकाल के आधार पर आवंटन रूट करने से वह मेमोरी कब वापस मिलती है। jemalloc और mimalloc पर परीक्षण किया गया: रन से पहले लिखी गई 296 भविष्यवाणियों में से 277 सही निकलीं; साथ ही Redis, SQLite, GCC, nginx और CPython के आवंटन ट्रेस दोबारा चलाए गए। इसमें एक ट्रेस से की जाने वाली जाँच भी शामिल है कि जीवनकाल-आधारित रूटिंग फ़ायदेमंद होगी या नहीं।
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
-**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)
+**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [doi:10.5281/zenodo.23311489](https://doi.org/10.5281/zenodo.23311489)
 रिपेयर कब क्रमविनिमेयता (commutativity) की जगह ले सकता है? तीन स्तरों पर सटीक शर्तें और उनके बीच सिद्ध पदानुक्रम, जिन्हें तीन-परतीय ढाँचा 60 स्थितियों के एटलस में व्यवस्थित करता है। जहाँ यह विफल हो सकता था, वहीं परखा गया: ढाँचे को स्थिर रखकर Dijkstra का self-stabilization और इन्वेरिएंट कॉन्फ़्लुएंस पुनः प्राप्त हुए, और पहले से दर्ज दो भविष्यवाणियाँ सही निकलीं, जिनमें से एक CouchDB/PouchDB रेप्लिकेशन पर है (upstream को रिपोर्ट की गई)। 4,797 परिणाम Coq में मशीन द्वारा जाँचे गए, बिना किसी axiom के।
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence) · [Site](https://blackwell-systems.github.io/normalization-confluence/) · [Engineer's guide](https://blackwell-systems.github.io/normalization-confluence/guide/)
 
-**Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18671870-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18671870)
+**Normalization Confluence** [doi:10.5281/zenodo.18671870](https://doi.org/10.5281/zenodo.18671870)
 सुस्थापित क्षतिपूर्ति के माध्यम से समन्वय-मुक्त अभिसरण। CRDT और इन्वेरिएंट कॉन्फ़्लुएंस के साथ-साथ तीसरा अभिसरण नियम: ऑपरेशन आपस में टकरा सकते हैं और इन्वेरिएंट तोड़ सकते हैं, और समाप्त होने वाले रिपेयर के साथ रेप्लिका ठीक तभी अभिसरित होती हैं जब दो जाँचने योग्य शर्तें पूरी होती हैं।
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence)
 
-**Federated Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18677400-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18677400)
+**Federated Normalization Confluence** [doi:10.5281/zenodo.18677400](https://doi.org/10.5281/zenodo.18677400)
 अचक्रीय नेटवर्कों पर मॉर्फ़िज़्म वैधता संरक्षण के माध्यम से बहु-संगठनात्मक अभिसरण।
 
-**The Categorical Structure of Federated Convergence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311468-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311468)
+**The Categorical Structure of Federated Convergence** [doi:10.5281/zenodo.23311468](https://doi.org/10.5281/zenodo.23311468)
 फ़ेडरेशन की सुसंगत अवस्थाएँ एक परिमित सीमा (finite limit) के रूप में, उप-फ़ेडरेशनों पर ग्लूइंग, और चक्रों पर बाधा होलोनॉमी के रूप में। सटीक न्यूनतम समन्वय NP-कठिन है और समन्वित कोर के आकार में fixed-parameter tractable है। संरचनात्मक परिणाम Coq में यांत्रिक रूप से सत्यापित।
 
 ---

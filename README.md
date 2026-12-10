@@ -238,42 +238,42 @@ The reference local implementation of the Google Cloud KMS API for development a
 
 11 self-published papers (Zenodo DOIs), several with industry response. A research program on tokenizer-attention coupling proving that BPE merge decisions permanently constrain transformer attention capacity, plus systems work on distributed convergence and memory reclamation.
 
-**Tokenizer-Attention Coupling** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20925910-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20925910)
+**Tokenizer-Attention Coupling** [doi:10.5281/zenodo.20925910](https://doi.org/10.5281/zenodo.20925910)
 How BPE merge decisions permanently shape transformer internal organization. 43 tokenizers, 20 providers. Controlled experiment: identical models, different tokenizer. Merge barriers produce 3-738x better structured data comprehension, zero natural language cost. 18-phase causal ablation across 2 architectures, 2 scales, 3 domains.
 
-**Stranded Attention** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21158886-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21158886)
+**Stranded Attention** [doi:10.5281/zenodo.21158886](https://doi.org/10.5281/zenodo.21158886)
 A previously undescribed failure mode: every attention head in a standard BPE model has structural capacity the tokenizer permanently prevents. All 384 heads at 410M and 768 at 1.3B show 4x more delimiter attention under clean boundaries. The 40pp frustration gap appears by step 5,000 and never closes.
 
-**Developmental Atlas of Attention Head Specialization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21205389-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21205389)
+**Developmental Atlas of Attention Head Specialization** [doi:10.5281/zenodo.21205389](https://doi.org/10.5281/zenodo.21205389)
 First head-specialization atlas at scale: 384 heads, 7 behaviors, 131 checkpoints, 7 runs, 2 architectures. The BPE capacity tax is architecture-independent (+64.3% NeoX, +67.0% Llama). 48-56% of attention capacity in standard BPE is non-productive.
 
-**Structural Ambiguity in JSON Tokenization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20789619-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20789619)
+**Structural Ambiguity in JSON Tokenization** [doi:10.5281/zenodo.20789619](https://doi.org/10.5281/zenodo.20789619)
 Cross-tokenizer analysis across 8 tokenizers, 6 providers. JSON field names fuse with the opening quote on 50-63% of tokenizers. JSON boundary merge rate 8.93% vs 1.00% for pipe; TOON tab 59.82%. JSON overhead reaches 81% at 500 rows.
 
-**Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+**Graph Compact Format (GCF)** [doi:10.5281/zenodo.20579817](https://doi.org/10.5281/zenodo.20579817)
 The AI-native wire format for structured data. 2,500+ evaluations across 11 models and 4 providers. 43B+ lossless round-trips. Used by 28 projects outside [Blackwell Systems](https://blackwell-systems.com). 700K+ downloads. Spec v3.6.0 Stable.
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
-**The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)
+**The Hierarchical Identity Architecture** [doi:10.5281/zenodo.20342255](https://doi.org/10.5281/zenodo.20342255)
 Content-addressing as a computation primitive for software relationship intelligence. 2.75x more precise than GitNexus (p=0.0003), 193x faster indexing on enterprise repos.
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [doi:10.5281/zenodo.18653776](https://doi.org/10.5281/zenodo.18653776)
 How much memory long-lived objects cost in slab and arena allocators, how that grows with page size, and when routing allocations by lifetime recovers it. Tested on jemalloc and mimalloc with 277 of 296 predictions written down before the runs holding, plus replayed traces of Redis, SQLite, GCC, nginx and CPython; includes a one-trace check for whether lifetime routing will pay.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
-**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)
+**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [doi:10.5281/zenodo.23311489](https://doi.org/10.5281/zenodo.23311489)
 When can repair replace commutativity? Exact conditions at three scales with a proved hierarchy, organized by a three-layer framework into a 60-regime atlas. Tested where it could fail: Dijkstra's self-stabilization and invariant confluence recovered with the framework frozen, and two preregistered predictions confirmed, one on CouchDB/PouchDB replication (reported upstream). 4,797 results machine-checked in Coq, no axioms.
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence) · [Site](https://blackwell-systems.github.io/normalization-confluence/) · [Engineer's guide](https://blackwell-systems.github.io/normalization-confluence/guide/)
 
-**Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18671870-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18671870)
+**Normalization Confluence** [doi:10.5281/zenodo.18671870](https://doi.org/10.5281/zenodo.18671870)
 Coordination-free convergence via well-founded compensation. A third convergence regime alongside CRDTs and invariant confluence: operations may conflict and break invariants, and with a terminating repair, replicas converge exactly when two checkable conditions hold.
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence)
 
-**Federated Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18677400-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18677400)
+**Federated Normalization Confluence** [doi:10.5281/zenodo.18677400](https://doi.org/10.5281/zenodo.18677400)
 Multi-organizational convergence through morphism validity preservation over acyclic networks.
 
-**The Categorical Structure of Federated Convergence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311468-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311468)
+**The Categorical Structure of Federated Convergence** [doi:10.5281/zenodo.23311468](https://doi.org/10.5281/zenodo.23311468)
 A federation's consistent states as a finite limit, gluing over sub-federations, and the obstruction on cycles as holonomy. The exact minimum coordination is NP-hard and fixed-parameter tractable in the size of the coordinated core. Structural results mechanized in Coq.
 
 ---

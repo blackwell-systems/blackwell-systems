@@ -145,42 +145,42 @@ AI-нативный формат передачи структурированн
 
 11 самостоятельно опубликованных статей (Zenodo DOI), несколько из них получили отклик индустрии. Исследовательская программа по связи токенизатора и внимания, доказывающая, что решения о слияниях BPE навсегда ограничивают ёмкость внимания трансформера, плюс системные работы по распределённой сходимости и освобождению памяти.
 
-**Tokenizer-Attention Coupling** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20925910-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20925910)
+**Tokenizer-Attention Coupling** [doi:10.5281/zenodo.20925910](https://doi.org/10.5281/zenodo.20925910)
 Как решения о слияниях BPE навсегда формируют внутреннюю организацию трансформера. 43 токенизатора, 20 провайдеров. Контролируемый эксперимент: идентичные модели, разный токенизатор. Барьеры слияния дают в 3-738 раз лучшее понимание структурированных данных при нулевых потерях на естественном языке. 18-фазная причинная абляция на 2 архитектурах, 2 масштабах, 3 доменах.
 
-**Stranded Attention** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21158886-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21158886)
+**Stranded Attention** [doi:10.5281/zenodo.21158886](https://doi.org/10.5281/zenodo.21158886)
 Ранее не описанный режим отказа: каждая голова внимания в стандартной BPE-модели обладает структурной ёмкостью, которую токенизатор навсегда блокирует. Все 384 головы при 410M и 768 при 1.3B показывают в 4 раза больше внимания к разделителям при чистых границах. Разрыв фрустрации в 40 п.п. появляется к шагу 5000 и никогда не закрывается.
 
-**Developmental Atlas of Attention Head Specialization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21205389-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.21205389)
+**Developmental Atlas of Attention Head Specialization** [doi:10.5281/zenodo.21205389](https://doi.org/10.5281/zenodo.21205389)
 Первый масштабный атлас специализации голов: 384 головы, 7 типов поведения, 131 контрольная точка, 7 прогонов, 2 архитектуры. Ёмкостный налог BPE не зависит от архитектуры (+64.3% NeoX, +67.0% Llama). 48-56% ёмкости внимания в стандартной BPE непродуктивны.
 
-**Structural Ambiguity in JSON Tokenization** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20789619-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20789619)
+**Structural Ambiguity in JSON Tokenization** [doi:10.5281/zenodo.20789619](https://doi.org/10.5281/zenodo.20789619)
 Кросс-токенизаторный анализ на 8 токенизаторах и 6 провайдерах. Имена полей JSON сливаются с открывающей кавычкой на 50-63% токенизаторов. Частота слияния границ JSON 8.93% против 1.00% для вертикальной черты; табуляция TOON 59.82%. Накладные расходы JSON достигают 81% при 500 строках.
 
-**Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
+**Graph Compact Format (GCF)** [doi:10.5281/zenodo.20579817](https://doi.org/10.5281/zenodo.20579817)
 AI-нативный формат передачи структурированных данных. 2500+ оценок на 11 моделях от 4 провайдеров. 43 млрд+ проходов без потерь. Используется в 28 проектах вне [Blackwell Systems](https://blackwell-systems.com). 580 тыс.+ загрузок. Spec v3.6.0 Stable.
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
-**The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)
+**The Hierarchical Identity Architecture** [doi:10.5281/zenodo.20342255](https://doi.org/10.5281/zenodo.20342255)
 Адресация по содержимому как вычислительный примитив для интеллектуального анализа связей в ПО. В 2.75 раза точнее GitNexus (p=0.0003), индексация корпоративных репозиториев в 193 раза быстрее.
 [Explore the project](https://github.com/blackwell-systems/knowing) · [merkle-strata](https://github.com/blackwell-systems/merkle-strata)
 
-**Memory Drainability** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18653776-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18653776)
+**Memory Drainability** [doi:10.5281/zenodo.18653776](https://doi.org/10.5281/zenodo.18653776)
 Сколько памяти стоят долгоживущие объекты в slab- и arena-аллокаторах, как эта стоимость растёт с размером страницы и когда маршрутизация выделений по времени жизни её возвращает. Проверено на jemalloc и mimalloc: из 296 предсказаний, записанных до запусков, подтвердились 277; также воспроизведены трассы выделений Redis, SQLite, GCC, nginx и CPython. Включает проверку по одной трассе, показывающую, окупится ли маршрутизация по времени жизни.
 [Explore the project](https://github.com/blackwell-systems/drainability)
 
-**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311489-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311489)
+**Normalization Confluence: An Exact, Mechanized Theory of When Repair Can Replace Commutativity** [doi:10.5281/zenodo.23311489](https://doi.org/10.5281/zenodo.23311489)
 Когда восстановление может заменить коммутативность? Точные условия на трёх масштабах с доказанной иерархией, организованные трёхслойной моделью в атлас из 60 режимов. Проверено там, где могло не сработать: при замороженной модели воспроизведены самостабилизация Дейкстры и инвариантная конфлюэнтность, подтверждены два заранее зарегистрированных предсказания, одно из них о репликации CouchDB/PouchDB (сообщено разработчикам). 4 797 результатов проверены в Coq, без аксиом.
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence) · [Site](https://blackwell-systems.github.io/normalization-confluence/) · [Engineer's guide](https://blackwell-systems.github.io/normalization-confluence/guide/)
 
-**Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18671870-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18671870)
+**Normalization Confluence** [doi:10.5281/zenodo.18671870](https://doi.org/10.5281/zenodo.18671870)
 Сходимость без координации через вполне обоснованную компенсацию. Третий режим сходимости наряду с CRDT и инвариантной конфлюэнтностью: операции могут конфликтовать и нарушать инварианты, и при завершающемся восстановлении реплики сходятся тогда и только тогда, когда выполняются два проверяемых условия.
 [Explore the project](https://github.com/blackwell-systems/normalization-confluence)
 
-**Federated Normalization Confluence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18677400-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.18677400)
+**Federated Normalization Confluence** [doi:10.5281/zenodo.18677400](https://doi.org/10.5281/zenodo.18677400)
 Межорганизационная сходимость через сохранение валидности морфизмов над ациклическими сетями.
 
-**The Categorical Structure of Federated Convergence** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23311468-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23311468)
+**The Categorical Structure of Federated Convergence** [doi:10.5281/zenodo.23311468](https://doi.org/10.5281/zenodo.23311468)
 Согласованные состояния федерации как конечный предел, склейка по подфедерациям и препятствие на циклах как голономия. Точный минимум координации NP-труден и FPT по размеру координируемого ядра. Структурные результаты формализованы в Coq.
 
 ---
