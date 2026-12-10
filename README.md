@@ -120,8 +120,6 @@ Go structs to TypeScript and Zod, one source of truth. Discriminated unions, enu
 
 ### GCP Emulator Suite
 
-<a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/gcp-emulator-suite-adoption.png" width="75%" alt="GCP Emulator Suite: 640K+ downloads across the emulators, 17 projects run them in CI and integration tests, used by Apereo CAS, Flipt and Camunda"></a>
-
 Local implementations of Google Cloud APIs for development and CI. No GCP credentials required. Used by 17 projects, including Consensys, Apereo CAS, Flipt and Camunda.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
