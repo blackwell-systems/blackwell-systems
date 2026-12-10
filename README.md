@@ -79,7 +79,9 @@ The AI-native wire format for structured data. 100% comprehension on every front
 
 <a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
 
-Code intelligence infrastructure for AI agents. 66 tools, 33 CI-verified languages, 24 agent workflows. Single Go binary. Uses GCF as default output format. 100K+ downloads.
+**Code intelligence infrastructure for AI agents.**
+
+66 tools, 33 CI-verified languages, 24 agent workflows. Single Go binary. Uses GCF as default output format. 100K+ downloads.
 
 **Used by:** [NVIDIA Labs Skill2Env](https://github.com/NVlabs/Skill2Env) · [Nix User Repository](https://github.com/nix-community/nur-combined) · [Clausura](https://github.com/liuyanghejerry/Clausura) · [agentmanager](https://github.com/kevinelliott/agentmanager) · [Codey](https://github.com/swordtraveller/codey) · [CodeSlicer](https://github.com/artemnoor/CodeSlicer) · and many others
 
