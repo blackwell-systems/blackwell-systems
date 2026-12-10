@@ -1,8 +1,8 @@
 **English** · [简体中文](docs/i18n/README.zh-CN.md) · [Русский](docs/i18n/README.ru.md) · [हिन्दी](docs/i18n/README.hi.md) · [العربية](docs/i18n/README.ar.md)
 
-[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://github.com/blackwell-systems) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.svg)](https://github.com/blackwell-systems) [![Downloads](https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.svg)](https://blog.blackwell-systems.com/oss/)
+[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://blackwell-systems.com) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.svg)](https://github.com/blackwell-systems) [![Downloads](https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.svg)](https://blog.blackwell-systems.com/oss/)
 
-## Blackwell Systems: building the agentic stack, publishing the proof
+## [Blackwell Systems](https://blackwell-systems.com): building the agentic stack, publishing the proof
 
 <img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=3" align="right" width="220" alt="Dayna Blackwell">
 
@@ -50,7 +50,7 @@ Every result is measured from recorded runs. One sentence in a tool description 
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside Blackwell Systems, with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute. Zero training required.
+The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside [Blackwell Systems](https://blackwell-systems.com), with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute. Zero training required.
 
 > **GCF ships inside OmniRoute.** [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (93K stars) vendors GCF's encoder into its own compression engine, so everything built from it carries GCF: **13,798 forks** created since June 19, 2026, plus **56 standalone copies**. About 2,000 new forks arrive every month. [How this was measured](docs/OMNIROUTE.md)
 
@@ -222,7 +222,7 @@ First head-specialization atlas at scale: 384 heads, 7 behaviors, 131 checkpoint
 Cross-tokenizer analysis across 8 tokenizers, 6 providers. JSON field names fuse with the opening quote on 50-63% of tokenizers. JSON boundary merge rate 8.93% vs 1.00% for pipe; TOON tab 59.82%. JSON overhead reaches 81% at 500 rows.
 
 **Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
-The AI-native wire format for structured data. 2,500+ evaluations across 11 models and 4 providers. 43B+ lossless round-trips. Used by 28 projects outside Blackwell Systems. 700K+ downloads. Spec v3.6.0 Stable.
+The AI-native wire format for structured data. 2,500+ evaluations across 11 models and 4 providers. 43B+ lossless round-trips. Used by 28 projects outside [Blackwell Systems](https://blackwell-systems.com). 700K+ downloads. Spec v3.6.0 Stable.
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
 **The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)

@@ -1,8 +1,8 @@
 [English](../../README.md) · **简体中文** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
-[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://github.com/blackwell-systems) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
+[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://blackwell-systems.com) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
 
-## Blackwell Systems：构建智能体技术栈，发布可验证的证据
+## [Blackwell Systems](https://blackwell-systems.com)：构建智能体技术栈，发布可验证的证据
 
 <img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=3" align="right" width="220" alt="Dayna Blackwell">
 
@@ -37,7 +37,7 @@
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-面向 AI 原生的结构化数据线路格式。在每一款前沿模型上实现 100% 的理解率。相较 JSON 减少 50-92% 的 token。跨 11 个模型、4 家提供商的 2,500+ 次 LLM 评测。跨 5 种格式的 43B+ 次无损往返。已被 Blackwell Systems 以外的 28 个项目使用，下载量 700K+，包括 Chrome DevTools MCP、Opera 和 OmniRoute（90K+ 星标）；GCF 编码器被直接内置于 OmniRoute，此后创建的 13,000+ 个 OmniRoute 分叉也都携带它，另有 50+ 个基于 OmniRoute 代码构建的独立项目。无需任何训练。
+面向 AI 原生的结构化数据线路格式。在每一款前沿模型上实现 100% 的理解率。相较 JSON 减少 50-92% 的 token。跨 11 个模型、4 家提供商的 2,500+ 次 LLM 评测。跨 5 种格式的 43B+ 次无损往返。已被 [Blackwell Systems](https://blackwell-systems.com) 以外的 28 个项目使用，下载量 700K+，包括 Chrome DevTools MCP、Opera 和 OmniRoute（90K+ 星标）；GCF 编码器被直接内置于 OmniRoute，此后创建的 13,000+ 个 OmniRoute 分叉也都携带它，另有 50+ 个基于 OmniRoute 代码构建的独立项目。无需任何训练。
 
 | Spec and tooling | Implementations |
 | --- | --- |
@@ -158,7 +158,7 @@ BPE 合并决策如何永久性地塑造 transformer 的内部组织。43 个 to
 跨 8 个 tokenizer、6 家提供商的分析。JSON 字段名在 50-63% 的 tokenizer 上会与起始引号融合。JSON 边界合并率为 8.93%，而竖线为 1.00%；TOON 制表符为 59.82%。在 500 行时，JSON 开销高达 81%。
 
 **Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
-面向 AI 原生的结构化数据线路格式。跨 11 个模型、4 家提供商的 2,500+ 次评测。43B+ 次无损往返。已被 Blackwell Systems 以外的 28 个项目使用。下载量 700K+。Spec v3.6.0 Stable。
+面向 AI 原生的结构化数据线路格式。跨 11 个模型、4 家提供商的 2,500+ 次评测。43B+ 次无损往返。已被 [Blackwell Systems](https://blackwell-systems.com) 以外的 28 个项目使用。下载量 700K+。Spec v3.6.0 Stable。
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
 **The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)
