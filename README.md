@@ -83,23 +83,6 @@ The AI-native wire format for structured data. 100% comprehension on every front
 
 ---
 
-### GCP Emulator Suite
-
-Local implementations of Google Cloud APIs for development and CI. No GCP credentials required. Used by Apereo CAS, Camunda, Flipt and Consensys, among others.
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
-
-[Secret Manager](https://github.com/blackwell-systems/gcp-secret-manager-emulator) (575K+ downloads) ·
-[KMS](https://github.com/blackwell-systems/gcp-kms-emulator) ·
-[IAM](https://github.com/blackwell-systems/gcp-iam-emulator) ·
-[Eventarc](https://github.com/blackwell-systems/gcp-eventarc-emulator) ·
-[Auth](https://github.com/blackwell-systems/gcp-emulator-auth) ·
-[IAM Control Plane](https://github.com/blackwell-systems/gcp-iam-control-plane) ·
-[Core](https://github.com/blackwell-systems/gcp-emulator)
-
----
-
 ### GCP Secret Manager Emulator
 
 <a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/gcp-secret-manager-emulator-500k.png" width="50%" alt="gcp-secret-manager-emulator, 500K+ downloads"></a>
