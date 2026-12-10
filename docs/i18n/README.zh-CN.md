@@ -10,7 +10,9 @@
 
 **已被 70+ 个组织的 130+ 个代码仓库使用，下载量超过 150 万**，包括 Google 的 Chrome DevTools MCP、NVIDIA Labs、Opera、Consensys、Speakeasy、Apereo CAS、Camunda 和 Flipt。
 
-**开放工程与 AI 领导职位、兼职 CTO（fractional CTO）服务及顾问合作机会。** 我在 Best Western Hotels & Resorts 工作了近五年，其中大部分时间负责服务 1000 多万会员的核心会员忠诚度平台，并领导了面向其 50-100 名工程师的 AI 辅助工程推广。我还撰写了三本书，发布了 11 篇研究预印本，并构建了下方列出的开源 AI 工具。联系方式：dayna@blackwell-systems.com
+**开放工程与 AI 领导职位、兼职 CTO（fractional CTO）服务及顾问合作机会。** 我在 Best Western Hotels & Resorts 工作了近五年，其中大部分时间负责服务 1000 多万会员的核心会员忠诚度平台，并领导了面向其 50-100 名工程师的 AI 辅助工程推广。我还撰写了三本书，发布了 11 篇研究预印本，并构建了下方列出的开源 AI 工具。
+
+联系方式：dayna@blackwell-systems.com
 
 ---
 
