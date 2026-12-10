@@ -137,7 +137,9 @@ Local implementations of Google Cloud APIs for development and CI. No GCP creden
 
 <a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/gcp-secret-manager-emulator-500k.png" width="50%" alt="gcp-secret-manager-emulator, 500K+ downloads"></a>
 
-The reference local implementation of the Google Cloud Secret Manager API for development and CI. Native gRPC and REST in one process, with optional IAM enforcement so tests fail on permissions the way production would. 575K+ downloads, used in the test suites of Apereo CAS, Camunda and Flipt.
+The reference local implementation of the Google Cloud Secret Manager API for development and CI. Native gRPC and REST in one process, with optional IAM enforcement so tests fail on permissions the way production would. 575K+ downloads.
+
+**Used by:** [Apereo CAS](https://github.com/apereo/cas) · [Camunda](https://github.com/camunda/camunda) · [Flipt](https://github.com/flipt-io/flipt) · [Consensys web3signer](https://github.com/Consensys-Incorporated/web3signer) · [adorsys status-list-server](https://github.com/adorsys/status-list-server) · [minisky](https://github.com/qamarudeenm/minisky) · [dature](https://github.com/reagento/dature) · [SeedStream](https://github.com/mferretti/SeedStream) · [suve](https://github.com/mpyw/suve) · [dbadmin-mono](https://github.com/lagdo/dbadmin-mono) · [zuul](https://github.com/farmisen/zuul) · [bindan](https://github.com/wtnabe/bindan) · [Clapi](https://github.com/MakeForge/Clapi) · [Projeto2](https://github.com/2026-2-MCC2/Projeto2)
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
@@ -150,7 +152,9 @@ The reference local implementation of the Google Cloud Secret Manager API for de
 
 <a href="https://github.com/blackwell-systems/gcp-kms-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/gcp-kms-emulator/main/assets/social-preview.png" width="50%" alt="gcp-kms-emulator"></a>
 
-The reference local implementation of the Google Cloud KMS API for development and CI. Real encryption, signing and MAC operations, key versioning, rotation and key import, over gRPC and REST. Supports RSA, ECDSA, secp256k1 and Ed25519 signing, and the post-quantum algorithms Cloud KMS lists: ML-KEM, X-Wing, ML-DSA and SLH-DSA. Used by Akash Network's console and Octelium.
+The reference local implementation of the Google Cloud KMS API for development and CI. Real encryption, signing and MAC operations, key versioning, rotation and key import, over gRPC and REST. Supports RSA, ECDSA, secp256k1 and Ed25519 signing, and the post-quantum algorithms Cloud KMS lists: ML-KEM, X-Wing, ML-DSA and SLH-DSA.
+
+**Used by:** [Akash Network console](https://github.com/akash-network/console) · [Octelium](https://github.com/octelium/octelium-ee) · [Kronik](https://github.com/G-man3207/Kronik)
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-kms-emulator/blob/main/LICENSE)
