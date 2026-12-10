@@ -50,9 +50,20 @@ Every result is measured from recorded runs. One sentence in a tool description 
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside Blackwell Systems, with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute. Zero training required.
+The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. 700K+ downloads. Zero training required.
 
 > **GCF ships inside OmniRoute.** [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (93K stars) vendors GCF's encoder into its own compression engine, so everything built from it carries GCF: **13,798 forks** created since June 19, 2026, plus **56 standalone copies**. About 2,000 new forks arrive every month. [How this was measured](docs/OMNIROUTE.md)
+
+**Used by**
+
+- **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp):** the Chrome DevTools team ships GCF as an experimental output format, merged after four review rounds.
+- **[Opera DevTools MCP](https://github.com/operasoftware/opera-devtools-mcp):** the second browser vendor to ship it.
+- **[Speakeasy](https://github.com/speakeasy-api/openapi):** `--format gcf` in its OpenAPI CLI, merged after a dependency audit.
+- **[Linux Foundation Open Data Products SDK](https://opendataproducts.org/sdk/):** GCF sidecars in its workflows.
+- **[NetClaw](https://github.com/automateyournetwork/netclaw):** replaced TOON entirely after benchmarking GCF on network data.
+- **[Cisco Support MCP Server](https://github.com/sieteunoseis/mcp-cisco-support):** replaced TOON, with GCF on by default.
+- **[NeuroNest](https://neuronest.cc/):** the first independent commercial adoption, across four encoding surfaces.
+- And [ctx](https://github.com/stevesolun/ctx), [Lynkr](https://github.com/Fast-Editor/Lynkr), [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext), [Wazuh MCP Server](https://github.com/gensecaihq/Wazuh-MCP-Server) and many others.
 
 | Spec and tooling | Implementations |
 | --- | --- |
