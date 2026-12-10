@@ -68,6 +68,8 @@ Code intelligence infrastructure for AI agents. 66 tools, 33 CI-verified languag
 
 **Used by:** [NVIDIA Labs Skill2Env](https://github.com/NVlabs/Skill2Env) · [Nix User Repository](https://github.com/nix-community/nur-combined) · [Clausura](https://github.com/liuyanghejerry/Clausura) · [agentmanager](https://github.com/kevinelliott/agentmanager) · [Codey](https://github.com/swordtraveller/codey) · [CodeSlicer](https://github.com/artemnoor/CodeSlicer) · and many others
 
+**Listed in:** [the official MCP Registry](https://registry.modelcontextprotocol.io) · [awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) · [awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) · [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) · [awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) · [awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) · [best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)
+
 **How it is used:** its skills are vendored into other agent setups, it is packaged for Nix, Gentoo and Scoop by people outside the project, it runs as the code-intelligence MCP server in project settings, and CI pipelines call it as a backend.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
