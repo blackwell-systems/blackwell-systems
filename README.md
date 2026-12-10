@@ -26,7 +26,11 @@ Contact: dayna@blackwell-systems.com
 
 *Published by Packt, November 2026.*
 
-Learn how AI agents work by building one in Go, from the first request to production, using the standard library. 17 chapters, 786 pages: the agent loop, tool calling, context, streaming, MCP, evals across models, sandboxing and prompt-injection defenses, and crash-safe runs that never repeat an action. Every example runs offline with no API key.
+**An agent is a model in a loop, and this book has you build the loop.** You start with a 30-line loop in the Go standard library and finish with a crash-triage agent for a real Go web service: it reproduces each bug, fixes it, and files one issue per cause.
+
+Every result is measured from recorded runs. One sentence in a tool description decided the agent's first move in 79 of 80 replies. Parallel agents were no faster than one, at about 25 to 60 percent more cost. 910 crash scenarios produced no duplicate actions once calls carried idempotency keys.
+
+17 chapters, 786 pages: tool calling, context, streaming, MCP, evals across models, sandboxing, prompt-injection defenses, human approval and crash-safe runs. Every example runs offline with no API key, and the code is open source.
 
 [![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 [![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
