@@ -24,7 +24,7 @@ Contact: dayna@blackwell-systems.com
 
 <a href="https://golang-agents.com"><img src="https://golang-agents.com/img/promo/building-ai-agents-in-go-packt.jpg" width="75%" alt="Building AI Agents in Go: From the Agent Loop to Production, by Dayna Blackwell, a new release from Packt"></a>
 
-*Published by Packt, November 2026.*
+<ins><em>Published by Packt, November 2026.</em></ins>
 
 **An agent is a model in a loop, and this book has you build the loop.** You start with a 30-line loop in the Go standard library and finish with a crash-triage agent for a real Go web service: it reproduces each bug, fixes it, and files one issue per cause.
 
