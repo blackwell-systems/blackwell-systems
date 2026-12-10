@@ -45,6 +45,17 @@ AI-нативный формат передачи структурированн
 
 ---
 
+### agent-lsp
+
+<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
+
+Инфраструктура интеллектуального анализа кода для ИИ-агентов. 66 инструментов, 33 языка с проверкой в CI, 24 агентных рабочих процесса. Единый бинарник на Go. По умолчанию использует GCF как формат вывода. Используется в 51 репозитории 32 организаций.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
+
+---
+
 ### bide
 
 <a href="https://github.com/bide-ai/bide"><img src="https://raw.githubusercontent.com/bide-ai/bide/main/assets/bide-social.png" width="50%" alt="bide"></a>
@@ -62,17 +73,6 @@ AI-нативный формат передачи структурированн
 [Governance](https://github.com/bide-ai/bide/blob/main/docs/guides/governance.md) ·
 [Audit](https://github.com/bide-ai/bide/blob/main/docs/guides/audit.md) ·
 [Security model](https://github.com/bide-ai/bide/blob/main/docs/guides/security-model.md)
-
----
-
-### agent-lsp
-
-<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
-
-Инфраструктура интеллектуального анализа кода для ИИ-агентов. 66 инструментов, 33 языка с проверкой в CI, 24 агентных рабочих процесса. Единый бинарник на Go. По умолчанию использует GCF как формат вывода. Используется в 51 репозитории 32 организаций.
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
 
 ---
 

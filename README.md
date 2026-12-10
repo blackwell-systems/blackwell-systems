@@ -60,6 +60,21 @@ The AI-native wire format for structured data. 100% comprehension on every front
 
 ---
 
+### agent-lsp
+
+<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
+
+Code intelligence infrastructure for AI agents. 66 tools, 33 CI-verified languages, 24 agent workflows. Single Go binary. Uses GCF as default output format. 100K+ downloads.
+
+**Used by:** [NVIDIA Labs Skill2Env](https://github.com/NVlabs/Skill2Env) · [Nix User Repository](https://github.com/nix-community/nur-combined) · [Clausura](https://github.com/liuyanghejerry/Clausura) · [agentmanager](https://github.com/kevinelliott/agentmanager) · [Codey](https://github.com/swordtraveller/codey) · [CodeSlicer](https://github.com/artemnoor/CodeSlicer) · and many others
+
+**How it is used:** its skills are vendored into other agent setups, it is packaged for Nix, Gentoo and Scoop by people outside the project, it runs as the code-intelligence MCP server in project settings, and CI pipelines call it as a backend.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
+
+---
+
 ### bide
 
 <a href="https://github.com/bide-ai/bide"><img src="https://raw.githubusercontent.com/bide-ai/bide/main/assets/bide-social.png" width="50%" alt="bide"></a>
@@ -77,17 +92,6 @@ A full framework for building AI agents in Go: models (OpenAI, Anthropic, Gemini
 [Governance](https://github.com/bide-ai/bide/blob/main/docs/guides/governance.md) ·
 [Audit](https://github.com/bide-ai/bide/blob/main/docs/guides/audit.md) ·
 [Security model](https://github.com/bide-ai/bide/blob/main/docs/guides/security-model.md)
-
----
-
-### agent-lsp
-
-<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
-
-Code intelligence infrastructure for AI agents. 66 tools, 33 CI-verified languages, 24 agent workflows. Single Go binary. Uses GCF as default output format. Used by 51 repositories across 32 organizations.
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
 
 ---
 
