@@ -16,7 +16,7 @@ The rest carry GCF because they are forks and copies of [OmniRoute](https://gith
 
 I also contribute upstream: **50+ merged pull requests across 30+ organizations**, including Google, Anthropic's MCP SDKs, GitHub, HashiCorp, Grafana and LangChain, and I'm a top-10 all-time contributor to [mcp-go](https://github.com/mark3labs/mcp-go). [Details below.](#upstream-contributions)
 
-**Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** I spent nearly five years at Best Western Hotels & Resorts, most of them on the core loyalty platform serving 10+ million members, and led the rollout of AI-assisted engineering for 50-100 of its engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below.
+**Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** I spent nearly five years at [Best Western Hotels & Resorts](https://www.bestwestern.com/), most of them on the core loyalty platform serving 10+ million members, and led the rollout of AI-assisted engineering for 50-100 of its engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below.
 
 Contact: dayna@blackwell-systems.com
 
