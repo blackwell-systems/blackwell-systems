@@ -28,7 +28,12 @@ Contact: dayna@blackwell-systems.com
 
 Learn how AI agents work by building one in Go, from the first request to production, using the standard library. 17 chapters, 786 pages: the agent loop, tool calling, context, streaming, MCP, evals across models, sandboxing and prompt-injection defenses, and crash-safe runs that never repeat an action. Every example runs offline with no API key.
 
-[Packt](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) · [Gumroad](https://blackwellsystems.gumroad.com/l/go-agents) · [Leanpub](https://leanpub.com/building-ai-agents-in-go) · [Book site](https://golang-agents.com) · [Free sample (27 pages)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf) · [Code](https://github.com/blackwell-systems/go-agents-book-code)
+[![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
+[![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
+[![Leanpub](https://img.shields.io/badge/Leanpub-2F3B4C?style=for-the-badge&logo=leanpub&logoColor=white)](https://leanpub.com/building-ai-agents-in-go)
+[![Book site](https://img.shields.io/badge/Book%20site-1e3a5f?style=for-the-badge&logo=go&logoColor=white)](https://golang-agents.com)
+[![Free sample (27 pages)](https://img.shields.io/badge/Free%20sample%20(27%20pages)-22c55e?style=for-the-badge)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf)
+[![Code](https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/go-agents-book-code)
 
 ### GCF (Graph Compact Format)
 
