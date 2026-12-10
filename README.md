@@ -135,7 +135,7 @@ Local implementations of Google Cloud APIs for development and CI. No GCP creden
 
 ### GCP Secret Manager Emulator
 
-<a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/gcp-secret-manager-emulator/main/assets/social-preview.png" width="50%" alt="gcp-secret-manager-emulator"></a>
+<a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/gcp-secret-manager-emulator-500k.png" width="50%" alt="gcp-secret-manager-emulator, 500K+ downloads"></a>
 
 The reference local implementation of the Google Cloud Secret Manager API for development and CI. Native gRPC and REST in one process, with optional IAM enforcement so tests fail on permissions the way production would. 490K+ downloads, used in the test suites of Apereo CAS, Camunda and Flipt.
 
