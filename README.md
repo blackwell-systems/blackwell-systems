@@ -32,6 +32,10 @@ Every result is measured from recorded runs. One sentence in a tool description 
 
 17 chapters, 786 pages: tool calling, context, streaming, MCP, evals across models, sandboxing, prompt-injection defenses, human approval and crash-safe runs. Every example runs offline with no API key, and the code is open source.
 
+**Buy direct on Gumroad for $29, which is cheaper than the Packt edition.** You get the book in all five reading themes (Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte), the EPUB, the complete source code, and every future update to this edition by email.
+
+<a href="https://blackwellsystems.gumroad.com/l/go-agents"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-five-themes.jpg" width="75%" alt="Five reading themes, every page: Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte"></a>
+
 [![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 [![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
 [![Leanpub](https://img.shields.io/badge/Leanpub-2F3B4C?style=for-the-badge&logo=leanpub&logoColor=white)](https://leanpub.com/building-ai-agents-in-go)
