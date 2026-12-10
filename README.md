@@ -8,7 +8,7 @@
 
 Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack runs on, and ship the evidence to back it: durable agents, wire formats, code intelligence, MCP tooling, and conformance testing, with the research underneath. Independent, evidence-first.
 
-**My code is in 13,900+ repositories, with 1.5M+ downloads.**
+**My code is used in 13,900+ repositories, with 1.5M+ downloads.**
 
 More than 130 of them, across 70+ organizations, use it directly, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt. The rest carry GCF because they are forks and copies of OmniRoute, which vendors its encoder.
 

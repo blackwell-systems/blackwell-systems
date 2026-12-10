@@ -151,6 +151,10 @@ def render(d, rows):
 
 Because the encoder lives in the repository itself, anything built from that repository carries it. That is a different kind of adoption from a dependency one project chooses to add: every fork inherits GCF on the day it is created.
 
+## How OmniRoute uses it
+
+OmniRoute does not just ship the files. Its Headroom compression engine has a stage, SmartCrusher, that finds JSON arrays of objects in a request (at least 8 rows by default) and replaces them with a GCF block whenever the GCF form is strictly smaller than the JSON. The engine's `enabled` setting defaults to true. A fork inherits that code path along with the encoder.
+
 ## The numbers (measured {d['measured']})
 
 | | Count |
