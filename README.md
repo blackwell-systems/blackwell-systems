@@ -95,7 +95,7 @@ The AI-native wire format for structured data. 100% comprehension on every front
 
 **Listed in:** [the official MCP Registry](https://registry.modelcontextprotocol.io) · [awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) · [awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) · [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) · [awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) · [awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) · [best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)
 
-**How it is used:** its skills are vendored into other agent setups, it is packaged for Nix, Gentoo and Scoop by people outside the project, it runs as the code-intelligence MCP server in project settings, and CI pipelines call it as a backend.
+**How it is used:** its skills are vendored into other agent setups, it is packaged for Nix, Gentoo and Scoop by people outside the project, it runs as the code-intelligence MCP server in project settings, and CI pipelines call it as a backend. Ten people outside the project have merged code into it, including multi-server support.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
