@@ -192,7 +192,7 @@ AI-нативный формат передачи структурированн
 
 | Организация | Что | Звёзды |
 |:---|:---|---:|
-| **Google** | Chrome DevTools MCP (формат GCF), go-containerregistry | 54K |
+| **Google** | Chrome DevTools MCP (формат GCF), go-containerregistry | 63K |
 | **Anthropic** | MCP Go, Python, PHP SDK + серверы | 85K+ |
 | **LangChain** | langchain (исправление разбивщика текста) | 136K |
 | **etcd** | Исправление кода ошибки CNCF gRPC (на рассмотрении) | 51K |

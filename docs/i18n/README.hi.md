@@ -192,7 +192,7 @@ BPE मर्ज निर्णय किस तरह ट्रांसफ़
 
 | संगठन | क्या | Stars |
 |:---|:---|---:|
-| **Google** | Chrome DevTools MCP (GCF फ़ॉर्मैट), go-containerregistry | 54K |
+| **Google** | Chrome DevTools MCP (GCF फ़ॉर्मैट), go-containerregistry | 63K |
 | **Anthropic** | MCP Go, Python, PHP SDK + सर्वर | 85K+ |
 | **LangChain** | langchain (टेक्स्ट स्प्लिटर सुधार) | 136K |
 | **etcd** | CNCF gRPC एरर कोड सुधार (समीक्षाधीन) | 51K |

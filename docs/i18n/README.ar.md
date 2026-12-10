@@ -192,7 +192,7 @@
 
 | المؤسسة | ماذا | Stars |
 |:---|:---|---:|
-| **Google** | Chrome DevTools MCP (صيغة GCF)، go-containerregistry | 54K |
+| **Google** | Chrome DevTools MCP (صيغة GCF)، go-containerregistry | 63K |
 | **Anthropic** | حزم تطوير MCP Go وPython وPHP + خوادم | 85K+ |
 | **LangChain** | langchain (إصلاح مُقسِّم النصوص) | 136K |
 | **etcd** | إصلاح رمز خطأ CNCF gRPC (قيد المراجعة) | 51K |

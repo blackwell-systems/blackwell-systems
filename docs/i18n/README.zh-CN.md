@@ -192,7 +192,7 @@ BPE 合并决策如何永久性地塑造 transformer 的内部组织。43 个 to
 
 | 组织 | 内容 | Stars |
 |:---|:---|---:|
-| **Google** | Chrome DevTools MCP（GCF 格式）、go-containerregistry | 54K |
+| **Google** | Chrome DevTools MCP（GCF 格式）、go-containerregistry | 63K |
 | **Anthropic** | MCP Go、Python、PHP SDK + 服务器 | 85K+ |
 | **LangChain** | langchain（文本分割器修复） | 136K |
 | **etcd** | CNCF gRPC 错误码修复（审查中） | 51K |

@@ -285,7 +285,7 @@ Data corruption fixes, panic recovery, SDK hardening, spec compliance, transport
 
 | Organization | What | Stars |
 |:---|:---|---:|
-| **Google** | Chrome DevTools MCP (GCF format), go-containerregistry | 54K |
+| **Google** | Chrome DevTools MCP (GCF format), go-containerregistry | 63K |
 | **Anthropic** | MCP Go, Python, PHP SDKs + servers | 85K+ |
 | **LangChain** | langchain (text splitter fix) | 136K |
 | **etcd** | CNCF gRPC error code fix (in review) | 51K |
