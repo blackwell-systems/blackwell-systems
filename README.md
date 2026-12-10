@@ -139,7 +139,7 @@ Local implementations of Google Cloud APIs for development and CI. No GCP creden
 
 The reference local implementation of the Google Cloud Secret Manager API for development and CI. Native gRPC and REST in one process, with optional IAM enforcement so tests fail on permissions the way production would. 575K+ downloads.
 
-**Used by:** [Apereo CAS](https://github.com/apereo/cas) · [Camunda](https://github.com/camunda/camunda) · [Flipt](https://github.com/flipt-io/flipt) · [Consensys web3signer](https://github.com/Consensys-Incorporated/web3signer) · [adorsys status-list-server](https://github.com/adorsys/status-list-server)
+**Used by:** [Apereo CAS](https://github.com/apereo/cas) · [Camunda](https://github.com/camunda/camunda) · [Flipt](https://github.com/flipt-io/flipt) · [Consensys web3signer](https://github.com/Consensys-Incorporated/web3signer) · [adorsys status-list-server](https://github.com/adorsys/status-list-server) · and many others
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
