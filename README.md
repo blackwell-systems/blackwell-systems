@@ -18,8 +18,8 @@ I also contribute upstream: **50+ merged pull requests across 30+ organizations*
 
 **Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** I spent nearly five years at [Best Western Hotels & Resorts](https://www.bestwestern.com/), most of them on the core loyalty platform serving 10+ million members, and led the rollout of AI-assisted engineering for 50-100 of its engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below.
 
-<a href="https://cal.com/blackwell-systems"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-a-call.png" width="160" align="absmiddle" alt="Book a call"></a>
-<a href="mailto:dayna@blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/contact-me.png" width="160" align="absmiddle" alt="Contact me"></a> &nbsp;dayna@blackwell-systems.com
+<a href="https://cal.com/blackwell-systems"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-a-call.png" width="160" align="absmiddle" alt="Book a call"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:dayna@blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/contact-me.png" width="160" align="absmiddle" alt="Contact me"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; dayna@blackwell-systems.com
 
 ---
 
