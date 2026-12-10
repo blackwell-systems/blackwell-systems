@@ -8,7 +8,7 @@
 
 Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack runs on, and ship the evidence to back it: durable agents, wire formats, code intelligence, MCP tooling, and conformance testing, with the research underneath. Independent, evidence-first.
 
-**My work is used by 130+ repositories across 70+ organizations, with 1.5M+ downloads**, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt. GCF is also vendored into OmniRoute, so its 13,000+ forks carry it too.
+**My code is in 13,900+ repositories, with 1.5M+ downloads.** More than 130 of them, across 70+ organizations, use it directly, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt. The rest carry GCF because they are forks and copies of OmniRoute, which vendors its encoder.
 
 **Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** I spent nearly five years at Best Western Hotels & Resorts, most of them on the core loyalty platform serving 10+ million members, and led the rollout of AI-assisted engineering for 50-100 of its engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below. Contact: dayna@blackwell-systems.com
 
