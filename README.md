@@ -133,6 +133,33 @@ Local implementations of Google Cloud APIs for development and CI. No GCP creden
 [IAM Control Plane](https://github.com/blackwell-systems/gcp-iam-control-plane) ·
 [Core](https://github.com/blackwell-systems/gcp-emulator)
 
+### GCP Secret Manager Emulator
+
+<a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/gcp-secret-manager-emulator/main/assets/social-preview.png" width="50%" alt="gcp-secret-manager-emulator"></a>
+
+The reference local implementation of the Google Cloud Secret Manager API for development and CI. Native gRPC and REST in one process, with optional IAM enforcement so tests fail on permissions the way production would. 490K+ downloads, used in the test suites of Apereo CAS, Camunda and Flipt.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
+
+[Repository](https://github.com/blackwell-systems/gcp-secret-manager-emulator) ·
+[Docker image](https://github.com/blackwell-systems/gcp-secret-manager-emulator/pkgs/container/gcp-secret-manager-emulator-dual) ·
+[Releases](https://github.com/blackwell-systems/gcp-secret-manager-emulator/releases)
+
+### GCP KMS Emulator
+
+<a href="https://github.com/blackwell-systems/gcp-kms-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/gcp-kms-emulator/main/assets/social-preview.png" width="50%" alt="gcp-kms-emulator"></a>
+
+The reference local implementation of the Google Cloud KMS API for development and CI. Real encryption, signing and MAC operations, key versioning, rotation and key import, over gRPC and REST. Supports RSA, ECDSA, secp256k1 and Ed25519 signing, and the post-quantum algorithms Cloud KMS lists: ML-KEM, X-Wing, ML-DSA and SLH-DSA. Used by Akash Network's console and Octelium.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-kms-emulator/blob/main/LICENSE)
+
+[Repository](https://github.com/blackwell-systems/gcp-kms-emulator) ·
+[Docker image](https://github.com/blackwell-systems/gcp-kms-emulator/pkgs/container/gcp-kms-emulator-dual) ·
+[Releases](https://github.com/blackwell-systems/gcp-kms-emulator/releases) ·
+[Changelog](https://github.com/blackwell-systems/gcp-kms-emulator/blob/main/CHANGELOG.md)
+
 ---
 
 ### Research
