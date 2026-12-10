@@ -234,20 +234,6 @@ The reference local implementation of the Google Cloud KMS API for development a
 
 ---
 
-### Writing
-
-Long-form technical posts on [the blog](https://blog.blackwell-systems.com), each built on something I measured or shipped:
-
-- **[Treating a Technical Book Like a Software System](https://blog.blackwell-systems.com/posts/bibliomatics-publication-engineering/):** how writing two technical books led to Bibliomatics, with executable examples, concept dependencies, claim review and reproducible builds.
-- **[Provable Determinism for Agent State](https://blog.blackwell-systems.com/posts/provable-determinism-agent-state/):** how bide guarantees that agents replaying the same log reach identical state in any order, and the axiom-free Coq proof, 729 audited theorems, behind it.
-- **[How Testing a Convergence Theory Led to a Replication Bug Fix in Apache CouchDB](https://blog.blackwell-systems.com/posts/couchdb-replication-bug-theory-to-fix/):** a model transcribed from CouchDB's source, a prediction that passed, one scenario it got wrong, and the upstream fix that followed.
-- **[We Tested 55 MCP Servers. Here's What Breaks.](https://blog.blackwell-systems.com/posts/mcp-assert-scorecard/):** 20 bugs across 9 servers from Anthropic, Google, Microsoft, Grafana and others, with 6 fix pull requests submitted and 3 merged.
-- **[Your AI Agent's Code Search Hits 2% of the Time](https://blog.blackwell-systems.com/posts/ai-agent-code-search-precision-benchmark/):** a benchmark of 5 code retrieval systems across 107 tasks, 5 codebases and 5 languages, with the full method.
-
-[All posts](https://blog.blackwell-systems.com)
-
----
-
 ### Research
 
 11 self-published papers (Zenodo DOIs), several with industry response. A research program on tokenizer-attention coupling proving that BPE merge decisions permanently constrain transformer attention capacity, plus systems work on distributed convergence and memory reclamation.
