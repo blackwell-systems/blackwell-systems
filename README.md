@@ -34,7 +34,7 @@ Every result is measured from recorded runs. One sentence in a tool description 
 
 **[Buy direct on Gumroad](https://blackwellsystems.gumroad.com/l/go-agents) for $29, which is cheaper than the Packt edition.** You get the book in all five reading themes (Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte), the EPUB, the complete source code, and every future update to this edition by email. You can also pay in three equal monthly installments.
 
-<a href="https://blackwellsystems.gumroad.com/l/go-agents"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-five-themes.jpg" width="75%" alt="Five reading themes, every page: Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte"></a>
+<a href="https://blackwellsystems.gumroad.com/l/go-agents"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-five-themes.jpg?v=2" width="75%" alt="Five reading themes, every page: Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte"></a>
 
 [![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 [![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
