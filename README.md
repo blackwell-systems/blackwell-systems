@@ -4,7 +4,7 @@
 
 ## [Blackwell Systems](https://blackwell-systems.com): building the agentic stack, publishing the proof
 
-<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell-gopher.png?v=1" align="right" width="240" alt="Dayna Blackwell">
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell-gopher.png?v=2" align="right" width="240" alt="Dayna Blackwell">
 
 Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack runs on, and ship the evidence to back it: durable agents, wire formats, code intelligence, MCP tooling, and conformance testing, with the research underneath. Independent, evidence-first.
 
