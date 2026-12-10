@@ -1,8 +1,8 @@
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **العربية**
 
-[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://github.com/blackwell-systems) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
+[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://blackwell-systems.com) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
 
-## Blackwell Systems: بناء منظومة الوكلاء ونشر الأدلة
+## [Blackwell Systems](https://blackwell-systems.com): بناء منظومة الوكلاء ونشر الأدلة
 
 <img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=3" align="right" width="220" alt="Dayna Blackwell">
 
@@ -37,7 +37,7 @@
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-صيغة نقل بيانات أصيلة للذكاء الاصطناعي مخصّصة للبيانات المُهيكلة. فهم بنسبة 100% على كل نموذج رائد. عدد رموز أقل بنسبة 50-92% مقارنةً بـ JSON. أكثر من 2,500 تقييم لنماذج اللغة الكبيرة عبر 11 نموذجًا و4 مزوّدين. أكثر من 43 مليار دورة ذهاب وإياب بلا فقدان عبر 5 صيغ. تستخدمها 28 مشروعًا خارج Blackwell Systems، وأكثر من 700 ألف تنزيل، بما في ذلك Chrome DevTools MCP وOpera وOmniRoute (أكثر من 90 ألف نجمة)؛ مُشفِّر GCF مُضمَّن مباشرةً في OmniRoute، لذا فإن أكثر من 13,000 نسخة متفرعة من OmniRoute أُنشئت منذ ذلك الحين تحمله أيضًا، إضافةً إلى أكثر من 50 مشروعًا مستقلًا مبنيًا على شيفرة OmniRoute. لا حاجة إلى أي تدريب.
+صيغة نقل بيانات أصيلة للذكاء الاصطناعي مخصّصة للبيانات المُهيكلة. فهم بنسبة 100% على كل نموذج رائد. عدد رموز أقل بنسبة 50-92% مقارنةً بـ JSON. أكثر من 2,500 تقييم لنماذج اللغة الكبيرة عبر 11 نموذجًا و4 مزوّدين. أكثر من 43 مليار دورة ذهاب وإياب بلا فقدان عبر 5 صيغ. تستخدمها 28 مشروعًا خارج [Blackwell Systems](https://blackwell-systems.com)، وأكثر من 700 ألف تنزيل، بما في ذلك Chrome DevTools MCP وOpera وOmniRoute (أكثر من 90 ألف نجمة)؛ مُشفِّر GCF مُضمَّن مباشرةً في OmniRoute، لذا فإن أكثر من 13,000 نسخة متفرعة من OmniRoute أُنشئت منذ ذلك الحين تحمله أيضًا، إضافةً إلى أكثر من 50 مشروعًا مستقلًا مبنيًا على شيفرة OmniRoute. لا حاجة إلى أي تدريب.
 
 | Spec and tooling | Implementations |
 | --- | --- |
@@ -158,7 +158,7 @@
 تحليل عابر للمُرمِّزات عبر 8 مُرمِّزات و6 مزوّدين. تندمج أسماء حقول JSON مع علامة الاقتباس الافتتاحية على 50-63% من المُرمِّزات. معدل دمج حدود JSON 8.93% مقابل 1.00% للخط العمودي (pipe)؛ وعلامة الجدولة في TOON 59.82%. تبلغ نفقات JSON الإضافية 81% عند 500 صف.
 
 **Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
-صيغة نقل بيانات أصيلة للذكاء الاصطناعي مخصّصة للبيانات المُهيكلة. أكثر من 2,500 تقييم عبر 11 نموذجًا و4 مزوّدين. أكثر من 43 مليار دورة ذهاب وإياب بلا فقدان. تستخدمها 28 مشروعًا خارج Blackwell Systems. أكثر من 580 ألف تنزيل. Spec v3.6.0 Stable.
+صيغة نقل بيانات أصيلة للذكاء الاصطناعي مخصّصة للبيانات المُهيكلة. أكثر من 2,500 تقييم عبر 11 نموذجًا و4 مزوّدين. أكثر من 43 مليار دورة ذهاب وإياب بلا فقدان. تستخدمها 28 مشروعًا خارج [Blackwell Systems](https://blackwell-systems.com). أكثر من 580 ألف تنزيل. Spec v3.6.0 Stable.
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
 **The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)

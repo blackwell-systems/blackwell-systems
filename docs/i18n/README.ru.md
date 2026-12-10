@@ -1,8 +1,8 @@
 [English](../../README.md) · [简体中文](README.zh-CN.md) · **Русский** · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
-[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://github.com/blackwell-systems) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
+[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://blackwell-systems.com) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
 
-## Blackwell Systems: строим стек агентного ИИ, публикуем доказательства
+## [Blackwell Systems](https://blackwell-systems.com): строим стек агентного ИИ, публикуем доказательства
 
 <img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=3" align="right" width="220" alt="Dayna Blackwell">
 
@@ -37,7 +37,7 @@
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-AI-нативный формат передачи структурированных данных. 100% понимания на каждой передовой модели. На 50-92% меньше токенов, чем в JSON. 2500+ оценок LLM на 11 моделях от 4 провайдеров. 43 млрд+ проходов без потерь через 5 форматов. Используется в 28 проектах вне Blackwell Systems, 700 тыс.+ загрузок, включая Chrome DevTools MCP, Opera и OmniRoute (более 90 тыс. звёзд); кодировщик GCF встроен в OmniRoute, поэтому более 13 000 форков OmniRoute, созданных с тех пор, тоже содержат его, а также более 50 самостоятельных проектов, построенных на коде OmniRoute. Обучение не требуется.
+AI-нативный формат передачи структурированных данных. 100% понимания на каждой передовой модели. На 50-92% меньше токенов, чем в JSON. 2500+ оценок LLM на 11 моделях от 4 провайдеров. 43 млрд+ проходов без потерь через 5 форматов. Используется в 28 проектах вне [Blackwell Systems](https://blackwell-systems.com), 700 тыс.+ загрузок, включая Chrome DevTools MCP, Opera и OmniRoute (более 90 тыс. звёзд); кодировщик GCF встроен в OmniRoute, поэтому более 13 000 форков OmniRoute, созданных с тех пор, тоже содержат его, а также более 50 самостоятельных проектов, построенных на коде OmniRoute. Обучение не требуется.
 
 | Spec and tooling | Implementations |
 | --- | --- |
@@ -158,7 +158,7 @@ AI-нативный формат передачи структурированн
 Кросс-токенизаторный анализ на 8 токенизаторах и 6 провайдерах. Имена полей JSON сливаются с открывающей кавычкой на 50-63% токенизаторов. Частота слияния границ JSON 8.93% против 1.00% для вертикальной черты; табуляция TOON 59.82%. Накладные расходы JSON достигают 81% при 500 строках.
 
 **Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
-AI-нативный формат передачи структурированных данных. 2500+ оценок на 11 моделях от 4 провайдеров. 43 млрд+ проходов без потерь. Используется в 28 проектах вне Blackwell Systems. 580 тыс.+ загрузок. Spec v3.6.0 Stable.
+AI-нативный формат передачи структурированных данных. 2500+ оценок на 11 моделях от 4 провайдеров. 43 млрд+ проходов без потерь. Используется в 28 проектах вне [Blackwell Systems](https://blackwell-systems.com). 580 тыс.+ загрузок. Spec v3.6.0 Stable.
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
 **The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)

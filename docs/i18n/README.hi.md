@@ -1,8 +1,8 @@
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Русский](README.ru.md) · **हिन्दी** · [العربية](README.ar.md)
 
-[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://github.com/blackwell-systems) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
+[![Blackwell Systems™](https://raw.githubusercontent.com/blackwell-systems/blackwell-docs-theme/main/badge-trademark.svg)](https://blackwell-systems.com) [![Packt Author](https://img.shields.io/badge/packt-author-F37F24?style=for-the-badge)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859) [![Stars](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/badges/stars-badge.json)](https://github.com/blackwell-systems) [![Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/downloads-badge.json)](https://blog.blackwell-systems.com/oss/)
 
-## Blackwell Systems: एजेंटिक स्टैक का निर्माण, प्रमाण का प्रकाशन
+## [Blackwell Systems](https://blackwell-systems.com): एजेंटिक स्टैक का निर्माण, प्रमाण का प्रकाशन
 
 <img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/dayna-blackwell.png?v=3" align="right" width="220" alt="Dayna Blackwell">
 
@@ -37,7 +37,7 @@ Go की स्टैंडर्ड लाइब्रेरी से एक 
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-संरचित डेटा के लिए AI-नेटिव वायर फ़ॉर्मैट। हर फ्रंटियर मॉडल पर 100% समझ। JSON की तुलना में 50-92% कम टोकन। 4 प्रदाताओं के 11 मॉडलों पर 2,500+ LLM मूल्यांकन। 5 फ़ॉर्मैटों में 43B+ हानि-रहित राउंड-ट्रिप। Chrome DevTools MCP, Opera और OmniRoute (90K+ स्टार) सहित Blackwell Systems के बाहर 28 प्रोजेक्टों द्वारा उपयोग किया जाता है, 700K+ डाउनलोड; GCF का एन्कोडर OmniRoute में सीधे शामिल है, इसलिए उसके बाद बने 13,000+ OmniRoute फ़ोर्क्स में भी यह मौजूद है, साथ ही OmniRoute के कोड से बने 50+ स्वतंत्र प्रोजेक्टों में भी। किसी प्रशिक्षण की आवश्यकता नहीं।
+संरचित डेटा के लिए AI-नेटिव वायर फ़ॉर्मैट। हर फ्रंटियर मॉडल पर 100% समझ। JSON की तुलना में 50-92% कम टोकन। 4 प्रदाताओं के 11 मॉडलों पर 2,500+ LLM मूल्यांकन। 5 फ़ॉर्मैटों में 43B+ हानि-रहित राउंड-ट्रिप। Chrome DevTools MCP, Opera और OmniRoute (90K+ स्टार) सहित [Blackwell Systems](https://blackwell-systems.com) के बाहर 28 प्रोजेक्टों द्वारा उपयोग किया जाता है, 700K+ डाउनलोड; GCF का एन्कोडर OmniRoute में सीधे शामिल है, इसलिए उसके बाद बने 13,000+ OmniRoute फ़ोर्क्स में भी यह मौजूद है, साथ ही OmniRoute के कोड से बने 50+ स्वतंत्र प्रोजेक्टों में भी। किसी प्रशिक्षण की आवश्यकता नहीं।
 
 | Spec and tooling | Implementations |
 | --- | --- |
@@ -158,7 +158,7 @@ BPE मर्ज निर्णय किस तरह ट्रांसफ़
 8 टोकनाइज़र, 6 प्रदाताओं में क्रॉस-टोकनाइज़र विश्लेषण। JSON फ़ील्ड नाम 50-63% टोकनाइज़रों पर उद्घाटक उद्धरण चिह्न के साथ जुड़ जाते हैं। JSON सीमा मर्ज दर 8.93% बनाम पाइप के लिए 1.00%; TOON टैब 59.82%। JSON ओवरहेड 500 पंक्तियों पर 81% तक पहुँच जाता है।
 
 **Graph Compact Format (GCF)** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
-संरचित डेटा के लिए AI-नेटिव वायर फ़ॉर्मैट। 4 प्रदाताओं के 11 मॉडलों पर 2,500+ मूल्यांकन। 43B+ हानि-रहित राउंड-ट्रिप। Blackwell Systems के बाहर 28 प्रोजेक्टों द्वारा उपयोग किया जाता है। 700K+ डाउनलोड। Spec v3.6.0 Stable।
+संरचित डेटा के लिए AI-नेटिव वायर फ़ॉर्मैट। 4 प्रदाताओं के 11 मॉडलों पर 2,500+ मूल्यांकन। 43B+ हानि-रहित राउंड-ट्रिप। [Blackwell Systems](https://blackwell-systems.com) के बाहर 28 प्रोजेक्टों द्वारा उपयोग किया जाता है। 700K+ डाउनलोड। Spec v3.6.0 Stable।
 [Explore the project](https://github.com/blackwell-systems/gcf)
 
 **The Hierarchical Identity Architecture** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20342255-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20342255)
