@@ -14,6 +14,8 @@ More than 130 of them, across 70+ organizations, use it directly, including Goog
 
 The rest carry GCF because they are forks and copies of [OmniRoute](https://github.com/cheaper-inference/OmniRoute), which runs the zero-dependency GCF integration I wrote for its compression engine.
 
+I also contribute upstream: **50+ merged pull requests across 30+ organizations**, including Google, Anthropic's MCP SDKs, GitHub, HashiCorp, Grafana and LangChain, and I'm a top-10 all-time contributor to [mcp-go](https://github.com/mark3labs/mcp-go). [Details below.](#upstream-contributions)
+
 **Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** I spent nearly five years at Best Western Hotels & Resorts, most of them on the core loyalty platform serving 10+ million members, and led the rollout of AI-assisted engineering for 50-100 of its engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below.
 
 Contact: dayna@blackwell-systems.com
@@ -24,13 +26,17 @@ Contact: dayna@blackwell-systems.com
 
 <a href="https://golang-agents.com"><img src="https://golang-agents.com/img/promo/building-ai-agents-in-go-packt.jpg" width="75%" alt="Building AI Agents in Go: From the Agent Loop to Production, by Dayna Blackwell, a new release from Packt"></a>
 
-*Published by Packt, November 2026.*
+<ins><em>Published by Packt, November 2026.</em></ins>
 
 **An agent is a model in a loop, and this book has you build the loop.** You start with a 30-line loop in the Go standard library and finish with a crash-triage agent for a real Go web service: it reproduces each bug, fixes it, and files one issue per cause.
 
 Every result is measured from recorded runs. One sentence in a tool description decided the agent's first move in 79 of 80 replies. Parallel agents were no faster than one, at about 25 to 60 percent more cost. 910 crash scenarios produced no duplicate actions once calls carried idempotency keys.
 
 17 chapters, 786 pages: tool calling, context, streaming, MCP, evals across models, sandboxing, prompt-injection defenses, human approval and crash-safe runs. Every example runs offline with no API key, and the code is open source.
+
+**[Buy direct on Gumroad](https://blackwellsystems.gumroad.com/l/go-agents) for $29, which is cheaper than the Packt edition.** You get the book in all five reading themes (Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte), the EPUB, the complete source code, and every future update to this edition by email. You can also pay in three equal monthly installments.
+
+<a href="https://blackwellsystems.gumroad.com/l/go-agents"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-five-themes.jpg?v=2" width="75%" alt="Five reading themes, every page: Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte"></a>
 
 [![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 [![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
@@ -45,18 +51,52 @@ Every result is measured from recorded runs. One sentence in a tool description 
 
 <a href="https://github.com/blackwell-systems/gcf"><img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/gcf-hero-wire-delta.png" width="75%" alt="GCF"></a>
 
+<img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/divider-wave-2.png" alt="" width="100%">
+
 [![Spec](https://img.shields.io/badge/spec-gcformat.com-6fa2c9?style=for-the-badge)](https://gcformat.com)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-2%2C500%2B%20evals-22c55e?style=for-the-badge)](https://gcformat.com/guide/benchmarks.html)
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside [Blackwell Systems](https://blackwell-systems.com), with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute. Zero training required.
+The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. 700K+ downloads. Zero training required.
 
 > **GCF ships inside OmniRoute.** [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (93K stars) vendors GCF's encoder into its own compression engine, so everything built from it carries GCF: **13,798 forks** created since June 19, 2026, plus **56 standalone copies**. About 2,000 new forks arrive every month. [How this was measured](docs/OMNIROUTE.md)
+
+**Used by**
+
+- **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp):** the Chrome DevTools team ships GCF as an experimental output format, merged after four review rounds.
+- **[Opera DevTools MCP](https://github.com/operasoftware/opera-devtools-mcp):** the second browser vendor to ship it.
+- **[Speakeasy](https://github.com/speakeasy-api/openapi):** `--format gcf` in its OpenAPI CLI, merged after a dependency audit.
+- **[Linux Foundation Open Data Products SDK](https://opendataproducts.org/sdk/):** GCF sidecars in its workflows.
+- **[NetClaw](https://github.com/automateyournetwork/netclaw):** replaced TOON entirely after benchmarking GCF on network data.
+- **[Cisco Support MCP Server](https://github.com/sieteunoseis/mcp-cisco-support):** replaced TOON, with GCF on by default.
+- **[NeuroNest](https://neuronest.cc/):** the first independent commercial adoption, across four encoding surfaces.
+- And [ctx](https://github.com/stevesolun/ctx), [Lynkr](https://github.com/Fast-Editor/Lynkr), [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext), [Wazuh MCP Server](https://github.com/gensecaihq/Wazuh-MCP-Server) and many others.
+
+<img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/divider-wave.png" alt="" width="100%">
 
 | Spec and tooling | Implementations |
 | --- | --- |
 | [![Spec](https://img.shields.io/badge/Spec-6fa2c9?style=flat-square&logo=github&logoColor=white)](https://github.com/blackwell-systems/gcf)<br>[![Tree-sitter](https://img.shields.io/badge/Tree--sitter-4c7a2c?style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAI7klEQVRYhaWWaYydVRnHf%2Be82733fe86c2el05lOh260TMkAtWDLVgRJKoaAiFGDEJXFaEIMqFGDyweiEfxiFD5A0GhQIgoCCogYAU1ZCrSUdmjLTDudmc7MXebu73r8MN0m0LTAk7w5yZPn%2FM%2F%2FnOf%2FnvPX%2BBDRmUubyaw1cNNdl%2F7yqi%2BMPNy1JNuX70opPbD2FUsV9WGwjoY43cJ1I739l113zkvLVnX1OJkEQgiUUtTmmzx4z3PfLM%2FWnpqdKOtC6JMIkfA9n7POH%2Bg%2FuHts19Rht%2FKxCVx%2F64X3XrR17bfijrUor5SiXmnhuQG%2BF%2FDuzsLr6zevXNmqNaPuZZ3OY7%2F%2B131CiH9vf%2F6d0VY1mL7x5lvLd999d3RaBB6453Y5%2FMlL2bjp2sT1t218%2B5Jr1vdJeXxKFAQITUOIhZxmGMQzOaQQIAQoqJZqhJFC0yRey%2Bf1F3b%2F6Fc%2FeOyHRzH0ky0eRZG8%2FqvDL%2B0Od3Rdc9O6Rm9fzGlVS1gJh2alhBCS0PfQrRhCCIy4vfhgjygimXWOZSfHZnjjxT3jLK784Ohbmuq6%2FNrlj61e37NBaCaaLhcmiA%2BeopTi%2Bb%2B9x5YbLqKnv2MBWbFoVEqx57Wx0a7W%2BatuvPHG6ANP4KIr%2Bz49cGbqllrVz6UzcsP83CROJg%2FKQjff3%2F%2FAbaEZJvFUhsFVedx6gzAMiHwf3bJAgRByYUTgZBK55599ZCvwl0UEcumEeenVnU%2F0r8hvyLRZKaUUQmqoKMRrNaiVZ5GaTqq9G90wCYKQ2ckqIirTMzREqqObc7d0AxA0GwB4gQ%2BAlUwdYQy9gx3t%2BV0TW44S0ABWLOvR125MPzeyufeSuK1bx49aIYRASIlA4LkRbq2EikJ00%2BTeO%2F%2BBppmsu2A1Zjxxsm4Seu6CYKVk%2F%2FbtPPiTp79SmfdmAPSRCzrPGz4%2F%2B5ulQ9nhk7SX8dEi%2F3xiHInis19a2GWjMs%2FQijh73zowEyqr46SrH21XFNIoFZgbG2Vwlf35gwdq3wPQNl%2FubMukZ4aiIKBePoQQEsNKEAYeURjgu3VsO6JvWYoD70yRzFhk2m1AMbg6x%2FmfWmN39PefVJwnRqs6jyAgcKtnZ3NW0asntmvzc%2FJRZMeLe9%2FxnpGEn9G1EtVCgWpxhv17qlRKDVJZk7ht0t6VIO7EidsGKgoIQxfD1InCCKnp7xPpsRaEASoKCXyPwHPJttmW2wo%2FUat6f9cqFW%2F%2B8KHaVEyvDLn1xoqg4eWrxSaBbzC4to%2F2rhSabiKExE7FMM2IVn2Oek0xOXaYg%2FtLpNI%2BQhj4zTrNyjxS1wncFlEY0qpXEFKCUgsXVTKNZTv0DHQmkilxga6UkqtXiycGB7lQ046ztlMWAhchEiilaNULoBSl2RLTo4KudIWnnqiTTMPeHc296zbUlp9zyTDhTOPYLxj4HkYsjhE7QaBCYCZs3EaD0Z2FnaKj3Vy5fJn3dr4TKeTxuphjYSUt8t02rXoFr5CgNu8y9nKFgRTEJSgJhRZM10Wxf72ZW37ROcQmI5yVeUjqtMbnMdptMoO9GEf%2BkigMaZaLuI06U%2BPznjb67oHiQw%2F%2BYquu0W2YoI5coboRcmjcZ2y%2FzwvP%2BKQbkl7NJhPUMDSwk6DHYaYJq3uJ1w6ENMyQvJ4haaUwZxS%2B72N02fhhi8BzqRVnCdwWfrNJo%2BZFO16ZvEX29vZG%2B%2FZZX%2FR9mJ2GZg1y3QvfwFAEZUk%2BFR1wAy8QxsIbA5CwwTBhzyi0arB%2BJVi1Fikng94Q1K0W2ioHZSgEAr%2FVQtN0As8DIPBD%2BeyfRh%2BXAH6kRt1AVuI5weAwxGyYmYa33xIcKriMDLT3OTFDb3o%2BRtpBATEDHAsSQGEelC4wXBspJY2wzKzcSxQGqCgi9H1UGBL6PihFGAZMTxRHTdOoaADJuNF%2B9kj43TP6ldD0hV3aDsQxGFxqEM83EFVJrVgj3dmOpmmYmks2qeHLLDETcukAK9NHW76DV%2FePo2IFStO7Maw4ViJ1TFtuK2DHtvFHn3pk%2F3Uzs9WyBChVm3OTU%2FrDjSqEAUTRwphd4pPoaaKlfcqJJhNlmJo4TBS3mDX6eOiVBNPE8JwsE9UECSeFUoq%2FPvUej%2F%2BuHBUKmaKT7T4ivoDDY2%2Fy5n%2F331%2FYqX9ucmJ%2BGo48RkKIqL3NvCNu6bqm02EYIud5KorFyAUB5VIRvVIM1jV8pFuV%2BOEsbW1ptox0EXkekYizZOkQmWyO2VIF227uTSTtvbm2%2BSv2bX%2BadH4F%2B%2Fb4f2w1quXXXi58f2K8cmpHdPWWc6WUgrUbruSh%2B%2B%2BTxXIzlcmojZYZXGyh1%2Frt8K6kbZm9A4O0dXTTkVswHrvHZv%2F32H8OXuDVynQO2ZuWDbnfqdfFrpE1t91xohU7JYFTxaYh64GuFDevWLOWbHuelBMDYNvOgz%2B%2F%2F8%2Bvfvt0ceSpSz44pqryyVgiTiwWXwQThhz6MDinRcCx49KQclGtnTAiw9BBMxDacWMlNXFyY%2FBRCUCU6%2Bw1bj8xk7XlWa4bkFBldBEeywdBuKYt45zU7H4kArW6O%2BekiA2daQ0rpeTa%2FtRlZ57h%2FHhk4yaqMo9uHd%2F0OSs6bvjyVeteOm%2FNkrNOxPjGdcOyo9O%2B4fHf%2FmzRmqclwp7e2CbPjfqXr5R3JNFfWLO089ZV%2FWv0YqGC8As47UuJWcaRd0RRahRp6FrjjYMzd%2B7ZeXhnfS7alu6xbncb%2Fquju%2BaePy0CnfmsacUb6waGogttR11sO2rr0u4sGb2TDmM5pbDEwakWS9vbCOMBXrMC5YCe7j483yVcouOnIxSK2al60Gz4cse26VdnDlW%2F9tZr029JKaNFBIbXDOql5ty6czcvuaLrjORmr35oY6ZNc%2BxUhjD0MWNJrJqN7mr4ho%2FWE0f5Bn5NRzc0ZLJGMO%2BSnohT7WgRlF3MtgSibbEcmg2f6YPVbePvlv%2FwwpP7fy8Att6w%2BqdDZ7V9vaPXyRmGxscJVQgQWf2U6lJK8e7O2V0aQGdXvBx3YlG50DRSaatHNz7y9YBIyJM2Vh0xG0cN7Myh%2BrP%2FB5Ou4kD4mDE7AAAAAElFTkSuQmCC&logoColor=white)](https://github.com/blackwell-systems/tree-sitter-gcf)<br>[![Proxy](https://img.shields.io/badge/Proxy-6fa2c9?style=flat-square&logo=modelcontextprotocol&logoColor=white)](https://github.com/blackwell-systems/gcf-proxy) | [![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/blackwell-systems/gcf-go) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/blackwell-systems/gcf-typescript) [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/blackwell-systems/gcf-python) [![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://github.com/blackwell-systems/gcf-rust) [![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)](https://github.com/blackwell-systems/gcf-swift) [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/blackwell-systems/gcf-kotlin) [![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/blackwell-systems/gcf-dotnet) |
+
+---
+
+### agent-lsp
+
+<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
+
+**Code intelligence infrastructure for AI agents.**
+
+66 tools, 33 CI-verified languages, 24 agent workflows. Single Go binary. Uses GCF as default output format. 100K+ downloads.
+
+**Used by:** [NVIDIA Labs Skill2Env](https://github.com/NVlabs/Skill2Env) · [Nix User Repository](https://github.com/nix-community/nur-combined) · [Clausura](https://github.com/liuyanghejerry/Clausura) · [agentmanager](https://github.com/kevinelliott/agentmanager) · [Codey](https://github.com/swordtraveller/codey) · [CodeSlicer](https://github.com/artemnoor/CodeSlicer) · and many others
+
+**Listed in:** [the official MCP Registry](https://registry.modelcontextprotocol.io) · [awesome-claude-skills](https://github.com/BehiSecc/awesome-claude-skills) · [awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) · [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) · [awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) · [awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) · [best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)
+
+**How it is used:** its skills are vendored into other agent setups, it is packaged for Nix, Gentoo and Scoop by people outside the project, it runs as the code-intelligence MCP server in project settings, and CI pipelines call it as a backend.
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
 
 ---
 
@@ -80,17 +120,6 @@ A full framework for building AI agents in Go: models (OpenAI, Anthropic, Gemini
 
 ---
 
-### agent-lsp
-
-<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
-
-Code intelligence infrastructure for AI agents. 66 tools, 33 CI-verified languages, 24 agent workflows. Single Go binary. Uses GCF as default output format. Used by 51 repositories across 32 organizations.
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
-
----
-
 ### Bibliomatics
 
 <a href="https://github.com/blackwell-systems/bibliomatics"><img src="https://raw.githubusercontent.com/blackwell-systems/bibliomatics/main/assets/branding/bibliomatics2.png" width="50%" alt="Bibliomatics"></a>
@@ -109,7 +138,7 @@ Agent-native publication engineering. Build technical books the way you build so
 
 <a href="https://github.com/blackwell-systems/mcp-assert"><img src="https://raw.githubusercontent.com/blackwell-systems/mcp-assert/main/assets/social-preview.png" width="50%" alt="mcp-assert"></a>
 
-Conformance testing for MCP servers. 102 servers scanned, 34 bugs found, 12 upstream issues filed. Fuzz testing, schema linting, per-assertion Docker isolation. Runs in CI across 39 of WYRE's MCP server repos. 55K+ downloads.
+Conformance testing for MCP servers. 102 servers scanned, 34 bugs found, 12 upstream issues filed. Fuzz testing, schema linting, per-assertion Docker isolation. Runs in CI across 39 of [WYRE](https://wyretechnology.com/)'s MCP server repos. 55K+ downloads.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/github/license/blackwell-systems/mcp-assert?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/mcp-assert/blob/main/LICENSE)
@@ -256,7 +285,7 @@ Data corruption fixes, panic recovery, SDK hardening, spec compliance, transport
 
 | Organization | What | Stars |
 |:---|:---|---:|
-| **Google** | Chrome DevTools MCP (GCF format), go-containerregistry | 54K |
+| **Google** | Chrome DevTools MCP (GCF format), go-containerregistry | 63K |
 | **Anthropic** | MCP Go, Python, PHP SDKs + servers | 85K+ |
 | **LangChain** | langchain (text splitter fix) | 136K |
 | **etcd** | CNCF gRPC error code fix (in review) | 51K |

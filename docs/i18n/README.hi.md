@@ -45,6 +45,17 @@ Go की स्टैंडर्ड लाइब्रेरी से एक 
 
 ---
 
+### agent-lsp
+
+<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
+
+AI एजेंटों के लिए कोड इंटेलिजेंस इन्फ्रास्ट्रक्चर। 66 टूल, 33 CI-सत्यापित भाषाएँ, 24 एजेंट वर्कफ़्लो। एकल Go बाइनरी। डिफ़ॉल्ट आउटपुट फ़ॉर्मैट के रूप में GCF का उपयोग करता है। 32 संगठनों के 51 रिपॉज़िटरी में उपयोग किया जाता है।
+
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
+
+---
+
 ### bide
 
 <a href="https://github.com/bide-ai/bide"><img src="https://raw.githubusercontent.com/bide-ai/bide/main/assets/bide-social.png" width="50%" alt="bide"></a>
@@ -62,17 +73,6 @@ Go में AI एजेंट बनाने के लिए एक सम�
 [Governance](https://github.com/bide-ai/bide/blob/main/docs/guides/governance.md) ·
 [Audit](https://github.com/bide-ai/bide/blob/main/docs/guides/audit.md) ·
 [Security model](https://github.com/bide-ai/bide/blob/main/docs/guides/security-model.md)
-
----
-
-### agent-lsp
-
-<a href="https://github.com/blackwell-systems/agent-lsp"><img src="https://raw.githubusercontent.com/blackwell-systems/agent-lsp/main/assets/social-preview.png" width="50%" alt="agent-lsp"></a>
-
-AI एजेंटों के लिए कोड इंटेलिजेंस इन्फ्रास्ट्रक्चर। 66 टूल, 33 CI-सत्यापित भाषाएँ, 24 एजेंट वर्कफ़्लो। एकल Go बाइनरी। डिफ़ॉल्ट आउटपुट फ़ॉर्मैट के रूप में GCF का उपयोग करता है। 32 संगठनों के 51 रिपॉज़िटरी में उपयोग किया जाता है।
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/github/license/blackwell-systems/agent-lsp?style=for-the-badge&color=6fa2c9)](https://github.com/blackwell-systems/agent-lsp/blob/main/LICENSE)
 
 ---
 
@@ -192,7 +192,7 @@ BPE मर्ज निर्णय किस तरह ट्रांसफ़
 
 | संगठन | क्या | Stars |
 |:---|:---|---:|
-| **Google** | Chrome DevTools MCP (GCF फ़ॉर्मैट), go-containerregistry | 54K |
+| **Google** | Chrome DevTools MCP (GCF फ़ॉर्मैट), go-containerregistry | 63K |
 | **Anthropic** | MCP Go, Python, PHP SDK + सर्वर | 85K+ |
 | **LangChain** | langchain (टेक्स्ट स्प्लिटर सुधार) | 136K |
 | **etcd** | CNCF gRPC एरर कोड सुधार (समीक्षाधीन) | 51K |
