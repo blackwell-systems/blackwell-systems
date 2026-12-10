@@ -1,0 +1,22 @@
+{
+  "measured": "2026-12-09",
+  "origin": "cheaper-inference/OmniRoute",
+  "path": "open-sse/services/compression/engines/headroom/gcf",
+  "vendored_on": "2026-06-19T09:49:01Z",
+  "origin_stars": 93239,
+  "origin_forks_total": 14748,
+  "forks_since_vendoring": 13798,
+  "forks_by_month": {
+    "2026-06": 241,
+    "2026-07": 3197,
+    "2026-08": 3595,
+    "2026-09": 2096,
+    "2026-10": 2294,
+    "2026-11": 1910,
+    "2026-12": 465
+  },
+  "fork_sample_size": 30,
+  "fork_sample_carrying": 30,
+  "standalone_copies": 56,
+  "standalone_copy_stars": 120
+}

@@ -8,7 +8,7 @@
 
 Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack runs on, and ship the evidence to back it: durable agents, wire formats, code intelligence, MCP tooling, and conformance testing, with the research underneath. Independent, evidence-first.
 
-**My work is used by 130+ repositories across 70+ organizations, with 1.5M+ downloads**, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt.
+**My work is used by 130+ repositories across 70+ organizations, with 1.5M+ downloads**, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt. GCF is also vendored into OmniRoute, so its 13,000+ forks carry it too.
 
 **Open to engineering and AI leadership roles, fractional CTO engagements, and advisory work.** I spent nearly five years at Best Western Hotels & Resorts, most of them on the core loyalty platform serving 10+ million members, and led the rollout of AI-assisted engineering for 50-100 of its engineers. I've also written three books, published 11 research preprints, and built the open-source AI tools below. Contact: dayna@blackwell-systems.com
 
@@ -33,7 +33,9 @@ Learn how AI agents work by building one in Go, from the first request to produc
 [![Playground](https://img.shields.io/badge/playground-live-6fa2c9?style=for-the-badge)](https://gcformat.com/playground.html)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20579817-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.20579817)
 
-The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside Blackwell Systems, with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute (90K+ stars), where GCF's encoder is vendored in, so the 13,000+ OmniRoute forks made since carry it too, plus 50+ standalone projects built from OmniRoute's code. Zero training required.
+The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. Used by 28 projects outside Blackwell Systems, with 700K+ downloads, including Chrome DevTools MCP, Opera and OmniRoute. Zero training required.
+
+> **GCF ships inside OmniRoute.** [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (93K stars) vendors GCF's encoder into its own compression engine, so everything built from it carries GCF: **13,798 forks** created since June 19, 2026, plus **56 standalone copies**. About 2,000 new forks arrive every month. [How this was measured](docs/OMNIROUTE.md)
 
 | Spec and tooling | Implementations |
 | --- | --- |
