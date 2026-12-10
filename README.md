@@ -120,12 +120,14 @@ Go structs to TypeScript and Zod, one source of truth. Discriminated unions, enu
 
 ### GCP Emulator Suite
 
+<a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/gcp-emulator-suite-adoption.png" width="75%" alt="GCP Emulator Suite: 640K+ downloads across the emulators, 17 projects run them in CI and integration tests, used by Apereo CAS, Flipt and Camunda"></a>
+
 Local implementations of Google Cloud APIs for development and CI. No GCP credentials required. Used by 17 projects, including Consensys, Apereo CAS, Flipt and Camunda.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
 
-[Secret Manager](https://github.com/blackwell-systems/gcp-secret-manager-emulator) (490K+ downloads) ·
+[Secret Manager](https://github.com/blackwell-systems/gcp-secret-manager-emulator) (575K+ downloads) ·
 [KMS](https://github.com/blackwell-systems/gcp-kms-emulator) ·
 [IAM](https://github.com/blackwell-systems/gcp-iam-emulator) ·
 [Eventarc](https://github.com/blackwell-systems/gcp-eventarc-emulator) ·
@@ -137,7 +139,7 @@ Local implementations of Google Cloud APIs for development and CI. No GCP creden
 
 <a href="https://github.com/blackwell-systems/gcp-secret-manager-emulator"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/gcp-secret-manager-emulator-500k.png" width="50%" alt="gcp-secret-manager-emulator, 500K+ downloads"></a>
 
-The reference local implementation of the Google Cloud Secret Manager API for development and CI. Native gRPC and REST in one process, with optional IAM enforcement so tests fail on permissions the way production would. 490K+ downloads, used in the test suites of Apereo CAS, Camunda and Flipt.
+The reference local implementation of the Google Cloud Secret Manager API for development and CI. Native gRPC and REST in one process, with optional IAM enforcement so tests fail on permissions the way production would. 575K+ downloads, used in the test suites of Apereo CAS, Camunda and Flipt.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![License](https://img.shields.io/badge/license-Apache--2.0-6fa2c9?style=for-the-badge)](https://github.com/blackwell-systems/gcp-secret-manager-emulator/blob/main/LICENSE)
