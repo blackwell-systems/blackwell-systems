@@ -2,6 +2,8 @@
 
 [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (93,239 stars) vendors GCF's TypeScript encoder into its compression engine, in `open-sse/services/compression/engines/headroom/gcf/`. The file header says so: "Vendored from gcf-typescript for zero-dependency integration", with a link to [gcf-typescript](https://github.com/blackwell-systems/gcf-typescript).
 
+I wrote this integration. OmniRoute wanted a zero-dependency compression engine, so I vendored the encoder and wired it in myself: [pull request #4167](https://github.com/cheaper-inference/OmniRoute/pull/4167) (merged 2026-06-18, 1,914 lines across 10 files), after the discussion in [issue #3876](https://github.com/cheaper-inference/OmniRoute/issues/3876). Two follow-ups updated it as the format moved: [#6838](https://github.com/cheaper-inference/OmniRoute/pull/6838) (spec v3.2, nested flattening) and [#10807](https://github.com/cheaper-inference/OmniRoute/pull/10807) (numeric-domain and surplus fixes). All three are merged. The change reached OmniRoute's default branch on 2026-06-19, in release v3.8.29, which is the date forks are counted from.
+
 Because the encoder lives in the repository itself, anything built from that repository carries it. That is a different kind of adoption from a dependency one project chooses to add: every fork inherits GCF on the day it is created.
 
 ## How OmniRoute uses it
