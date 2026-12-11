@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-09'
+verified: '2026-12-11'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -758,6 +758,12 @@ adopters:
   category: testing / dev
   how: Secret Manager emulator in the QA test compose stack for Google Secret Manager integration tests
   evidence: qa-tests/docker/secret-managers-compose.yml
+  individual: false
+- project: GCP emulators
+  repo: copyleftdev/veil-sdk
+  category: testing / dev
+  how: Secret Manager emulator (dual image, pinned by digest) started by the provider gym script that tests the SDK against Google Secret Manager
+  evidence: sdk/scripts/provider_gym.py
   individual: false
 - project: GCP emulators
   repo: octelium/octelium-ee
