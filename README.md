@@ -21,8 +21,6 @@ I also contribute upstream: **50+ merged pull requests across 30+ organizations*
 <a href="https://cal.com/blackwell-systems"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-a-call.png" width="160" align="absmiddle" alt="Book a call"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:dayna@blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/contact-me.png" width="160" align="absmiddle" alt="Contact me"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; dayna@blackwell-systems.com
 
-<a href="https://blog.blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/blog-masthead.png?v=1" width="100%" alt="Blackwell Systems blog: Building the agentic stack. Publishing the proof."></a>
-
 ---
 
 ### New book: Building AI Agents in Go [(Published)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
@@ -49,6 +47,17 @@ You can also pay in three equal monthly installments, which helps keep the book 
 [![Book site](https://img.shields.io/badge/Book%20site-1e3a5f?style=for-the-badge&logo=go&logoColor=white)](https://golang-agents.com)
 [![Free sample (27 pages)](https://img.shields.io/badge/Free%20sample%20(27%20pages)-22c55e?style=for-the-badge)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf)
 [![Code](https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/go-agents-book-code)
+
+---
+
+### Technical Blog
+
+<a href="https://blog.blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/blog-masthead.png?v=1" width="100%" alt="Blackwell Systems blog: Building the agentic stack. Publishing the proof."></a>
+
+Engineering notes with the numbers attached: benchmarks, failures, specifications and the measurements behind each claim, on GCF, agent-lsp, MCP tooling, agent design and distributed systems.
+
+[![Read the blog](https://img.shields.io/badge/Read%20the%20blog-1e3a5f?style=for-the-badge&logo=hugo&logoColor=white)](https://blog.blackwell-systems.com)
+[![RSS](https://img.shields.io/badge/RSS-F26522?style=for-the-badge&logo=rss&logoColor=white)](https://blog.blackwell-systems.com/index.xml)
 
 ---
 
