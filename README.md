@@ -277,6 +277,8 @@ A federation's consistent states as a finite limit, gluing over sub-federations,
 
 ### Upstream Contributions
 
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/upstream-contributions.jpg" width="100%" alt="Upstream Contributions">
+
 50+ merged PRs across 30+ organizations. Top-10 contributor to [mcp-go](https://github.com/mark3labs/mcp-go) (9.2K stars).
 Data corruption fixes, panic recovery, SDK hardening, spec compliance, transport bugs.
 
