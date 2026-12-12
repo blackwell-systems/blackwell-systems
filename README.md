@@ -31,8 +31,6 @@ I also contribute upstream: **50+ merged pull requests across 30+ organizations*
 
 **An agent is a model in a loop, and this book has you build the loop.** You start with a 30-line loop in the Go standard library and finish with a crash-triage agent for a real Go web service: it reproduces each bug, fixes it, and files one issue per cause.
 
-Every result is measured from recorded runs. One sentence in a tool description decided the agent's first move in 79 of 80 replies. Parallel agents were no faster than one, at about 25 to 60 percent more cost. 910 crash scenarios produced no duplicate actions once calls carried idempotency keys.
-
 17 chapters, 786 pages: tool calling, context, streaming, MCP, evals across models, sandboxing, prompt-injection defenses, human approval and crash-safe runs. Every example runs offline with no API key, and the code is open source.
 
 **[Buy direct on Gumroad](https://blackwellsystems.gumroad.com/l/go-agents) for $29, which is cheaper than the Packt edition.** You get the book in all five reading themes (Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte), the EPUB, the complete source code, and every future update to this edition by email.
