@@ -21,6 +21,8 @@ I also contribute upstream: **50+ merged pull requests across 30+ organizations*
 <a href="https://cal.com/blackwell-systems"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-a-call.png" width="160" align="absmiddle" alt="Book a call"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:dayna@blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/contact-me.png" width="160" align="absmiddle" alt="Contact me"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; dayna@blackwell-systems.com
 
+<a href="https://blog.blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/blog-masthead.png?v=1" width="100%" alt="Blackwell Systems blog: Building the agentic stack. Publishing the proof."></a>
+
 ---
 
 ### New book: Building AI Agents in Go [(Published)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
