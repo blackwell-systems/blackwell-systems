@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-11'
+verified: '2026-12-12'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -320,6 +320,12 @@ adopters:
   category: dev environment
   how: agent-lsp in project MCP config
   evidence: .mcp.json
+  individual: true
+- project: agent-lsp
+  repo: eikromgt/home_config
+  category: dev environment
+  how: Personal opencode configuration runs agent-lsp as a local MCP server through bunx
+  evidence: home/.config/opencode/opencode.json
   individual: true
 - project: agent-lsp
   repo: AlexaDeWit/Ecluse

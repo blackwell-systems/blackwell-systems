@@ -1,13 +1,13 @@
 # Adopters
 
-Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-11.
+Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-12.
 
-**139 repositories across 76 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
+**140 repositories across 77 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
 
 | Project | Repositories |
 |---|---|
 | [GCF](https://github.com/blackwell-systems/gcf) | 27 |
-| [agent-lsp](https://github.com/blackwell-systems/agent-lsp) | 51 |
+| [agent-lsp](https://github.com/blackwell-systems/agent-lsp) | 52 |
 | [mcp-assert](https://github.com/blackwell-systems/mcp-assert) | 42 |
 | [GCP emulators](https://github.com/blackwell-systems/gcp-emulator) | 18 |
 | [claudewatch](https://github.com/blackwell-systems/claudewatch) | 2 |
@@ -18,15 +18,15 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,486 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,348 | Optional GCF output for MCP tool results | `package.json` |
-| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,482 | Optional GCF output (gcf-python) | `pyproject.toml` |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 93,651 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,469 | Optional GCF output for MCP tool results | `package.json` |
+| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,483 | Optional GCF output (gcf-python) | `pyproject.toml` |
 | [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 740 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
 | [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 645 | GCF context encoding | `package.json` |
 | [stevesolun/ctx](https://github.com/stevesolun/ctx) | 594 | Optional GCF extra (gcf-python) | `pyproject.toml` |
 | [erikdarlingdata/PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor) | 546 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
 | [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 325 | GCF responses (gcf-python) | `pyproject.toml` |
-| [gensecaihq/Wazuh-MCP-Server](https://github.com/gensecaihq/Wazuh-MCP-Server) | 295 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
+| [gensecaihq/Wazuh-MCP-Server](https://github.com/gensecaihq/Wazuh-MCP-Server) | 296 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
 | [speakeasy-api/openapi](https://github.com/speakeasy-api/openapi) | 279 | GCF output in its oq CLI | `go.mod` |
 | [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | 258 | Opt-in GCF output for table tools (.NET SDK) | `Directory.Packages.props` |
 | [erikdarlingdata/PerformanceStudio](https://github.com/erikdarlingdata/PerformanceStudio) | 256 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
@@ -91,7 +91,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [selfagency/bifrost-docker](https://github.com/selfagency/bifrost-docker) | 0 | agent-lsp installed in its Docker image | `Dockerfile` |
 | [TDQUOC/TDQ-Workflow](https://github.com/TDQUOC/TDQ-Workflow) | 0 | Setup script installs agent-lsp releases | `scripts/tdq_setup.py` |
 | [TDQUOC/TDQ-Workflow-Antigravity](https://github.com/TDQUOC/TDQ-Workflow-Antigravity) | 0 | Setup script installs agent-lsp from releases and registers it as the MCP server | `docs/tdq/artifacts/2026-11-03-1420-phoi-hop-cong-cu/baseline/scripts/tdq_setup.py` |
-| Individual developers (10) | | Personal setups: dotfiles, homelab and Nix configurations | |
+| Individual developers (11) | | Personal setups: dotfiles, homelab and Nix configurations | |
 
 ## mcp-assert
 
@@ -146,7 +146,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 |---|---|---|---|
 | [apereo/cas](https://github.com/apereo/cas) | 11,413 | Secret Manager emulator in CI | `ci/tests/gcp/run-gcp-server.sh` |
 | [flipt-io/flipt](https://github.com/flipt-io/flipt) | 4,962 | Secret Manager emulator in integration tests | `build/testing/integration.go` |
-| [camunda/camunda](https://github.com/camunda/camunda) | 4,379 | Secret Manager emulator in end-to-end tests | `secret-store/.../SecretManagerEmulatorContainer.java` |
+| [camunda/camunda](https://github.com/camunda/camunda) | 4,380 | Secret Manager emulator in end-to-end tests | `secret-store/.../SecretManagerEmulatorContainer.java` |
 | [akash-network/console](https://github.com/akash-network/console) | 273 | KMS emulator in the dev stack | `packages/docker/docker-compose.dev.yml` |
 | [Consensys-Incorporated/web3signer](https://github.com/Consensys-Incorporated/web3signer) | 271 | Secret Manager emulator for GCP acceptance tests in CI (Testcontainers) | `gradle/versions.gradle` |
 | [qamarudeenm/minisky](https://github.com/qamarudeenm/minisky) | 61 | Secret Manager service in a local GCP emulator | `docker/secretmanager.Dockerfile` |
