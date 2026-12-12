@@ -54,7 +54,7 @@ You can also pay in three equal monthly installments, which helps keep the book 
 
 <a href="https://blog.blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/blog-masthead.png?v=1" width="100%" alt="Blackwell Systems blog: Building the agentic stack. Publishing the proof."></a>
 
-Engineering notes with the numbers attached: benchmarks, failures, specifications and the measurements behind each claim, on GCF, agent-lsp, MCP tooling, agent design and distributed systems.
+Software engineering from the metal to the agent: Go, Rust, concurrency, data formats, security, developer tooling and AI systems.
 
 [![Read the blog](https://img.shields.io/badge/Read%20the%20blog-1e3a5f?style=for-the-badge&logo=hugo&logoColor=white)](https://blog.blackwell-systems.com)
 [![RSS](https://img.shields.io/badge/RSS-F26522?style=for-the-badge&logo=rss&logoColor=white)](https://blog.blackwell-systems.com/index.xml)
