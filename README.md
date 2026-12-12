@@ -23,7 +23,7 @@ I also contribute upstream: **50+ merged pull requests across 30+ organizations*
 
 ---
 
-<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/technical-writing.jpg" width="85%" alt="Technical Writing">
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/technical-writing.jpg" width="75%" alt="Technical Writing">
 
 ### New book: Building AI Agents in Go [(Published)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 
@@ -277,7 +277,7 @@ A federation's consistent states as a finite limit, gluing over sub-federations,
 
 ### Upstream Contributions
 
-<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/upstream-contributions.jpg" width="85%" alt="Upstream Contributions">
+<img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/upstream-contributions.jpg" width="75%" alt="Upstream Contributions">
 
 50+ merged PRs across 30+ organizations. Top-10 contributor to [mcp-go](https://github.com/mark3labs/mcp-go) (9.2K stars).
 Data corruption fixes, panic recovery, SDK hardening, spec compliance, transport bugs.
