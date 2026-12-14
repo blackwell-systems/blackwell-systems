@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-13'
+verified: '2026-12-14'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -333,6 +333,12 @@ adopters:
   how: Personal Nix configuration builds agent-lsp from source at v0.28.0
   evidence: features/agent/agent-lsp.pkg.nix
   individual: true
+- project: agent-lsp
+  repo: reddata997327/mcode
+  category: skills
+  how: Embeds the agent-lsp skills verbatim in its Rust skill module
+  evidence: cli/mcode/skills/dev/lsp/skill.rs
+  individual: false
 - project: agent-lsp
   repo: AlexaDeWit/Ecluse
   category: dev environment
