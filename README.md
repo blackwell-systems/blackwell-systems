@@ -39,13 +39,14 @@ I also contribute upstream: **50+ merged pull requests across 30+ organizations*
 
 You can also pay in three equal monthly installments, which helps keep the book accessible to everyone who needs it.
 
-Also available at [Barnes & Noble](https://www.barnesandnoble.com/w/building-ai-agents-in-go-dayna-blackwell/1152079131?ean=9781809310859) and [Bookshop.org](https://bookshop.org/p/books/building-ai-agents-in-go-from-the-agent-loop-to-production/675c603297e441f8?ean=9781809310866), as well as Packt and Leanpub.
+Also available at [Amazon](https://www.amazon.com/Building-AI-Agents-Go-Production/dp/1809310865), [Barnes & Noble](https://www.barnesandnoble.com/w/building-ai-agents-in-go-dayna-blackwell/1152079131?ean=9781809310859) and [Bookshop.org](https://bookshop.org/p/books/building-ai-agents-in-go-from-the-agent-loop-to-production/675c603297e441f8?ean=9781809310866), as well as Packt and Leanpub.
 
 <a href="https://blackwellsystems.gumroad.com/l/go-agents"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-five-themes.jpg?v=2" width="75%" alt="Five reading themes, every page: Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte"></a>
 
 [![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 [![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
 [![Leanpub](https://img.shields.io/badge/Leanpub-2F3B4C?style=for-the-badge&logo=leanpub&logoColor=white)](https://leanpub.com/building-ai-agents-in-go)
+[![Amazon](https://img.shields.io/badge/Amazon-232f3e?style=for-the-badge&logo=amazon&logoColor=FF9900)](https://www.amazon.com/Building-AI-Agents-Go-Production/dp/1809310865)
 [![Barnes & Noble](https://img.shields.io/badge/Barnes%20%26%20Noble-2c5d3f?style=for-the-badge)](https://www.barnesandnoble.com/w/building-ai-agents-in-go-dayna-blackwell/1152079131?ean=9781809310859)
 [![Bookshop.org](https://img.shields.io/badge/Bookshop.org-3b3b3b?style=for-the-badge)](https://bookshop.org/p/books/building-ai-agents-in-go-from-the-agent-loop-to-production/675c603297e441f8?ean=9781809310866)
 [![Book site](https://img.shields.io/badge/Book%20site-1e3a5f?style=for-the-badge&logo=go&logoColor=white)](https://golang-agents.com)
