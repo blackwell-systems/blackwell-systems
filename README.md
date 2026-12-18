@@ -43,16 +43,19 @@ Also available at [Amazon](https://www.amazon.com/Building-AI-Agents-Go-Producti
 
 <a href="https://blackwellsystems.gumroad.com/l/go-agents"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/book-five-themes.jpg?v=2" width="75%" alt="Five reading themes, every page: Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte"></a>
 
-[![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
-[![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
+**Buy direct:** [![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-agents)
+
+**Publishers:** [![Packt](https://img.shields.io/badge/Packt-F37F24?style=for-the-badge&logo=packt&logoColor=white)](https://www.packtpub.com/en-us/product/building-ai-agents-in-go-9781809310859)
 [![Leanpub](https://img.shields.io/badge/Leanpub-2F3B4C?style=for-the-badge&logo=leanpub&logoColor=white)](https://leanpub.com/building-ai-agents-in-go)
-[![Amazon](https://img.shields.io/badge/Amazon-232f3e?style=for-the-badge&logo=amazon&logoColor=FF9900)](https://www.amazon.com/Building-AI-Agents-Go-Production/dp/1809310865)
+
+**Retailers:** [![Amazon](https://img.shields.io/badge/Amazon-232f3e?style=for-the-badge&logo=amazon&logoColor=FF9900)](https://www.amazon.com/Building-AI-Agents-Go-Production/dp/1809310865)
 [![Barnes & Noble](https://img.shields.io/badge/Barnes%20%26%20Noble-2c5d3f?style=for-the-badge)](https://www.barnesandnoble.com/w/building-ai-agents-in-go-dayna-blackwell/1152079131?ean=9781809310859)
 [![Bookshop.org](https://img.shields.io/badge/Bookshop.org-3b3b3b?style=for-the-badge)](https://bookshop.org/p/books/building-ai-agents-in-go-from-the-agent-loop-to-production/675c603297e441f8?ean=9781809310866)
 [![Books-A-Million](https://img.shields.io/badge/Books--A--Million-b3262c?style=for-the-badge)](https://www.booksamillion.com/p/Building-AI-Agents-Go/Dayna-Blackwell/9781809310866)
 [![Waterstones](https://img.shields.io/badge/Waterstones-1a1a1a?style=for-the-badge)](https://www.waterstones.com/book/building-ai-agents-in-go/dayna-blackwell/9781809310866)
+
+**Read and explore:** [![Free sample (27 pages)](https://img.shields.io/badge/Free%20sample%20(27%20pages)-22c55e?style=for-the-badge)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf)
 [![Book site](https://img.shields.io/badge/Book%20site-1e3a5f?style=for-the-badge&logo=go&logoColor=white)](https://golang-agents.com)
-[![Free sample (27 pages)](https://img.shields.io/badge/Free%20sample%20(27%20pages)-22c55e?style=for-the-badge)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf)
 [![Code](https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/go-agents-book-code)
 
 ---
