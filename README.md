@@ -95,7 +95,7 @@ The AI-native wire format for structured data. 100% comprehension on every front
 - **[NetClaw](https://github.com/automateyournetwork/netclaw):** replaced TOON entirely after benchmarking GCF on network data.
 - **[Cisco Support MCP Server](https://github.com/sieteunoseis/mcp-cisco-support):** replaced TOON, with GCF on by default.
 - **[NeuroNest](https://neuronest.cc/):** the first independent commercial adoption, across four encoding surfaces.
-- And [ctx](https://github.com/stevesolun/ctx), [Lynkr](https://github.com/Fast-Editor/Lynkr), [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext), [Wazuh MCP Server](https://github.com/gensecaihq/Wazuh-MCP-Server) and many others.
+- And [ctx](https://github.com/stevesolun/ctx), [Lynkr](https://github.com/Fast-Editor/Lynkr), [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext), [Wazuh MCP Server](https://github.com/alokemajumder/Wazuh-MCP-Server) and many others.
 
 <img src="https://raw.githubusercontent.com/blackwell-systems/gcf/main/assets/divider-wave.png" alt="" width="100%">
 

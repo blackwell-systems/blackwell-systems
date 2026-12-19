@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-16'
+verified: '2026-12-19'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -70,13 +70,13 @@ adopters:
   evidence: package.json
   individual: false
 - project: GCF
-  repo: gensecaihq/Wazuh-MCP-Server
+  repo: alokemajumder/Wazuh-MCP-Server
   category: direct use
   how: Opt-in GCF responses (gcf-python)
   evidence: pyproject.toml
   individual: false
 - project: GCF
-  repo: gensecaihq/pfsense-mcp-server
+  repo: alokemajumder/pfsense-mcp-server
   category: direct use
   how: Opt-in GCF responses
   evidence: src/server.py
