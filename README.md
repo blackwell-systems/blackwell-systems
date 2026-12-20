@@ -60,6 +60,30 @@ Also available at [Amazon](https://www.amazon.com/Building-AI-Agents-Go-Producti
 
 ---
 
+### New book: The Go Standard Library [(Out now)](https://blackwellsystems.gumroad.com/l/go-standard-library)
+
+<a href="https://golang-agents.com/books/#standard-library"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/go-standard-library-banner.jpg?v=1" width="75%" alt="The Go Standard Library: A Practical Reference for Idiomatic Go Programming, by Dayna Blackwell. 50 chapters, 2,397 pages, 725 example groups, 371 diagrams."></a>
+
+**Go's standard library is more than a set of utilities. It sets the contracts that most Go code is written against.**
+
+Take `io.Reader`. A file, a network connection, a decompression stream and an in-memory buffer can all take part in the same operations without knowing anything about one another. The documentation describes each of those packages well. What it can't easily show is how they work together: the assumptions they make, the guarantees they give, and the responsibilities they leave to you.
+
+I wrote this book to teach the standard library that way, as one connected body of engineering knowledge. If you're new to Go, it shows you what's there. If you already use it, it shows how the pieces fit. And if you run Go in production, it covers the details that correct software depends on.
+
+50 chapters and 2,397 pages, with 371 diagrams and 725 example groups you can run. The first seven chapters teach the language itself.
+
+**[Buy direct on Gumroad](https://blackwellsystems.gumroad.com/l/go-standard-library) for $49.** You get the book in all five reading themes (Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte), the EPUB and the complete example code.
+
+<a href="https://blackwellsystems.gumroad.com/l/go-standard-library"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/go-standard-library-themes.jpg?v=1" width="75%" alt="Five reading themes, every page: Light, Dark, Tokyo Night, Gruvbox Dark and Catppuccin Latte"></a>
+
+**Buy:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Gumroad](https://img.shields.io/badge/Gumroad-000000?style=for-the-badge&logo=gumroad&logoColor=FF90E8)](https://blackwellsystems.gumroad.com/l/go-standard-library)
+[![Leanpub](https://img.shields.io/badge/Leanpub-2F3B4C?style=for-the-badge&logo=leanpub&logoColor=white)](https://leanpub.com/the-go-standard-library)
+
+**Read and explore:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Free sample (143 pages)](https://img.shields.io/badge/Free%20sample%20(143%20pages)-22c55e?style=for-the-badge)](https://golang-agents.com/sample/the-go-standard-library-sample.pdf)
+[![Code](https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/go-standard-library-examples)
+
+---
+
 ### Technical Blog
 
 <a href="https://blog.blackwell-systems.com"><img src="https://raw.githubusercontent.com/blackwell-systems/blackwell-systems/main/assets/blog-masthead.png?v=1" width="100%" alt="Blackwell Systems blog: Building the agentic stack. Publishing the proof."></a>
