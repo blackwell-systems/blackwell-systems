@@ -54,7 +54,7 @@ Also available at [Amazon](https://www.amazon.com/Building-AI-Agents-Go-Producti
 [![Books-A-Million](https://img.shields.io/badge/Books--A--Million-b3262c?style=for-the-badge)](https://www.booksamillion.com/p/Building-AI-Agents-Go/Dayna-Blackwell/9781809310866)
 [![Waterstones](https://img.shields.io/badge/Waterstones-1a1a1a?style=for-the-badge)](https://www.waterstones.com/book/building-ai-agents-in-go/dayna-blackwell/9781809310866)
 
-**Read and explore:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Free sample (27 pages)](https://img.shields.io/badge/Free%20sample%20(27%20pages)-22c55e?style=for-the-badge)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf)
+**Read and explore:**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Free sample (75 pages)](https://img.shields.io/badge/Free%20sample%20(75%20pages)-22c55e?style=for-the-badge)](https://golang-agents.com/sample/building-ai-agents-in-go-sample-light.pdf)
 [![Book site](https://img.shields.io/badge/Book%20site-1e3a5f?style=for-the-badge&logo=go&logoColor=white)](https://golang-agents.com)
 [![Code](https://img.shields.io/badge/Code-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/blackwell-systems/go-agents-book-code)
 
