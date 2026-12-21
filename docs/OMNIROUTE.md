@@ -1,6 +1,6 @@
 # GCF inside OmniRoute
 
-[OmniRoute](https://github.com/cheaper-inference/OmniRoute) (93,239 stars) vendors GCF's TypeScript encoder into its compression engine, in `open-sse/services/compression/engines/headroom/gcf/`. The file header says so: "Vendored from gcf-typescript for zero-dependency integration", with a link to [gcf-typescript](https://github.com/blackwell-systems/gcf-typescript).
+[OmniRoute](https://github.com/cheaper-inference/OmniRoute) (95,319 stars) vendors GCF's TypeScript encoder into its compression engine, in `open-sse/services/compression/engines/headroom/gcf/`. The file header says so: "Vendored from gcf-typescript for zero-dependency integration", with a link to [gcf-typescript](https://github.com/blackwell-systems/gcf-typescript).
 
 I wrote this integration. OmniRoute wanted a zero-dependency compression engine, so I vendored the encoder and wired it in myself. It was merged on 2026-06-18, and two later updates kept it current with the format as it moved. The change reached OmniRoute's default branch on 2026-06-19, in release v3.8.29, which is the date forks are counted from.
 
@@ -10,33 +10,33 @@ Because the encoder lives in the repository itself, anything built from that rep
 
 OmniRoute does not just ship the files. Its Headroom compression engine has a stage, SmartCrusher, that finds JSON arrays of objects in a request (at least 8 rows by default) and replaces them with a GCF block whenever the GCF form is strictly smaller than the JSON. The engine's `enabled` setting defaults to true. A fork inherits that code path along with the encoder.
 
-## The numbers (measured 2026-12-09)
+## The numbers (measured 2026-12-21)
 
 | | Count |
 |---|---|
-| OmniRoute stars | 93,239 |
-| Forks of OmniRoute, all time | 14,748 |
-| **Forks created since the encoder was vendored in (2026-06-19)** | **13,798** |
-| **Standalone copies of OmniRoute that carry the encoder** | **56** |
+| OmniRoute stars | 95,319 |
+| Forks of OmniRoute, all time | 15,228 |
+| **Forks created since the encoder was vendored in (2026-06-19)** | **14,289** |
+| **Standalone copies of OmniRoute that carry the encoder** | **58** |
 
 Forks created since the encoder was vendored in, by month:
 
 | Month | Forks |
 |---|---|
-| 2026-06 | 241 |
-| 2026-07 | 3,197 |
-| 2026-08 | 3,595 |
-| 2026-09 | 2,096 |
-| 2026-10 | 2,294 |
-| 2026-11 | 1,910 |
-| 2026-12 | 465 |
+| 2026-06 | 240 |
+| 2026-07 | 3,190 |
+| 2026-08 | 3,584 |
+| 2026-09 | 2,090 |
+| 2026-10 | 2,283 |
+| 2026-11 | 1,905 |
+| 2026-12 | 997 |
 
 ## How this was checked
 
 - **Vendoring date.** The earliest commit on OmniRoute's default branch that touches `open-sse/services/compression/engines/headroom/gcf/`.
 - **Forks.** Every fork of OmniRoute, newest first, counted while its creation time is on or after that date. Forks made earlier do not carry the encoder and are not counted.
-- **Forks carry it.** 30 of 30 forks, sampled evenly across the whole range, were opened and contain `open-sse/services/compression/engines/headroom/gcf/`.
-- **Standalone copies.** Repositories that GitHub does not list as forks but contain that folder, found with code search and then opened one by one. OmniRoute itself is excluded. The copies are listed with their stars in [omniroute-copies.csv](omniroute-copies.csv); together they have 120 stars, so they are individual copies and not a second ecosystem.
+- **Forks carry it.** 29 of 30 forks, sampled evenly across the whole range, were opened and contain `open-sse/services/compression/engines/headroom/gcf/`.
+- **Standalone copies.** Repositories that GitHub does not list as forks but contain that folder, found with code search and then opened one by one. OmniRoute itself is excluded. The copies are listed with their stars in [omniroute-copies.csv](omniroute-copies.csv); together they have 152 stars, so they are individual copies and not a second ecosystem.
 
 ## Limits
 

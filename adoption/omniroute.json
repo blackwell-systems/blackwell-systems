@@ -1,22 +1,22 @@
 {
-  "measured": "2026-12-09",
+  "measured": "2026-12-21",
   "origin": "cheaper-inference/OmniRoute",
   "path": "open-sse/services/compression/engines/headroom/gcf",
   "vendored_on": "2026-06-19T09:49:01Z",
-  "origin_stars": 93239,
-  "origin_forks_total": 14748,
-  "forks_since_vendoring": 13798,
+  "origin_stars": 95319,
+  "origin_forks_total": 15228,
+  "forks_since_vendoring": 14289,
   "forks_by_month": {
-    "2026-06": 241,
-    "2026-07": 3197,
-    "2026-08": 3595,
-    "2026-09": 2096,
-    "2026-10": 2294,
-    "2026-11": 1910,
-    "2026-12": 465
+    "2026-06": 240,
+    "2026-07": 3190,
+    "2026-08": 3584,
+    "2026-09": 2090,
+    "2026-10": 2283,
+    "2026-11": 1905,
+    "2026-12": 997
   },
   "fork_sample_size": 30,
-  "fork_sample_carrying": 30,
-  "standalone_copies": 56,
-  "standalone_copy_stars": 120
+  "fork_sample_carrying": 29,
+  "standalone_copies": 58,
+  "standalone_copy_stars": 152
 }

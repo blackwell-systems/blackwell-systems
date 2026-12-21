@@ -8,7 +8,7 @@
 
 Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack runs on, and ship the evidence to back it: durable agents, wire formats, code intelligence, MCP tooling, and conformance testing, with the research underneath. Independent, evidence-first.
 
-**My code is used in 13,900+ repositories, with 1.5M+ downloads.**
+**My code is used in 14,000+ repositories, with 1.5M+ downloads.**
 
 More than 130 of them, across 70+ organizations, use it directly, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt.
 
@@ -108,7 +108,7 @@ I wrote this book to teach the standard library that way, as one connected body 
 
 The AI-native wire format for structured data. 100% comprehension on every frontier model. 50-92% fewer tokens than JSON. 2,500+ LLM evaluations across 11 models and 4 providers. 43B+ lossless round-trips across 5 formats. 700K+ downloads. Zero training required.
 
-> **GCF ships inside OmniRoute.** [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (93K stars) vendors GCF's encoder into its own compression engine, so everything built from it carries GCF: **13,798 forks** created since June 19, 2026, plus **56 standalone copies**. About 2,000 new forks arrive every month. [How this was measured](docs/OMNIROUTE.md)
+> **GCF ships inside OmniRoute.** [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (95K stars) vendors GCF's encoder into its own compression engine, so everything built from it carries GCF: **14,289 forks** created since June 19, 2026, plus **58 standalone copies**. More than 1,000 new forks arrive every month. [How this was measured](docs/OMNIROUTE.md)
 
 **Used by**
 
