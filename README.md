@@ -332,3 +332,7 @@ Data corruption fixes, panic recovery, SDK hardening, spec compliance, transport
 | **Apache** | CouchDB (2 bugs reported: a replication bug and a regression in its fix, both fixed upstream) | 7K |
 
 [Full list](https://blog.blackwell-systems.com/oss#upstream-contributions)
+
+---
+
+**Also:** pro audio tools at [Alkaloid Audio](https://alkaloidaudio.com). [Vekt](https://alkaloidaudio.com/vekt/), a precision level and dynamics meter for mixing and mastering, is coming soon.
