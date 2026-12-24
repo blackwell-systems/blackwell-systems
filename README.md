@@ -335,4 +335,4 @@ Data corruption fixes, panic recovery, SDK hardening, spec compliance, transport
 
 ---
 
-**Also:** pro audio tools at [Alkaloid Audio](https://alkaloidaudio.com). [Vekt](https://alkaloidaudio.com/vekt/), a precision level and dynamics meter for mixing and mastering, is coming soon.
+**Also:** pro audio tools at [Alkaloid Audio](https://alkaloidaudio.com). [Vekt](https://alkaloidaudio.com/vekt/), a precision level and dynamics meter for mixing and mastering, and [Vekt Pro](https://alkaloidaudio.com/vekt-pro/), a loudness, dynamics and stereo analysis meter for mixing, mastering and delivery, are coming soon.
