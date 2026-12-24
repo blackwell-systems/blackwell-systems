@@ -10,7 +10,7 @@ Founder: Dayna Blackwell. I build the open infrastructure the agentic AI stack r
 
 **My code is used in 14,000+ repositories, with 1.5M+ downloads.**
 
-More than 130 of them, across 70+ organizations, use it directly, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt.
+More than 140 of them, across 80 organizations, use it directly, including Google's Chrome DevTools MCP, NVIDIA Labs, Opera, Consensys, Speakeasy, Apereo CAS, Camunda and Flipt.
 
 The rest carry GCF because they are forks and copies of [OmniRoute](https://github.com/cheaper-inference/OmniRoute), which runs the zero-dependency GCF integration I wrote for its compression engine.
 
