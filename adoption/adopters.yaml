@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-19'
+verified: '2026-12-25'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -351,6 +351,12 @@ adopters:
   how: agent-lsp in project MCP config
   evidence: .mcp.json
   individual: true
+- project: GCF
+  repo: attilaolah/nur-packages
+  category: packaging
+  how: Nix User Repository package that builds gcf-proxy from source, kept current by nvfetcher
+  evidence: pkgs/gcf-proxy/default.nix
+  individual: false
 - project: agent-lsp
   repo: nix-community/nur-combined
   category: packaging

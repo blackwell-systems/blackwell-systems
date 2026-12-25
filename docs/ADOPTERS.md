@@ -1,12 +1,12 @@
 # Adopters
 
-Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-19.
+Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-25.
 
-**143 repositories across 80 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
+**144 repositories across 81 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
 
 | Project | Repositories |
 |---|---|
-| [GCF](https://github.com/blackwell-systems/gcf) | 27 |
+| [GCF](https://github.com/blackwell-systems/gcf) | 28 |
 | [agent-lsp](https://github.com/blackwell-systems/agent-lsp) | 54 |
 | [mcp-assert](https://github.com/blackwell-systems/mcp-assert) | 42 |
 | [GCP emulators](https://github.com/blackwell-systems/gcp-emulator) | 19 |
@@ -18,19 +18,19 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 95,017 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 63,963 | Optional GCF output for MCP tool results | `package.json` |
-| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,496 | Optional GCF output (gcf-python) | `pyproject.toml` |
-| [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 752 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 96,348 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 64,703 | Optional GCF output for MCP tool results | `package.json` |
+| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,512 | Optional GCF output (gcf-python) | `pyproject.toml` |
+| [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 766 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
 | [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | GCF context encoding | `package.json` |
-| [stevesolun/ctx](https://github.com/stevesolun/ctx) | 595 | Optional GCF extra (gcf-python) | `pyproject.toml` |
-| [erikdarlingdata/PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor) | 548 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
-| [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 326 | GCF responses (gcf-python) | `pyproject.toml` |
-| [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | 305 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
+| [stevesolun/ctx](https://github.com/stevesolun/ctx) | 594 | Optional GCF extra (gcf-python) | `pyproject.toml` |
+| [erikdarlingdata/PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor) | 549 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
+| [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 327 | GCF responses (gcf-python) | `pyproject.toml` |
+| [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | 310 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
 | [speakeasy-api/openapi](https://github.com/speakeasy-api/openapi) | 279 | GCF output in its oq CLI | `go.mod` |
-| [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | 259 | Opt-in GCF output for table tools (.NET SDK) | `Directory.Packages.props` |
-| [erikdarlingdata/PerformanceStudio](https://github.com/erikdarlingdata/PerformanceStudio) | 256 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
-| [alokemajumder/pfsense-mcp-server](https://github.com/alokemajumder/pfsense-mcp-server) | 130 | Opt-in GCF responses | `src/server.py` |
+| [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | 260 | Opt-in GCF output for table tools (.NET SDK) | `Directory.Packages.props` |
+| [erikdarlingdata/PerformanceStudio](https://github.com/erikdarlingdata/PerformanceStudio) | 257 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
+| [alokemajumder/pfsense-mcp-server](https://github.com/alokemajumder/pfsense-mcp-server) | 134 | Opt-in GCF responses | `src/server.py` |
 | [sieteunoseis/mcp-cisco-support](https://github.com/sieteunoseis/mcp-cisco-support) | 35 | GCF response format | `package.json` |
 | [NETGVai/NeuroNest](https://github.com/NETGVai/NeuroNest) | 21 | GCF serializer | `package.json` |
 | [operasoftware/opera-devtools-mcp](https://github.com/operasoftware/opera-devtools-mcp) | 17 | Optional GCF output for MCP tool results | `package.json` |
@@ -40,6 +40,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [pcDamasceno/neterse](https://github.com/pcDamasceno/neterse) | 3 | Optional GCF extra (gcf-python) | `pyproject.toml` |
 | [chaitanya-sharmaa/axon](https://github.com/chaitanya-sharmaa/axon) | 2 | GCF (gcf-python) | `pyproject.toml` |
 | [payfacto/bb](https://github.com/payfacto/bb) | 1 | GCF output for agent consumption | `go.mod` |
+| [attilaolah/nur-packages](https://github.com/attilaolah/nur-packages) | 0 | Nix User Repository package that builds gcf-proxy from source, kept current by nvfetcher | `pkgs/gcf-proxy/default.nix` |
 | [ChetanKoneru/gcf-mode](https://github.com/ChetanKoneru/gcf-mode) | 0 | Emacs major mode for .gcf files | `gcf-mode.el` |
 | [MarcoValdovinos/pcs-protocol](https://github.com/MarcoValdovinos/pcs-protocol) | 0 | Returns GCF instead of JSON from a dashboard API route (encodeGeneric) | `services/marv-integrity/apps/web-dashboard/package.json` |
 | [Starlit-Digital/bram](https://github.com/Starlit-Digital/bram) | 0 | GCF output format (gcf-go) | `go.mod` |
@@ -50,17 +51,17 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 231 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
+| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 415 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
 | [nix-community/nur-combined](https://github.com/nix-community/nur-combined) | 209 | Packaged in the Nix User Repository | `NUR package` |
 | [liuyanghejerry/Clausura](https://github.com/liuyanghejerry/Clausura) | 205 | agent-lsp as a command backend for CI code review | `examples/mcp-lsp-review.yaml` |
 | [kevinelliott/agentmanager](https://github.com/kevinelliott/agentmanager) | 47 | Agent catalog entry with npm install, update and detection commands | `catalog.json` |
-| [sudosubin/agents.nix](https://github.com/sudosubin/agents.nix) | 25 | agent-lsp skills packaged for Nix | `skills` |
+| [sudosubin/agents.nix](https://github.com/sudosubin/agents.nix) | 26 | agent-lsp skills packaged for Nix | `skills` |
 | [swordtraveller/codey](https://github.com/swordtraveller/codey) | 22 | Desktop agent app with built-in agent-lsp integration and guidance | `src/main/mcp/tool-provider.ts` |
 | [artemnoor/CodeSlicer](https://github.com/artemnoor/CodeSlicer) | 14 | CI tests against agent-lsp | `pyproject.toml` |
 | [hewimetall/vmcp](https://github.com/hewimetall/vmcp) | 13 | agent-lsp as the LSP layer behind its gateway | `scripts/run-agent-lsp.sh` |
-| [krabka-io/krabka-broker](https://github.com/krabka-io/krabka-broker) | 12 | agent-lsp in project MCP config | `.mcp.json` |
+| [krabka-io/krabka-broker](https://github.com/krabka-io/krabka-broker) | 13 | agent-lsp in project MCP config | `.mcp.json` |
+| [loic-roux-404/plateforme](https://github.com/loic-roux-404/plateforme) | 7 | agent-lsp in VS Code MCP config (Nix, Terraform, YAML) | `.vscode/mcp.json` |
 | [AlexaDeWit/Ecluse](https://github.com/AlexaDeWit/Ecluse) | 6 | agent-lsp in project MCP config | `.mcp.json` |
-| [loic-roux-404/plateforme](https://github.com/loic-roux-404/plateforme) | 6 | agent-lsp in VS Code MCP config (Nix, Terraform, YAML) | `.vscode/mcp.json` |
 | [OKHP3/skillz](https://github.com/OKHP3/skillz) | 4 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
 | [berlinguyinca/autospec](https://github.com/berlinguyinca/autospec) | 3 | agent-lsp code-intelligence backend | `docs/code-intelligence.md` |
 | [Mission-Platform/composable-mission-ready-platform](https://github.com/Mission-Platform/composable-mission-ready-platform) | 2 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
@@ -99,9 +100,9 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
 | [WYRE-AI/autotask-mcp](https://github.com/WYRE-AI/autotask-mcp) | 67 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
-| [WYRE-AI/connectwise-manage-mcp](https://github.com/WYRE-AI/connectwise-manage-mcp) | 34 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
+| [WYRE-AI/connectwise-manage-mcp](https://github.com/WYRE-AI/connectwise-manage-mcp) | 35 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/ninjaone-mcp](https://github.com/WYRE-AI/ninjaone-mcp) | 32 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
-| [WYRE-AI/itglue-mcp](https://github.com/WYRE-AI/itglue-mcp) | 17 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
+| [WYRE-AI/itglue-mcp](https://github.com/WYRE-AI/itglue-mcp) | 18 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/cipp-mcp](https://github.com/WYRE-AI/cipp-mcp) | 15 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/datto-rmm-mcp](https://github.com/WYRE-AI/datto-rmm-mcp) | 6 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/proofpoint-mcp](https://github.com/WYRE-AI/proofpoint-mcp) | 6 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
@@ -110,16 +111,15 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [WYRE-AI/syncro-mcp](https://github.com/WYRE-AI/syncro-mcp) | 4 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/hudu-mcp](https://github.com/WYRE-AI/hudu-mcp) | 3 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/superops-mcp](https://github.com/WYRE-AI/superops-mcp) | 3 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
+| [WYRE-AI/auvik-mcp](https://github.com/WYRE-AI/auvik-mcp) | 2 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
+| [WYRE-AI/huntress-mcp](https://github.com/WYRE-AI/huntress-mcp) | 2 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/qbo-mcp](https://github.com/WYRE-AI/qbo-mcp) | 2 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/atera-mcp](https://github.com/WYRE-AI/atera-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
-| [WYRE-AI/auvik-mcp](https://github.com/WYRE-AI/auvik-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/avanan-mcp](https://github.com/WYRE-AI/avanan-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/connectwise-automate-mcp](https://github.com/WYRE-AI/connectwise-automate-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
-| [WYRE-AI/huntress-mcp](https://github.com/WYRE-AI/huntress-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/inforcer-mcp](https://github.com/WYRE-AI/inforcer-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/kaseya-quote-manager-mcp](https://github.com/WYRE-AI/kaseya-quote-manager-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/mimecast-mcp](https://github.com/WYRE-AI/mimecast-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
-| [WYRE-AI/xero-mcp](https://github.com/WYRE-AI/xero-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/abnormal-mcp](https://github.com/WYRE-AI/abnormal-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/connectwise-cpq-mcp](https://github.com/WYRE-AI/connectwise-cpq-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/crewhu-mcp](https://github.com/WYRE-AI/crewhu-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
@@ -138,6 +138,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [WYRE-AI/scalepad-mcp](https://github.com/WYRE-AI/scalepad-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/sherweb-mcp](https://github.com/WYRE-AI/sherweb-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/spamtitan-mcp](https://github.com/WYRE-AI/spamtitan-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
+| [WYRE-AI/xero-mcp](https://github.com/WYRE-AI/xero-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [wyre-technology/.github](https://github.com/wyre-technology/.github) | 0 | Shared reusable mcp-assert workflow | `.github/workflows/mcp-assert.yml` |
 | [wyre-technology/afkbot-mcp](https://github.com/wyre-technology/afkbot-mcp) | 0 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 
@@ -145,15 +146,15 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [apereo/cas](https://github.com/apereo/cas) | 11,423 | Secret Manager emulator in CI | `ci/tests/gcp/run-gcp-server.sh` |
-| [flipt-io/flipt](https://github.com/flipt-io/flipt) | 4,965 | Secret Manager emulator in integration tests | `build/testing/integration.go` |
-| [camunda/camunda](https://github.com/camunda/camunda) | 4,388 | Secret Manager emulator in end-to-end tests | `secret-store/.../SecretManagerEmulatorContainer.java` |
-| [akash-network/console](https://github.com/akash-network/console) | 274 | KMS emulator in the dev stack | `packages/docker/docker-compose.dev.yml` |
+| [apereo/cas](https://github.com/apereo/cas) | 11,426 | Secret Manager emulator in CI | `ci/tests/gcp/run-gcp-server.sh` |
+| [flipt-io/flipt](https://github.com/flipt-io/flipt) | 4,972 | Secret Manager emulator in integration tests | `build/testing/integration.go` |
+| [camunda/camunda](https://github.com/camunda/camunda) | 4,390 | Secret Manager emulator in end-to-end tests | `secret-store/.../SecretManagerEmulatorContainer.java` |
+| [akash-network/console](https://github.com/akash-network/console) | 275 | KMS emulator in the dev stack | `packages/docker/docker-compose.dev.yml` |
 | [Consensys-Incorporated/web3signer](https://github.com/Consensys-Incorporated/web3signer) | 272 | Secret Manager emulator for GCP acceptance tests in CI (Testcontainers) | `gradle/versions.gradle` |
 | [qamarudeenm/minisky](https://github.com/qamarudeenm/minisky) | 61 | Secret Manager service in a local GCP emulator | `docker/secretmanager.Dockerfile` |
 | [reagento/dature](https://github.com/reagento/dature) | 61 | Secret Manager and IAM emulators in integration tests | `tests/integration/sources/gcp_secret_manager/` |
 | [adorsys/status-list-server](https://github.com/adorsys/status-list-server) | 29 | Secret Manager emulator in Rust integration tests | `tests/gcp_secrets_manager.rs` |
-| [mpyw/suve](https://github.com/mpyw/suve) | 17 | Secret Manager emulator in test environments | `compose.yaml` |
+| [mpyw/suve](https://github.com/mpyw/suve) | 19 | Secret Manager emulator in test environments | `compose.yaml` |
 | [octelium/octelium-ee](https://github.com/octelium/octelium-ee) | 6 | KMS emulator in the end-to-end test harness for Google Cloud KMS support, run in Kubernetes | `cluster/e2e/harness/gcpkms_cluster.go` |
 | [mferretti/SeedStream](https://github.com/mferretti/SeedStream) | 5 | Secret Manager emulator in integration tests | `GoogleSecretManagerResolverIT.java` |
 | [farmisen/zuul](https://github.com/farmisen/zuul) | 3 | Secret Manager emulator (built from a fork) in Docker Compose | `docker-compose.emulator.yml` |
