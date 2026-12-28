@@ -4,12 +4,12 @@ GCF,alokemajumder/Wazuh-MCP-Server,User,311,direct use,Opt-in GCF responses (gcf
 GCF,attilaolah/nur-packages,User,0,packaging,"Nix User Repository package that builds gcf-proxy from source, kept current by nvfetcher",pkgs/gcf-proxy/default.nix,2026-12-27
 GCF,automateyournetwork/netclaw,User,770,direct use,GCF for MCP responses (gcf-python),src/netclaw_tokens/requirements.txt,2026-12-27
 GCF,chaitanya-sharmaa/axon,User,2,direct use,GCF (gcf-python),pyproject.toml,2026-12-27
-GCF,cheaper-inference/OmniRoute,Organization,97053,direct use,GCF encoder vendored into its compression engine,open-sse/services/compression/engines/headroom/gcf/index.ts,2026-12-27
+GCF,cheaper-inference/OmniRoute,Organization,97078,direct use,GCF encoder vendored into its compression engine,open-sse/services/compression/engines/headroom/gcf/index.ts,2026-12-27
 GCF,ChetanKoneru/gcf-mode,User,0,direct use,Emacs major mode for .gcf files,gcf-mode.el,2026-12-27
-GCF,ChromeDevTools/chrome-devtools-mcp,Organization,64868,direct use,Optional GCF output for MCP tool results,package.json,2026-12-27
+GCF,ChromeDevTools/chrome-devtools-mcp,Organization,64878,direct use,Optional GCF output for MCP tool results,package.json,2026-12-27
 GCF,CodeGraphContext/CodeGraphContext,Organization,4514,direct use,Optional GCF output (gcf-python),pyproject.toml,2026-12-27
 GCF,cr7258/elasticsearch-mcp-server,User,328,direct use,GCF responses (gcf-python),pyproject.toml,2026-12-27
-GCF,daniel3303/Equibles,User,260,direct use,Opt-in GCF output for table tools (.NET SDK),Directory.Packages.props,2026-12-27
+GCF,daniel3303/Equibles,User,261,direct use,Opt-in GCF output for table tools (.NET SDK),Directory.Packages.props,2026-12-27
 GCF,dmmdea/offload-harness,User,4,direct use,GCF encoding in its harness,internal/gcf/gcf.go,2026-12-27
 GCF,erikdarlingdata/PerformanceMonitor,User,549,direct use,Opt-in GCF output for MCP tools (.NET SDK),Directory.Packages.props,2026-12-27
 GCF,erikdarlingdata/PerformanceStudio,User,257,direct use,Opt-in GCF output for MCP tools (.NET SDK),Directory.Packages.props,2026-12-27
@@ -22,6 +22,8 @@ GCF,payfacto/bb,Organization,1,direct use,GCF output for agent consumption,go.mo
 GCF,pcDamasceno/neterse,User,3,direct use,Optional GCF extra (gcf-python),pyproject.toml,2026-12-27
 GCF,sieteunoseis/mcp-cisco-support,User,35,direct use,GCF response format,package.json,2026-12-27
 GCF,speakeasy-api/openapi,Organization,279,direct use,GCF output in its oq CLI,go.mod,2026-12-27
+GCF,Starlight-Digital/bram,Organization,0,direct use,Local router for command-line AI tools; structured output encoded with gcf-go,internal/structured/data.go,2026-12-27
+GCF,Starlight-Digital/loom,Organization,0,direct use,"UI layout analyzer and translator for SwiftUI, WinUI XAML and Qt; structured output encoded with gcf-go",internal/structured/data.go,2026-12-27
 GCF,Starlit-Digital/bram,Organization,0,direct use,GCF output format (gcf-go),go.mod,2026-12-27
 GCF,Starlit-Digital/clyde,Organization,0,direct use,GCF agent context (gcf-go),go.mod,2026-12-27
 GCF,Starlit-Digital/loom,Organization,0,direct use,GCF snapshots (gcf-go),go.mod,2026-12-27
@@ -68,7 +70,7 @@ agent-lsp,Mission-Platform/composable-mission-ready-platform,Organization,2,skil
 agent-lsp,nauxi-xl/trellis-template,User,0,dev environment,agent-lsp MCP server and /lsp skills in a multi-agent template; nightly CI checks agent-lsp releases,.mcp.json,2026-12-27
 agent-lsp,nix-community/nur-combined,Organization,210,packaging,Packaged in the Nix User Repository,NUR package,2026-12-27
 agent-lsp,norodd93/personal_winutils,User,0,dev environment,Rules written by agent-lsp init for Cline,.clinerules,2026-12-27
-agent-lsp,NVlabs/Skill2Env,Organization,526,skills,Vendors agent-lsp skills,lsp-safe-edit SKILL.md,2026-12-27
+agent-lsp,NVlabs/Skill2Env,Organization,527,skills,Vendors agent-lsp skills,lsp-safe-edit SKILL.md,2026-12-27
 agent-lsp,OKHP3/askjamie-foundry,User,1,skills,Vendors agent-lsp skills,lsp-safe-edit SKILL.md,2026-12-27
 agent-lsp,OKHP3/skillz,User,4,skills,Vendors agent-lsp skills,lsp-safe-edit SKILL.md,2026-12-27
 agent-lsp,PCSchmidt/Syntaris,User,0,skills,Vendors agent-lsp skills,lsp-safe-edit SKILL.md,2026-12-27

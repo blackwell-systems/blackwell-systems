@@ -352,6 +352,18 @@ adopters:
   evidence: .mcp.json
   individual: true
 - project: GCF
+  repo: Starlight-Digital/bram
+  category: direct use
+  how: Local router for command-line AI tools; structured output encoded with gcf-go
+  evidence: internal/structured/data.go
+  individual: false
+- project: GCF
+  repo: Starlight-Digital/loom
+  category: direct use
+  how: UI layout analyzer and translator for SwiftUI, WinUI XAML and Qt; structured output encoded with gcf-go
+  evidence: internal/structured/data.go
+  individual: false
+- project: GCF
   repo: attilaolah/nur-packages
   category: packaging
   how: Nix User Repository package that builds gcf-proxy from source, kept current by nvfetcher

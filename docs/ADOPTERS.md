@@ -2,11 +2,11 @@
 
 Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-27.
 
-**145 repositories across 82 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
+**147 repositories across 83 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
 
 | Project | Repositories |
 |---|---|
-| [GCF](https://github.com/blackwell-systems/gcf) | 28 |
+| [GCF](https://github.com/blackwell-systems/gcf) | 30 |
 | [agent-lsp](https://github.com/blackwell-systems/agent-lsp) | 54 |
 | [mcp-assert](https://github.com/blackwell-systems/mcp-assert) | 42 |
 | [GCP emulators](https://github.com/blackwell-systems/gcp-emulator) | 20 |
@@ -18,8 +18,8 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 97,053 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 64,868 | Optional GCF output for MCP tool results | `package.json` |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 97,078 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 64,878 | Optional GCF output for MCP tool results | `package.json` |
 | [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,514 | Optional GCF output (gcf-python) | `pyproject.toml` |
 | [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 770 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
 | [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | GCF context encoding | `package.json` |
@@ -28,7 +28,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 328 | GCF responses (gcf-python) | `pyproject.toml` |
 | [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | 311 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
 | [speakeasy-api/openapi](https://github.com/speakeasy-api/openapi) | 279 | GCF output in its oq CLI | `go.mod` |
-| [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | 260 | Opt-in GCF output for table tools (.NET SDK) | `Directory.Packages.props` |
+| [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | 261 | Opt-in GCF output for table tools (.NET SDK) | `Directory.Packages.props` |
 | [erikdarlingdata/PerformanceStudio](https://github.com/erikdarlingdata/PerformanceStudio) | 257 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
 | [alokemajumder/pfsense-mcp-server](https://github.com/alokemajumder/pfsense-mcp-server) | 134 | Opt-in GCF responses | `src/server.py` |
 | [sieteunoseis/mcp-cisco-support](https://github.com/sieteunoseis/mcp-cisco-support) | 35 | GCF response format | `package.json` |
@@ -43,6 +43,8 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [attilaolah/nur-packages](https://github.com/attilaolah/nur-packages) | 0 | Nix User Repository package that builds gcf-proxy from source, kept current by nvfetcher | `pkgs/gcf-proxy/default.nix` |
 | [ChetanKoneru/gcf-mode](https://github.com/ChetanKoneru/gcf-mode) | 0 | Emacs major mode for .gcf files | `gcf-mode.el` |
 | [MarcoValdovinos/pcs-protocol](https://github.com/MarcoValdovinos/pcs-protocol) | 0 | Returns GCF instead of JSON from a dashboard API route (encodeGeneric) | `services/marv-integrity/apps/web-dashboard/package.json` |
+| [Starlight-Digital/bram](https://github.com/Starlight-Digital/bram) | 0 | Local router for command-line AI tools; structured output encoded with gcf-go | `internal/structured/data.go` |
+| [Starlight-Digital/loom](https://github.com/Starlight-Digital/loom) | 0 | UI layout analyzer and translator for SwiftUI, WinUI XAML and Qt; structured output encoded with gcf-go | `internal/structured/data.go` |
 | [Starlit-Digital/bram](https://github.com/Starlit-Digital/bram) | 0 | GCF output format (gcf-go) | `go.mod` |
 | [Starlit-Digital/clyde](https://github.com/Starlit-Digital/clyde) | 0 | GCF agent context (gcf-go) | `go.mod` |
 | [Starlit-Digital/loom](https://github.com/Starlit-Digital/loom) | 0 | GCF snapshots (gcf-go) | `go.mod` |
@@ -51,7 +53,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 526 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
+| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 527 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
 | [nix-community/nur-combined](https://github.com/nix-community/nur-combined) | 210 | Packaged in the Nix User Repository | `NUR package` |
 | [liuyanghejerry/Clausura](https://github.com/liuyanghejerry/Clausura) | 205 | agent-lsp as a command backend for CI code review | `examples/mcp-lsp-review.yaml` |
 | [kevinelliott/agentmanager](https://github.com/kevinelliott/agentmanager) | 47 | Agent catalog entry with npm install, update and detection commands | `catalog.json` |
