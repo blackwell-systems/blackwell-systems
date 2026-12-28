@@ -130,19 +130,19 @@ adopters:
   evidence: crates/vmcp-server/src/gcf_out.rs
   individual: false
 - project: GCF
-  repo: Starlit-Digital/bram
+  repo: Starlight-Digital/bram
   category: direct use
   how: GCF output format (gcf-go)
   evidence: go.mod
   individual: false
 - project: GCF
-  repo: Starlit-Digital/loom
+  repo: Starlight-Digital/loom
   category: direct use
   how: GCF snapshots (gcf-go)
   evidence: go.mod
   individual: false
 - project: GCF
-  repo: Starlit-Digital/clyde
+  repo: Starlight-Digital/clyde
   category: direct use
   how: GCF agent context (gcf-go)
   evidence: go.mod
@@ -351,18 +351,6 @@ adopters:
   how: agent-lsp in project MCP config
   evidence: .mcp.json
   individual: true
-- project: GCF
-  repo: Starlight-Digital/bram
-  category: direct use
-  how: Local router for command-line AI tools; structured output encoded with gcf-go
-  evidence: internal/structured/data.go
-  individual: false
-- project: GCF
-  repo: Starlight-Digital/loom
-  category: direct use
-  how: UI layout analyzer and translator for SwiftUI, WinUI XAML and Qt; structured output encoded with gcf-go
-  evidence: internal/structured/data.go
-  individual: false
 - project: GCF
   repo: attilaolah/nur-packages
   category: packaging

@@ -4,9 +4,9 @@ GCF,alokemajumder/Wazuh-MCP-Server,User,311,direct use,Opt-in GCF responses (gcf
 GCF,attilaolah/nur-packages,User,0,packaging,"Nix User Repository package that builds gcf-proxy from source, kept current by nvfetcher",pkgs/gcf-proxy/default.nix,2026-12-27
 GCF,automateyournetwork/netclaw,User,770,direct use,GCF for MCP responses (gcf-python),src/netclaw_tokens/requirements.txt,2026-12-27
 GCF,chaitanya-sharmaa/axon,User,2,direct use,GCF (gcf-python),pyproject.toml,2026-12-27
-GCF,cheaper-inference/OmniRoute,Organization,97078,direct use,GCF encoder vendored into its compression engine,open-sse/services/compression/engines/headroom/gcf/index.ts,2026-12-27
+GCF,cheaper-inference/OmniRoute,Organization,97080,direct use,GCF encoder vendored into its compression engine,open-sse/services/compression/engines/headroom/gcf/index.ts,2026-12-27
 GCF,ChetanKoneru/gcf-mode,User,0,direct use,Emacs major mode for .gcf files,gcf-mode.el,2026-12-27
-GCF,ChromeDevTools/chrome-devtools-mcp,Organization,64878,direct use,Optional GCF output for MCP tool results,package.json,2026-12-27
+GCF,ChromeDevTools/chrome-devtools-mcp,Organization,64879,direct use,Optional GCF output for MCP tool results,package.json,2026-12-27
 GCF,CodeGraphContext/CodeGraphContext,Organization,4514,direct use,Optional GCF output (gcf-python),pyproject.toml,2026-12-27
 GCF,cr7258/elasticsearch-mcp-server,User,328,direct use,GCF responses (gcf-python),pyproject.toml,2026-12-27
 GCF,daniel3303/Equibles,User,261,direct use,Opt-in GCF output for table tools (.NET SDK),Directory.Packages.props,2026-12-27
@@ -22,11 +22,9 @@ GCF,payfacto/bb,Organization,1,direct use,GCF output for agent consumption,go.mo
 GCF,pcDamasceno/neterse,User,3,direct use,Optional GCF extra (gcf-python),pyproject.toml,2026-12-27
 GCF,sieteunoseis/mcp-cisco-support,User,35,direct use,GCF response format,package.json,2026-12-27
 GCF,speakeasy-api/openapi,Organization,279,direct use,GCF output in its oq CLI,go.mod,2026-12-27
-GCF,Starlight-Digital/bram,Organization,0,direct use,Local router for command-line AI tools; structured output encoded with gcf-go,internal/structured/data.go,2026-12-27
-GCF,Starlight-Digital/loom,Organization,0,direct use,"UI layout analyzer and translator for SwiftUI, WinUI XAML and Qt; structured output encoded with gcf-go",internal/structured/data.go,2026-12-27
-GCF,Starlit-Digital/bram,Organization,0,direct use,GCF output format (gcf-go),go.mod,2026-12-27
-GCF,Starlit-Digital/clyde,Organization,0,direct use,GCF agent context (gcf-go),go.mod,2026-12-27
-GCF,Starlit-Digital/loom,Organization,0,direct use,GCF snapshots (gcf-go),go.mod,2026-12-27
+GCF,Starlight-Digital/bram,Organization,0,direct use,GCF output format (gcf-go),go.mod,2026-12-27
+GCF,Starlight-Digital/clyde,Organization,0,direct use,GCF agent context (gcf-go),go.mod,2026-12-27
+GCF,Starlight-Digital/loom,Organization,0,direct use,GCF snapshots (gcf-go),go.mod,2026-12-27
 GCF,stevesolun/ctx,User,594,direct use,Optional GCF extra (gcf-python),pyproject.toml,2026-12-27
 GCF,thawkins/ragent,User,11,direct use,GCF crate behind a config flag,crates/ragent-config/src/gcf.rs,2026-12-27
 agent-lsp,aashutosh396/mindpalace,User,0,skills,Vendors the agent-lsp skill,_skillforge/MANIFEST.json,2026-12-27
