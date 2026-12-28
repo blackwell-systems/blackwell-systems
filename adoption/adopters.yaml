@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-25'
+verified: '2026-12-27'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -794,6 +794,12 @@ adopters:
   category: testing / dev
   how: Secret Manager emulator in the integration test stack and the cloud example for the Google Secret Manager backend of its secrets library
   evidence: secrets/test/docker-compose.yml
+  individual: false
+- project: GCP emulators
+  repo: timmyspurs12/ponte
+  category: CI
+  how: KMS emulator (REST) in an isolated CI job that runs a live acceptance suite against it and checks the container is removed afterwards
+  evidence: .github/workflows/emulator-kms.yml
   individual: false
 - project: GCP emulators
   repo: octelium/octelium-ee

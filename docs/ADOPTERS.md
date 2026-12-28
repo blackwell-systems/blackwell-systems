@@ -1,15 +1,15 @@
 # Adopters
 
-Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-25.
+Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-27.
 
-**144 repositories across 81 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
+**145 repositories across 82 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
 
 | Project | Repositories |
 |---|---|
 | [GCF](https://github.com/blackwell-systems/gcf) | 28 |
 | [agent-lsp](https://github.com/blackwell-systems/agent-lsp) | 54 |
 | [mcp-assert](https://github.com/blackwell-systems/mcp-assert) | 42 |
-| [GCP emulators](https://github.com/blackwell-systems/gcp-emulator) | 19 |
+| [GCP emulators](https://github.com/blackwell-systems/gcp-emulator) | 20 |
 | [claudewatch](https://github.com/blackwell-systems/claudewatch) | 2 |
 
 Counted: direct use in code, dependency manifests, MCP and editor configs, CI, containers, packaging, and vendored skills. Not counted: our own repositories, forks, copies of an adopting project, packages that arrive only indirectly through another dependency (lockfile-only), catalogs and awesome lists, documentation-only mentions, and unrelated projects that share a name. The full method and scripts are in [`adoption/`](../adoption/).
@@ -18,15 +18,15 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 96,348 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 64,703 | Optional GCF output for MCP tool results | `package.json` |
-| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,512 | Optional GCF output (gcf-python) | `pyproject.toml` |
-| [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 766 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 97,053 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 64,868 | Optional GCF output for MCP tool results | `package.json` |
+| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,514 | Optional GCF output (gcf-python) | `pyproject.toml` |
+| [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 770 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
 | [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | GCF context encoding | `package.json` |
 | [stevesolun/ctx](https://github.com/stevesolun/ctx) | 594 | Optional GCF extra (gcf-python) | `pyproject.toml` |
 | [erikdarlingdata/PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor) | 549 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
-| [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 327 | GCF responses (gcf-python) | `pyproject.toml` |
-| [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | 310 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
+| [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 328 | GCF responses (gcf-python) | `pyproject.toml` |
+| [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | 311 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
 | [speakeasy-api/openapi](https://github.com/speakeasy-api/openapi) | 279 | GCF output in its oq CLI | `go.mod` |
 | [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | 260 | Opt-in GCF output for table tools (.NET SDK) | `Directory.Packages.props` |
 | [erikdarlingdata/PerformanceStudio](https://github.com/erikdarlingdata/PerformanceStudio) | 257 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
@@ -51,8 +51,8 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 415 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
-| [nix-community/nur-combined](https://github.com/nix-community/nur-combined) | 209 | Packaged in the Nix User Repository | `NUR package` |
+| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 526 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
+| [nix-community/nur-combined](https://github.com/nix-community/nur-combined) | 210 | Packaged in the Nix User Repository | `NUR package` |
 | [liuyanghejerry/Clausura](https://github.com/liuyanghejerry/Clausura) | 205 | agent-lsp as a command backend for CI code review | `examples/mcp-lsp-review.yaml` |
 | [kevinelliott/agentmanager](https://github.com/kevinelliott/agentmanager) | 47 | Agent catalog entry with npm install, update and detection commands | `catalog.json` |
 | [sudosubin/agents.nix](https://github.com/sudosubin/agents.nix) | 26 | agent-lsp skills packaged for Nix | `skills` |
@@ -110,9 +110,9 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [WYRE-AI/halopsa-mcp](https://github.com/WYRE-AI/halopsa-mcp) | 5 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/syncro-mcp](https://github.com/WYRE-AI/syncro-mcp) | 4 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/hudu-mcp](https://github.com/WYRE-AI/hudu-mcp) | 3 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
+| [WYRE-AI/huntress-mcp](https://github.com/WYRE-AI/huntress-mcp) | 3 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/superops-mcp](https://github.com/WYRE-AI/superops-mcp) | 3 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/auvik-mcp](https://github.com/WYRE-AI/auvik-mcp) | 2 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
-| [WYRE-AI/huntress-mcp](https://github.com/WYRE-AI/huntress-mcp) | 2 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/qbo-mcp](https://github.com/WYRE-AI/qbo-mcp) | 2 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/atera-mcp](https://github.com/WYRE-AI/atera-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
 | [WYRE-AI/avanan-mcp](https://github.com/WYRE-AI/avanan-mcp) | 1 | mcp-assert in CI via the shared workflow | `.github/workflows/mcp-assert.yml` |
@@ -147,13 +147,13 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
 | [apereo/cas](https://github.com/apereo/cas) | 11,426 | Secret Manager emulator in CI | `ci/tests/gcp/run-gcp-server.sh` |
-| [flipt-io/flipt](https://github.com/flipt-io/flipt) | 4,972 | Secret Manager emulator in integration tests | `build/testing/integration.go` |
+| [flipt-io/flipt](https://github.com/flipt-io/flipt) | 4,973 | Secret Manager emulator in integration tests | `build/testing/integration.go` |
 | [camunda/camunda](https://github.com/camunda/camunda) | 4,390 | Secret Manager emulator in end-to-end tests | `secret-store/.../SecretManagerEmulatorContainer.java` |
 | [akash-network/console](https://github.com/akash-network/console) | 275 | KMS emulator in the dev stack | `packages/docker/docker-compose.dev.yml` |
 | [Consensys-Incorporated/web3signer](https://github.com/Consensys-Incorporated/web3signer) | 272 | Secret Manager emulator for GCP acceptance tests in CI (Testcontainers) | `gradle/versions.gradle` |
 | [qamarudeenm/minisky](https://github.com/qamarudeenm/minisky) | 61 | Secret Manager service in a local GCP emulator | `docker/secretmanager.Dockerfile` |
 | [reagento/dature](https://github.com/reagento/dature) | 61 | Secret Manager and IAM emulators in integration tests | `tests/integration/sources/gcp_secret_manager/` |
-| [adorsys/status-list-server](https://github.com/adorsys/status-list-server) | 29 | Secret Manager emulator in Rust integration tests | `tests/gcp_secrets_manager.rs` |
+| [adorsys/status-list-server](https://github.com/adorsys/status-list-server) | 28 | Secret Manager emulator in Rust integration tests | `tests/gcp_secrets_manager.rs` |
 | [mpyw/suve](https://github.com/mpyw/suve) | 19 | Secret Manager emulator in test environments | `compose.yaml` |
 | [octelium/octelium-ee](https://github.com/octelium/octelium-ee) | 6 | KMS emulator in the end-to-end test harness for Google Cloud KMS support, run in Kubernetes | `cluster/e2e/harness/gcpkms_cluster.go` |
 | [mferretti/SeedStream](https://github.com/mferretti/SeedStream) | 5 | Secret Manager emulator in integration tests | `GoogleSecretManagerResolverIT.java` |
@@ -165,6 +165,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [copyleftdev/veil-sdk](https://github.com/copyleftdev/veil-sdk) | 0 | Secret Manager emulator (dual image, pinned by digest) started by the provider gym script that tests the SDK against Google Secret Manager | `sdk/scripts/provider_gym.py` |
 | [MakeForge/Clapi](https://github.com/MakeForge/Clapi) | 0 | Secret Manager emulator in the QA test compose stack for Google Secret Manager integration tests | `qa-tests/docker/secret-managers-compose.yml` |
 | [paulgrammer/ergo](https://github.com/paulgrammer/ergo) | 0 | Secret Manager emulator in the integration test stack and the cloud example for the Google Secret Manager backend of its secrets library | `secrets/test/docker-compose.yml` |
+| [timmyspurs12/ponte](https://github.com/timmyspurs12/ponte) | 0 | KMS emulator (REST) in an isolated CI job that runs a live acceptance suite against it and checks the container is removed afterwards | `.github/workflows/emulator-kms.yml` |
 
 ## claudewatch
 
