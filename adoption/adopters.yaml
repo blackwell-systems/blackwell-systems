@@ -7,7 +7,7 @@
 #
 # individual: true marks a personal setup (dotfiles, homelab, personal Nix config). These
 # are counted but shown as a group on the public page rather than named one by one.
-verified: '2026-12-27'
+verified: '2026-12-29'
 adopters:
 - project: GCF
   repo: ChromeDevTools/chrome-devtools-mcp
@@ -338,6 +338,12 @@ adopters:
   category: skills
   how: Embeds the agent-lsp skills verbatim in its Rust skill module
   evidence: cli/mcode/skills/dev/lsp/skill.rs
+  individual: false
+- project: agent-lsp
+  repo: islee23520/agy-omo-plugins
+  category: integration
+  how: Multi-agent plugin suite for Google Antigravity that runs agent-lsp (v0.30.1) as its LSP engine through an MCP launcher, with an lsp-setup skill
+  evidence: plugins/omo-native/scripts/lsp_mcp.py
   individual: false
 - project: agent-lsp
   repo: AlexaDeWit/Ecluse
