@@ -94,7 +94,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [selfagency/bifrost-docker](https://github.com/selfagency/bifrost-docker) | 0 | agent-lsp installed in its Docker image | `Dockerfile` |
 | [TDQUOC/TDQ-Workflow](https://github.com/TDQUOC/TDQ-Workflow) | 0 | Setup script installs agent-lsp releases | `scripts/tdq_setup.py` |
 | [TDQUOC/TDQ-Workflow-Antigravity](https://github.com/TDQUOC/TDQ-Workflow-Antigravity) | 0 | Setup script installs agent-lsp from releases and registers it as the MCP server | `docs/tdq/artifacts/2026-11-03-1420-phoi-hop-cong-cu/baseline/scripts/tdq_setup.py` |
-| [teaglebuilt/platform-agents](https://github.com/teaglebuilt/platform-agents) | 0 | Agent plugin that packages agent-lsp as an MCP server (TypeScript language server) together with its skills | `plugins/agent-lsp/mcp.json` |
+| [teaglebuilt/platform-agents](https://github.com/teaglebuilt/platform-agents) | 0 | Agent plugin that packages agent-lsp as an MCP server (TypeScript language server) with a semantic-navigation skill | `plugins/agent-lsp/mcp.json` |
 | Individual developers (12) | | Personal setups: dotfiles, homelab and Nix configurations | |
 
 ## mcp-assert

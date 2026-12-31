@@ -80,7 +80,7 @@ agent-lsp,sudosubin/agents.nix,User,26,packaging,agent-lsp skills packaged for N
 agent-lsp,swordtraveller/codey,User,22,integration,Desktop agent app with built-in agent-lsp integration and guidance,src/main/mcp/tool-provider.ts,2026-12-30
 agent-lsp,TDQUOC/TDQ-Workflow,User,0,integration,Setup script installs agent-lsp releases,scripts/tdq_setup.py,2026-12-30
 agent-lsp,TDQUOC/TDQ-Workflow-Antigravity,User,0,integration,Setup script installs agent-lsp from releases and registers it as the MCP server,docs/tdq/artifacts/2026-11-03-1420-phoi-hop-cong-cu/baseline/scripts/tdq_setup.py,2026-12-30
-agent-lsp,teaglebuilt/platform-agents,User,0,integration,Agent plugin that packages agent-lsp as an MCP server (TypeScript language server) together with its skills,plugins/agent-lsp/mcp.json,2026-12-30
+agent-lsp,teaglebuilt/platform-agents,User,0,integration,Agent plugin that packages agent-lsp as an MCP server (TypeScript language server) with a semantic-navigation skill,plugins/agent-lsp/mcp.json,2026-12-30
 agent-lsp,wycleffsean/nix-home,User,0,packaging,Nix package for agent-lsp,pkgs/agent-lsp.nix,2026-12-30
 agent-lsp,yuxqiu/nix-config,User,1,packaging,Nix package for agent-lsp,packages/agent-lsp.nix,2026-12-30
 mcp-assert,WYRE-AI/abnormal-mcp,Organization,0,CI,mcp-assert in CI via the shared workflow,.github/workflows/mcp-assert.yml,2026-12-30

@@ -348,7 +348,7 @@ adopters:
 - project: agent-lsp
   repo: teaglebuilt/platform-agents
   category: integration
-  how: Agent plugin that packages agent-lsp as an MCP server (TypeScript language server) together with its skills
+  how: Agent plugin that packages agent-lsp as an MCP server (TypeScript language server) with a semantic-navigation skill
   evidence: plugins/agent-lsp/mcp.json
   individual: false
 - project: agent-lsp
