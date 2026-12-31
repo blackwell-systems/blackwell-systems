@@ -1,13 +1,13 @@
 # Adopters
 
-Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-29.
+Third-party repositories that use Blackwell Systems projects, each verified by opening the file listed under Evidence. Last verified 2026-12-30.
 
-**146 repositories across 83 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
+**147 repositories across 84 organizations and developers**, plus 2 adopters without a public repository (Open Data Products SDK, SkyElite).
 
 | Project | Repositories |
 |---|---|
 | [GCF](https://github.com/blackwell-systems/gcf) | 28 |
-| [agent-lsp](https://github.com/blackwell-systems/agent-lsp) | 55 |
+| [agent-lsp](https://github.com/blackwell-systems/agent-lsp) | 56 |
 | [mcp-assert](https://github.com/blackwell-systems/mcp-assert) | 42 |
 | [GCP emulators](https://github.com/blackwell-systems/gcp-emulator) | 20 |
 | [claudewatch](https://github.com/blackwell-systems/claudewatch) | 2 |
@@ -18,18 +18,18 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 97,596 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 64,947 | Optional GCF output for MCP tool results | `package.json` |
-| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,513 | Optional GCF output (gcf-python) | `pyproject.toml` |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 98,124 | GCF encoder vendored into its compression engine | `open-sse/services/compression/engines/headroom/gcf/index.ts` |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 65,032 | Optional GCF output for MCP tool results | `package.json` |
+| [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | 4,514 | Optional GCF output (gcf-python) | `pyproject.toml` |
 | [automateyournetwork/netclaw](https://github.com/automateyournetwork/netclaw) | 775 | GCF for MCP responses (gcf-python) | `src/netclaw_tokens/requirements.txt` |
 | [Fast-Editor/Lynkr](https://github.com/Fast-Editor/Lynkr) | 648 | GCF context encoding | `package.json` |
 | [stevesolun/ctx](https://github.com/stevesolun/ctx) | 595 | Optional GCF extra (gcf-python) | `pyproject.toml` |
-| [erikdarlingdata/PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor) | 550 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
-| [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 329 | GCF responses (gcf-python) | `pyproject.toml` |
+| [erikdarlingdata/PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor) | 549 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
+| [cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | 328 | GCF responses (gcf-python) | `pyproject.toml` |
 | [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | 310 | Opt-in GCF responses (gcf-python) | `pyproject.toml` |
 | [speakeasy-api/openapi](https://github.com/speakeasy-api/openapi) | 279 | GCF output in its oq CLI | `go.mod` |
 | [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | 261 | Opt-in GCF output for table tools (.NET SDK) | `Directory.Packages.props` |
-| [erikdarlingdata/PerformanceStudio](https://github.com/erikdarlingdata/PerformanceStudio) | 256 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
+| [erikdarlingdata/PerformanceStudio](https://github.com/erikdarlingdata/PerformanceStudio) | 257 | Opt-in GCF output for MCP tools (.NET SDK) | `Directory.Packages.props` |
 | [alokemajumder/pfsense-mcp-server](https://github.com/alokemajumder/pfsense-mcp-server) | 134 | Opt-in GCF responses | `src/server.py` |
 | [sieteunoseis/mcp-cisco-support](https://github.com/sieteunoseis/mcp-cisco-support) | 35 | GCF response format | `package.json` |
 | [NETGVai/NeuroNest](https://github.com/NETGVai/NeuroNest) | 21 | GCF serializer | `package.json` |
@@ -51,7 +51,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 581 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
+| [NVlabs/Skill2Env](https://github.com/NVlabs/Skill2Env) | 594 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
 | [nix-community/nur-combined](https://github.com/nix-community/nur-combined) | 211 | Packaged in the Nix User Repository | `NUR package` |
 | [liuyanghejerry/Clausura](https://github.com/liuyanghejerry/Clausura) | 205 | agent-lsp as a command backend for CI code review | `examples/mcp-lsp-review.yaml` |
 | [kevinelliott/agentmanager](https://github.com/kevinelliott/agentmanager) | 48 | Agent catalog entry with npm install, update and detection commands | `catalog.json` |
@@ -63,7 +63,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [loic-roux-404/plateforme](https://github.com/loic-roux-404/plateforme) | 7 | agent-lsp in VS Code MCP config (Nix, Terraform, YAML) | `.vscode/mcp.json` |
 | [AlexaDeWit/Ecluse](https://github.com/AlexaDeWit/Ecluse) | 6 | agent-lsp in project MCP config | `.mcp.json` |
 | [islee23520/agy-omo-plugins](https://github.com/islee23520/agy-omo-plugins) | 5 | Multi-agent plugin suite for Google Antigravity that runs agent-lsp (v0.30.1) as its LSP engine through an MCP launcher, with an lsp-setup skill | `plugins/omo-native/scripts/lsp_mcp.py` |
-| [OKHP3/skillz](https://github.com/OKHP3/skillz) | 4 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
+| [OKHP3/skillz](https://github.com/OKHP3/skillz) | 5 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
 | [berlinguyinca/autospec](https://github.com/berlinguyinca/autospec) | 3 | agent-lsp code-intelligence backend | `docs/code-intelligence.md` |
 | [Mission-Platform/composable-mission-ready-platform](https://github.com/Mission-Platform/composable-mission-ready-platform) | 2 | Vendors agent-lsp skills | `lsp-safe-edit SKILL.md` |
 | [Hellblazer/qwen-coprocessor-stack](https://github.com/Hellblazer/qwen-coprocessor-stack) | 1 | agent-lsp MCP server for coprocessor agents | `config/coprocessor-pool-codeintel.example.json` |
@@ -94,6 +94,7 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 | [selfagency/bifrost-docker](https://github.com/selfagency/bifrost-docker) | 0 | agent-lsp installed in its Docker image | `Dockerfile` |
 | [TDQUOC/TDQ-Workflow](https://github.com/TDQUOC/TDQ-Workflow) | 0 | Setup script installs agent-lsp releases | `scripts/tdq_setup.py` |
 | [TDQUOC/TDQ-Workflow-Antigravity](https://github.com/TDQUOC/TDQ-Workflow-Antigravity) | 0 | Setup script installs agent-lsp from releases and registers it as the MCP server | `docs/tdq/artifacts/2026-11-03-1420-phoi-hop-cong-cu/baseline/scripts/tdq_setup.py` |
+| [teaglebuilt/platform-agents](https://github.com/teaglebuilt/platform-agents) | 0 | Agent plugin that packages agent-lsp as an MCP server (TypeScript language server) together with its skills | `plugins/agent-lsp/mcp.json` |
 | Individual developers (12) | | Personal setups: dotfiles, homelab and Nix configurations | |
 
 ## mcp-assert
@@ -147,9 +148,9 @@ Counted: direct use in code, dependency manifests, MCP and editor configs, CI, c
 
 | Repository | Stars | How it is used | Evidence |
 |---|---|---|---|
-| [apereo/cas](https://github.com/apereo/cas) | 11,428 | Secret Manager emulator in CI | `ci/tests/gcp/run-gcp-server.sh` |
+| [apereo/cas](https://github.com/apereo/cas) | 11,427 | Secret Manager emulator in CI | `ci/tests/gcp/run-gcp-server.sh` |
 | [flipt-io/flipt](https://github.com/flipt-io/flipt) | 4,973 | Secret Manager emulator in integration tests | `build/testing/integration.go` |
-| [camunda/camunda](https://github.com/camunda/camunda) | 4,390 | Secret Manager emulator in end-to-end tests | `secret-store/.../SecretManagerEmulatorContainer.java` |
+| [camunda/camunda](https://github.com/camunda/camunda) | 4,391 | Secret Manager emulator in end-to-end tests | `secret-store/.../SecretManagerEmulatorContainer.java` |
 | [akash-network/console](https://github.com/akash-network/console) | 275 | KMS emulator in the dev stack | `packages/docker/docker-compose.dev.yml` |
 | [Consensys-Incorporated/web3signer](https://github.com/Consensys-Incorporated/web3signer) | 272 | Secret Manager emulator for GCP acceptance tests in CI (Testcontainers) | `gradle/versions.gradle` |
 | [qamarudeenm/minisky](https://github.com/qamarudeenm/minisky) | 61 | Secret Manager service in a local GCP emulator | `docker/secretmanager.Dockerfile` |
